@@ -1,0 +1,42 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Thảo Nguyên",
+            "sortTitle": "phường thảo nguyên",
+            "branches": [
+                {
+                    "id": "{0219BD1F-A4E3-4B96-9A5B-975BA0069531}",
+                    "title": "PGD Mộc Châu",
+                    "branch_name": "Sơn La - PGD Mộc Châu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02123.789889",
+                    "leader": "PTP PT. Phạm Sơn Bình",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số nhà 78, đường Lê Thanh Nghị, tổ dân phố Trung Nguyên, phường Thảo Nguyên, tỉnh Sơn La.",
+                    "longitude": "104.6799770",
+                    "latitude": "20.83751",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tô Hiệu",
+            "sortTitle": "phường tô hiệu",
+            "branches": [
+                {
+                    "id": "{759A2977-F1A7-4DFA-B49B-AAED75EC547C}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Sơn La - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02123.836836",
+                    "leader": "GĐ. Nguyễn Huy Thịnh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số nhà 286, Đường Tô Hiệu, Tổ 9 Chiềng Lề, Phường Tô Hiệu, Tỉnh Sơn La",
+                    "longitude": "103.90622",
+                    "latitude": "21.3362",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

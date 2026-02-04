@@ -1,0 +1,347 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Mỹ Hào",
+            "sortTitle": "phường mỹ hào",
+            "branches": [
+                {
+                    "id": "{E06BBB3E-780B-46FE-AC6D-2F5531FB1528}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hưng Yên - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3941886",
+                    "leader": "GĐ. Nguyễn Ngọc Dũng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 2 đường Nguyễn Công Hoan, phường Mỹ Hào, tỉnh Hưng Yên",
+                    "longitude": "106.050694",
+                    "latitude": "20.935874",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phố Hiến",
+            "sortTitle": "phường phố hiến",
+            "branches": [
+                {
+                    "id": "{7DC5FC75-7130-4A90-94DF-DF15FE00B1EB}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Phố Hiến - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3596666",
+                    "leader": "GĐ. Nguyễn Minh Nguyệt",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 186 đường Chu Mạnh Trinh, phường Phố Hiến, tỉnh Hưng Yên",
+                    "longitude": "106.0520694",
+                    "latitude": "20.6590418",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thái Bình",
+            "sortTitle": "phường thái bình",
+            "branches": [
+                {
+                    "id": "{CDC52BDC-8352-41DA-A869-0D512B39595E}",
+                    "title": "PGD Bồ Xuyên",
+                    "branch_name": "Thái Bình - PGD Bồ Xuyên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02273.648168",
+                    "leader": "TP. Trương Quang Thắng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:15. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 1 Trần Thái Tông,  phường Thái Bình, tỉnh Hưng Yên",
+                    "longitude": "106.3349844",
+                    "latitude": "20.45069683",
+                    "distance": null
+                },
+                {
+                    "id": "{BE7D4059-C4DF-4100-9C32-E57E77A8A178}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Thái Bình - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02273.839.724",
+                    "leader": "GĐ. Nguyễn Thanh Hải",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 75, đường Lê Lợi, phường Thái Bình, tỉnh Hưng Yên",
+                    "longitude": "106.3428422",
+                    "latitude": "20.44899914",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thượng Hồng",
+            "sortTitle": "phường thượng hồng",
+            "branches": [
+                {
+                    "id": "{2010534D-FDC1-463A-A35A-43027F9D8DDB}",
+                    "title": "PGD Khu công nghiệp Minh Đức",
+                    "branch_name": "Hưng Yên - PGD Khu công nghiệp Minh Đức",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3922666",
+                    "leader": "TP. Hoàng Phi Hiệp",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Km 31 – Quốc lộ 5A, phường Thượng Hồng, tỉnh Hưng Yên",
+                    "longitude": "106.1296667",
+                    "latitude": "20.9185556",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Trần Hưng Đạo",
+            "sortTitle": "phường trần hưng đạo",
+            "branches": [
+                {
+                    "id": "{3DEB9111-AF12-42FF-9171-4FA7A0135DED}",
+                    "title": "PGD Quang Trung",
+                    "branch_name": "Thái Bình - PGD Quang Trung",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02273.835268",
+                    "leader": "TP. Nguyễn Thị Nhan",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:15. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 52- 54 Quang Trung, phường Trần Hưng Đạo, tỉnh Hưng Yên",
+                    "longitude": "106.3329356",
+                    "latitude": "20.44041037",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ân Thi",
+            "sortTitle": "xã ân thi",
+            "branches": [
+                {
+                    "id": "{30538FB2-9AA2-4FA1-8F64-B28E060F25A9}",
+                    "title": "PGD Ân Thi",
+                    "branch_name": "Phố Hiến - PGD Ân Thi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3666568",
+                    "leader": "PPPT. Vũ Viết Hiếu",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Phố Bùi Thị Cúc, xã Ân Thi, tỉnh Hưng Yên",
+                    "longitude": "106.086404",
+                    "latitude": "20.82298877",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đông Hưng",
+            "sortTitle": "xã đông hưng",
+            "branches": [
+                {
+                    "id": "{43D35659-5712-4EFC-9F94-36110FDAB151}",
+                    "title": "PGD Đông Hưng",
+                    "branch_name": "Thái Bình - PGD Đông Hưng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02273.553368",
+                    "leader": "TP. Nguyễn Thanh Bằng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:15. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "138, Bùi Sỹ Tiêm, Tổ 6, xã Đông Hưng, tỉnh Hưng Yên",
+                    "longitude": "106.3552293",
+                    "latitude": "20.55395698",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hưng Hà",
+            "sortTitle": "xã hưng hà",
+            "branches": [
+                {
+                    "id": "{473FFE51-1B47-435D-947C-B78F727B9CD0}",
+                    "title": "PGD Hưng Hà",
+                    "branch_name": "Thái Bình - PGD Hưng Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02273.952.888",
+                    "leader": "PTP PT. Tạ Thị Kim Chung",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 168 đường Long Hưng,xã Hưng Hà, tỉnh Hưng Yên",
+                    "longitude": "106.3330215",
+                    "latitude": "20.44027968",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Nguyễn Văn Linh",
+            "sortTitle": "xã nguyễn văn linh",
+            "branches": [
+                {
+                    "id": "{88287CC8-5022-4B21-9F4A-386802037CF3}",
+                    "title": "PGD Yên Mỹ",
+                    "branch_name": "Hưng Yên - PGD Yên Mỹ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3589368",
+                    "leader": "PTP PT. Nguyễn Thu Thảo",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Tòa nhà văn phòng, Khu công nghiệp Thăng Long II, xã Nguyễn Văn Linh, tỉnh Hưng Yên",
+                    "longitude": "106.0622823",
+                    "latitude": "20.920747",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Như Quỳnh",
+            "sortTitle": "xã như quỳnh",
+            "branches": [
+                {
+                    "id": "{787485B3-1218-4F3C-B667-D87D955D483B}",
+                    "title": "PGD Khu Công nghiệp Phố Nối A",
+                    "branch_name": "Hưng Yên - PGD Khu Công nghiệp Phố Nối A",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3 992299",
+                    "leader": "TP. Đặng Thị Dịu",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Văn phòng Nhà điều hành Khu công nghiệp Phố Nối A, xã Như Quỳnh, tỉnh Hưng Yên",
+                    "longitude": "106.0256577",
+                    "latitude": "20.9567952",
+                    "distance": null
+                },
+                {
+                    "id": "{77822D79-FDD2-4818-BDE8-2BA1202563AA}",
+                    "title": "PGD Như Quỳnh",
+                    "branch_name": "Hưng Yên - PGD Như Quỳnh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3791568",
+                    "leader": "TP. Dương Minh Sang",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Chợ Mới Như Quỳnh, xã Như Quỳnh, tỉnh Hưng Yên",
+                    "longitude": "105.9808102",
+                    "latitude": "20.9801026",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phụng Công",
+            "sortTitle": "xã phụng công",
+            "branches": [
+                {
+                    "id": "{0E8CDE55-5730-4393-B2F8-6DFEE3842A2F}",
+                    "title": "PGD Ecopark",
+                    "branch_name": "Hưng Yên - PGD Ecopark",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02213.915555",
+                    "leader": "TP. Lưu Ngọc Mạnh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Khu nhà phố Vịnh Đảo 2, KĐT thương mại và du lịch Văn Giang, xã Phụng Công, tỉnh Hưng Yên",
+                    "longitude": "105.9232179",
+                    "latitude": "20.9644013",
+                    "distance": null
+                },
+                {
+                    "id": "{773E8CC8-8BB8-4D24-A5BB-15CB19FBCA8B}",
+                    "title": "PGD Văn Giang",
+                    "branch_name": "Hưng Yên - PGD Văn Giang",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3933886",
+                    "leader": "TP.  Lưu Văn Vinh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 136A – 137A, dãy nhà phố Thảo Nguyên, KĐT Ecopark, xã Phụng Công, tỉnh Hưng Yên",
+                    "longitude": "105.9425139",
+                    "latitude": "20.9518112",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Thái Thụy",
+            "sortTitle": "xã thái thụy",
+            "branches": [
+                {
+                    "id": "{6539F58E-7F08-4ED0-B4F6-B4A81E03851A}",
+                    "title": "PGD Thái Thụy",
+                    "branch_name": "Thái Bình - PGD Thái Thụy",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02273.711666",
+                    "leader": "TP. Đinh Văn Tài",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Lô đất LK08, đường 3/2, Dự án phát triển nhà ở thương mại khu dân cư Nguyễn Đức Cảnh (khu đô thị Era Central City), xã Thái Thuỵ, tỉnh Hưng Yên",
+                    "longitude": "106.5603119",
+                    "latitude": "20.55715399",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tiền Hải",
+            "sortTitle": "xã tiền hải",
+            "branches": [
+                {
+                    "id": "{9F51C306-F548-4CC3-A935-D94F441333EE}",
+                    "title": "PGD Tiền Hải",
+                    "branch_name": "Thái Bình - PGD Tiền Hải",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02273.655889",
+                    "leader": "TP. Trần Thị Hằng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 168 tổ dân phố Tiểu Hoàng, xã Tiền Hải, tỉnh Hưng Yên",
+                    "longitude": "106.5010154",
+                    "latitude": "20.40297313",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Việt Yên",
+            "sortTitle": "xã việt yên",
+            "branches": [
+                {
+                    "id": "{2956879C-F5E2-4983-8DF9-7E09BCB630A1}",
+                    "title": "PGD Khoái Châu",
+                    "branch_name": "Phố Hiến - PGD Khoái Châu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3714568",
+                    "leader": "TP. Thiều Hữu Khánh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Thôn Yên Lịch, xã Việt Tiến, tỉnh Hưng Yên",
+                    "longitude": "106.0137525",
+                    "latitude": "20.85016786",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Xuân Trúc",
+            "sortTitle": "xã xuân trúc",
+            "branches": [
+                {
+                    "id": "{85D67C0C-6281-45DD-A290-AB09555A9D6F}",
+                    "title": "PGD Ân Thi",
+                    "branch_name": "Phố Hiến - PGD Ân Thi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3666568",
+                    "leader": "PTP PT. Vũ Viết Hiếu",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1 tòa nhà văn phòng điều hành VTK, Khu công nghiệp Sạch, xã Xuân Trúc, tỉnh Hưng Yên.",
+                    "longitude": "106.086404",
+                    "latitude": "20.82298877",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Yên Mỹ",
+            "sortTitle": "xã yên mỹ",
+            "branches": [
+                {
+                    "id": "{2056EB21-C1CF-4C7D-94F7-79CA60073D2D}",
+                    "title": "PGD Khu công nghiệp Yên Mỹ II",
+                    "branch_name": "Phố Hiến - PGD Khu công nghiệp Yên Mỹ II",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0221.3599 599",
+                    "leader": "TP. Vũ Thị Bích Liên",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Km 6+700, quốc lộ 39A, xã Yên Mỹ, tỉnh Hưng Yên",
+                    "longitude": "106.039101",
+                    "latitude": "20.876694",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

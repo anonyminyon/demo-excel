@@ -1,0 +1,284 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Cửa Lò",
+            "sortTitle": "phường cửa lò",
+            "branches": [
+                {
+                    "id": "{3767EE17-FFA5-40D6-860C-58322A89074E}",
+                    "title": "PGD Cửa Lò",
+                    "branch_name": "Nghệ An - PGD Cửa Lò",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.3890999 - 02383.3891999",
+                    "leader": "TP. Nguyễn Thị An",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 16, đường Sào Nam, phường Cửa Lò, tỉnh Nghệ An",
+                    "longitude": "105.7220613",
+                    "latitude": "18.80532571",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thái Hòa",
+            "sortTitle": "phường thái hòa",
+            "branches": [
+                {
+                    "id": "{84AAB7D5-3CFB-453C-9D53-ACC5E8B9012C}",
+                    "title": "PGD Thái Hòa",
+                    "branch_name": "Vinh - PGD Thái Hòa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.3811999",
+                    "leader": "TP. Nguyễn Quang Định",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30; Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 95-97-99 đường Nguyễn Trãi, phường Thái Hòa, tỉnh Nghệ An",
+                    "longitude": "105.4301891",
+                    "latitude": "19.32621727",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thành Vinh",
+            "sortTitle": "phường thành vinh",
+            "branches": [
+                {
+                    "id": "{B1900992-0863-47DA-BC3B-15E31E358F53}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Nghệ An - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.3842033 – 0238.8685678",
+                    "leader": "GĐ. Võ Khắc Thanh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 21, đường Quang Trung, phường Thành Vinh, tỉnh Nghệ An",
+                    "longitude": "105.67639",
+                    "latitude": "18.67122",
+                    "distance": null
+                },
+                {
+                    "id": "{B0311C51-8F5B-49DA-B91A-F3F66294EF03}",
+                    "title": "PGD Nguyễn Thị Minh Khai",
+                    "branch_name": "Vinh - PGD Nguyễn Thị Minh Khai",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.8653456",
+                    "leader": "TP. Đinh Anh Trung",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 77, đường Nguyễn Thị Minh Khai, phường Thành Vinh, tỉnh Nghệ An",
+                    "longitude": "105.6789657",
+                    "latitude": "18.67942854",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Trường Vinh",
+            "sortTitle": "phường trường vinh",
+            "branches": [
+                {
+                    "id": "{0D596CC8-F45E-4842-84D8-879CAE9D3C9B}",
+                    "title": "PGD Hưng Dũng",
+                    "branch_name": "Nghệ An - PGD Hưng Dũng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02383.999699- 02383.999599",
+                    "leader": "TP. Ngô Thị Vân Anh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 45, đường Nguyễn Phong Sắc, phường Trường Vinh, tỉnh Nghệ An",
+                    "longitude": "105.6970683",
+                    "latitude": "18.68085236",
+                    "distance": null
+                },
+                {
+                    "id": "{CBB41D96-25D1-4CBA-BFD8-BA08ED076875}",
+                    "title": "PGD Trung Đô",
+                    "branch_name": "Nghệ An - PGD Trung Đô",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02838. 558559 - 02383.555657 - 02383.999666",
+                    "leader": "TP. Phạm Việt Hùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 205, đường Lê Duẩn,  phường Trường Vinh, tỉnh Nghệ An",
+                    "longitude": "105.6934631",
+                    "latitude": "18.6604622",
+                    "distance": null
+                },
+                {
+                    "id": "{A50DB827-63D9-4879-B6F7-38971323D875}",
+                    "title": "PGD Vinh Tân",
+                    "branch_name": "Nghệ An - PGD Vinh Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.3581057- 0238.3581059",
+                    "leader": "PTP PT. Hồ Thị Hồng Chuyên",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 48, đường Thái Phiên, phường Trường Vinh, tỉnh Nghệ An",
+                    "longitude": "105.6752228",
+                    "latitude": "18.66577378",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Vinh Phú",
+            "sortTitle": "phường vinh phú",
+            "branches": [
+                {
+                    "id": "{C18E6D4F-232F-414D-91A4-43FBD2038EAC}",
+                    "title": "PGD Lê Nin",
+                    "branch_name": "Nghệ An - PGD Lê Nin",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.3586464- 0238.3586444",
+                    "leader": "TP. Bùi Thị Thanh Hương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Lô 17, 19 - LK 02, đường V.I Lê Nin,  phường Vinh Phú, tỉnh Nghệ An",
+                    "longitude": "105.6796915",
+                    "latitude": "18.70728135",
+                    "distance": null
+                },
+                {
+                    "id": "{5082B4E8-1CE5-4B0B-BA83-DB055F9095FE}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Vinh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.8699567",
+                    "leader": "GĐ. Lê Hồng Quảng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 9, đường Nguyễn Sỹ Sách, phường Vinh Phú, tỉnh Nghệ An",
+                    "longitude": "105.6771124",
+                    "latitude": "18.69243335",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đại Đồng",
+            "sortTitle": "xã đại đồng",
+            "branches": [
+                {
+                    "id": "{C23FA271-E7EC-4B05-B7BE-289945A340E8}",
+                    "title": "PGD Thanh Chương",
+                    "branch_name": "Vinh - PGD Thanh Chương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.8699268",
+                    "leader": "PGĐ. Dương Mạnh Sơn",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30; Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 194, đường 46, xã Đại Đồng, tỉnh Nghệ An",
+                    "longitude": "105.3394054",
+                    "latitude": "18.78187321",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Diễn Châu",
+            "sortTitle": "xã diễn châu",
+            "branches": [
+                {
+                    "id": "{80B09058-87C0-4571-A35A-FDDB7BCACB3E}",
+                    "title": "PGD Diễn Châu",
+                    "branch_name": "Nghệ An - PGD Diễn Châu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.3601777- 0238.3601222",
+                    "leader": "TP. Trịnh Nam Thao",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Quốc lộ 7A, xã Diễn Châu, tỉnh Nghệ An",
+                    "longitude": "105.598305",
+                    "latitude": "18.976993",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đô Lương",
+            "sortTitle": "xã đô lương",
+            "branches": [
+                {
+                    "id": "{0B6AEEED-A2D4-42C2-B2F0-8039BE7E64D7}",
+                    "title": "PGD Đô Lương",
+                    "branch_name": "Vinh - PGD Đô Lương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.8698866",
+                    "leader": "TP. Phạm Ngọc Thìn",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30; Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Khu đô thị mới Nam thị trấn Đô Lương, xã Đô Lương, tỉnh Nghệ An",
+                    "longitude": "105.4305324",
+                    "latitude": "19.3271892",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hưng Nguyên",
+            "sortTitle": "xã hưng nguyên",
+            "branches": [
+                {
+                    "id": "{832DA573-89FA-4F41-8CFA-97932313CF1D}",
+                    "title": "PGD Hưng Nguyên",
+                    "branch_name": "Vinh - PGD Hưng Nguyên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.8697688",
+                    "leader": "PTP PT. Lê Thị Hiền",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30; Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tòa nhà Trung tâm thương mại Hưng Nguyên, đường 46, xã Hưng Nguyên, Tỉnh Nghệ An",
+                    "longitude": "105.6335271",
+                    "latitude": "18.67519917",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Nghi Lộc",
+            "sortTitle": "xã nghi lộc",
+            "branches": [
+                {
+                    "id": "{5A262CEA-7020-48C6-BB46-8280EFC619B3}",
+                    "title": "PGD Khu kinh tế Đông Nam",
+                    "branch_name": "Vinh - PGD Khu kinh tế Đông Nam",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.3219979",
+                    "leader": "TP. Lê Minh Hoàng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30; Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 306, đường Nguyễn Duy Trinh, xã Nghi Lộc, tỉnh Nghệ An",
+                    "longitude": "105.6470191",
+                    "latitude": "18.78920001",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Quỳnh Lưu",
+            "sortTitle": "xã quỳnh lưu",
+            "branches": [
+                {
+                    "id": "{C3FA9E3E-B58D-4CE3-B8E3-E05384090A69}",
+                    "title": "PGD Quỳnh Lưu",
+                    "branch_name": "Vinh - PGD Quỳnh Lưu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.8687899",
+                    "leader": "TP. Ngô Sỹ Hiếu",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30; Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Trung tâm thương mại Đức Tài, xã Quỳnh Lưu, tỉnh Nghệ An",
+                    "longitude": "105.6264834",
+                    "latitude": "19.14966743",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vạn An",
+            "sortTitle": "xã vạn an",
+            "branches": [
+                {
+                    "id": "{EFD9063E-3E82-48F2-BD5B-122377FB2423}",
+                    "title": "PGD Nam Đàn",
+                    "branch_name": "Vinh - PGD Nam Đàn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0238.8697997",
+                    "leader": "TP. Trần Duy Khang",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30; Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Quốc lộ 46, xã Vạn An, tỉnh Nghệ An",
+                    "longitude": "105.4965933",
+                    "latitude": "18.70769962",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

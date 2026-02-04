@@ -1,0 +1,245 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Ba Đồn",
+            "sortTitle": "phường ba đồn",
+            "branches": [
+                {
+                    "id": "{3E1DEAD1-6F16-4A06-AFE9-943A05EE3154}",
+                    "title": "PGD Ba Đồn",
+                    "branch_name": "Quảng Bình - PGD Ba Đồn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0232.3535.868- '0232.3515888",
+                    "leader": "TP. Võ Khắc Ngọc",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 07:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 326, đường Quang Trung, phường Ba Đồn, tỉnh Quảng Trị",
+                    "longitude": "106.4239222",
+                    "latitude": "17.7567182",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Đông Hà",
+            "sortTitle": "phường đông hà",
+            "branches": [
+                {
+                    "id": "{99867722-8C3D-47E5-9FA0-A517176DE4E1}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Quảng Trị - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0233.3555.727",
+                    "leader": "GĐ. Trần Thanh Hải",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 34 đường Hùng Vương, phường Đông Hà, tỉnh Quảng Trị",
+                    "longitude": "107.096489",
+                    "latitude": "16.818589",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Đồng Hới",
+            "sortTitle": "phường đồng hới",
+            "branches": [
+                {
+                    "id": "{028AB68B-C880-4521-AD88-6D9FB174A8E7}",
+                    "title": "PGD Đồng Hới",
+                    "branch_name": "Quảng Bình - PGD Đồng Hới",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0232.385081- 0232.3611789",
+                    "leader": "TP. Nguyễn Tiến Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 07:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 82, đường Hữu Nghị , Phường Đồng Hới, tỉnh Quảng Trị",
+                    "longitude": "106.6396443",
+                    "latitude": "17.40568912",
+                    "distance": null
+                },
+                {
+                    "id": "{629A5A2F-AB9A-4EBD-9924-ABA376349110}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Quảng Bình - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0232.384038",
+                    "leader": "GĐ. Nguyễn Thanh Bình",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 01C, đường Trần Hưng Đạo, phường Đồng Hới, tỉnh Quảng Trị",
+                    "longitude": "106.6191548",
+                    "latitude": "17.4709571",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nam Đông Hà",
+            "sortTitle": "phường nam đông hà",
+            "branches": [
+                {
+                    "id": "{D53B92CA-863C-4760-B7E0-B4A864F7C335}",
+                    "title": "PGD Đông Hà",
+                    "branch_name": "Quảng Trị - PGD Đông Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0233.3511.123",
+                    "leader": "TP. Trần Thị Bạch Nga",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 157 đường Hùng Vương nối dài, phường Nam Đông Hà, tỉnh Quảng Trị",
+                    "longitude": "107.096658",
+                    "latitude": "16.8175612",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quảng Trị",
+            "sortTitle": "phường quảng trị",
+            "branches": [
+                {
+                    "id": "{58661C8C-C5A0-4654-89A3-915D3AAD9B89}",
+                    "title": "PGD Thạch Hãn",
+                    "branch_name": "Quảng Trị - PGD Thạch Hãn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0233.3727.567, 0233.3662.666",
+                    "leader": "TP. Lê Minh Huệ",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 34 đường Trần Hưng Đạo, phường Quảng Trị, tỉnh Quảng Trị",
+                    "longitude": "107.1853246",
+                    "latitude": "16.7466413",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Diên Sanh",
+            "sortTitle": "xã diên sanh",
+            "branches": [
+                {
+                    "id": "{39D58021-5A34-441A-8E5A-DD898A497E61}",
+                    "title": "PGD Hải Lăng",
+                    "branch_name": "Quảng Trị - PGD Hải Lăng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0233.3636.637, 0233.3636.636 ",
+                    "leader": "TP. Nguyễn Văn Cường",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 10 đường Hùng Vương, xã Diên Sanh, tỉnh Quảng Trị",
+                    "longitude": "107.2440113",
+                    "latitude": "16.69077444",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Gio Linh",
+            "sortTitle": "xã gio linh",
+            "branches": [
+                {
+                    "id": "{C7350B7B-705B-4CE6-ACCC-6D3C1C52B2BF}",
+                    "title": "PGD Gio Linh",
+                    "branch_name": "Quảng Trị - PGD Gio Linh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0233.3521.001, 0233.3521.007",
+                    "leader": "PTP PT. Nguyễn Qúy Quốc",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 02 đường 2/4, xã Gio Linh, tỉnh Quảng Trị",
+                    "longitude": "107.0821524",
+                    "latitude": "16.9269681",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hòa Trạch",
+            "sortTitle": "xã hòa trạch",
+            "branches": [
+                {
+                    "id": "{89882CD8-3DBD-4688-87FD-499913A32126}",
+                    "title": "PGD Quảng Trạch",
+                    "branch_name": "Quảng Bình - PGD Quảng Trạch",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0232.3535999",
+                    "leader": "TP. Nguyễn Anh Hoài",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 07:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Thôn Dy Lộc, xã Hoà Trạch, tỉnh Quảng Trị",
+                    "longitude": "106.5362756",
+                    "latitude": "17.5801716",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hoàn Lão",
+            "sortTitle": "xã hoàn lão",
+            "branches": [
+                {
+                    "id": "{ADC7F54C-9C9D-4776-91DC-C9ACE49289E9}",
+                    "title": "PGD Bố Trạch",
+                    "branch_name": "Quảng Bình - PGD Bố Trạch",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0232.3840115- 0232.3611789",
+                    "leader": "TP. Nguyễn Ngọc Yến",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 07:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 348, đường Hùng Vương, xã Hoàn Lão, tỉnh Quảng Trị",
+                    "longitude": "106.5362756",
+                    "latitude": "17.5801716",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Lệ Thủy",
+            "sortTitle": "xã lệ thủy",
+            "branches": [
+                {
+                    "id": "{A404C078-2504-4BB0-9FEB-DB89FC243EF8}",
+                    "title": "PGD Lệ Thủy",
+                    "branch_name": "Quảng Bình - PGD Lệ Thủy",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0232.3850819-'0232.3965111",
+                    "leader": "TP. Lê Thị Hoài Thu",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 07:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 29, đường Nguyễn Tất Thành, xã Lệ Thủy, tỉnh Quảng Trị",
+                    "longitude": "106.7944252",
+                    "latitude": "17.2238646",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Quảng Ninh",
+            "sortTitle": "xã quảng ninh",
+            "branches": [
+                {
+                    "id": "{46B3D495-9EC3-493B-9397-EB546F670202}",
+                    "title": "PGD Quán Hàu",
+                    "branch_name": " - PGD Quán Hàu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0232.3881999- 0232.3881777",
+                    "leader": "TP. Trần Thị Phương Lan",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 07:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 38. đường Hùng Vương, xã Quảng Ninh, tỉnh Quảng Trị",
+                    "longitude": "106.6396443",
+                    "latitude": "17.40568912",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vĩnh Linh",
+            "sortTitle": "xã vĩnh linh",
+            "branches": [
+                {
+                    "id": "{9485971D-D114-4437-AD5B-869DBDDFBEE3}",
+                    "title": "PGD Vĩnh Linh",
+                    "branch_name": "Quảng Trị - PGD Vĩnh Linh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0233.3511.588, 0233.3511.888",
+                    "leader": "TP. Võ Tấn Sỹ",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 09 Hùng vương, Xã Vĩnh Linh, tỉnh Quảng Trị",
+                    "longitude": "107.0027482",
+                    "latitude": "17.0694925",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,392 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Bắc Giang",
+            "sortTitle": "phường bắc giang",
+            "branches": [
+                {
+                    "id": "{AB91401D-E9D0-4E6D-B8CC-54CF9D76163A}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bắc Giang - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02043.797.888 - 02043.550.789",
+                    "leader": "",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 278 đường Hoàng Văn Thụ, phường Bắc Giang,  tỉnh Bắc Ninh",
+                    "longitude": "106.210473",
+                    "latitude": "21.282287",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nếnh",
+            "sortTitle": "phường nếnh",
+            "branches": [
+                {
+                    "id": "{DFF0F95B-AE88-41C6-88AE-D6A275802224}",
+                    "title": "PGD KCN Quang Châu",
+                    "branch_name": "Tân Bắc Ninh - PGD KCN Quang Châu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.3865.999",
+                    "leader": "PTP PT. Nguyễn Thị Bình",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Tổ dân phố Núi Hiểu, phường Nếnh, tỉnh Bắc Ninh.",
+                    "longitude": "106.10941",
+                    "latitude": "21.224363",
+                    "distance": null
+                },
+                {
+                    "id": "{4486C615-6F19-48C7-BAC4-37447D0A8121}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tân Bắc Ninh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.3666.868",
+                    "leader": "GĐ. Nguyễn Quang Lý",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Lô C3, Khu công nghiệp Đình Trám, phường Nếnh, tỉnh Bắc Ninh.",
+                    "longitude": "106.12421",
+                    "latitude": "21.255157",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phương Liễu",
+            "sortTitle": "phường phương liễu",
+            "branches": [
+                {
+                    "id": "{02400EE7-3C79-4039-9EA7-1D9BF23D8320}",
+                    "title": "PGD Quế Võ",
+                    "branch_name": "Bắc Ninh - PGD Quế Võ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3634315",
+                    "leader": "TP. Nguyễn Thị Như Giao",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô G1, KCN Quế Võ, phường Phương Liễu, tỉnh Bắc Ninh",
+                    "longitude": "106.11399",
+                    "latitude": "21.153002",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phượng Sơn",
+            "sortTitle": "phường phượng sơn",
+            "branches": [
+                {
+                    "id": "{10234339-C899-402C-B235-379C2EF616F5}",
+                    "title": "PGD Lục Ngạn",
+                    "branch_name": "Bắc Giang - PGD Lục Ngạn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.3883.868",
+                    "leader": "TP. Vũ Đình Hà",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Đường Quốc lộ 31, Tổ dân phố Tư 1, Phường Phượng Sơn, tỉnh Bắc Ninh",
+                    "longitude": "106.555222",
+                    "latitude": "21.368872",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quế Võ",
+            "sortTitle": "phường quế võ",
+            "branches": [
+                {
+                    "id": "{24489A24-F76D-4C5A-821B-002D7C3C1581}",
+                    "title": "PGD Phố Mới",
+                    "branch_name": "Bắc Ninh - PGD Phố Mới",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3898168",
+                    "leader": "TP. Nguyễn Văn Hưng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Khu phố Đỉnh, phường Quế Võ, tỉnh Bắc Ninh",
+                    "longitude": "106.14413",
+                    "latitude": "21.154757",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân Tiến",
+            "sortTitle": "phường tân tiến",
+            "branches": [
+                {
+                    "id": "{3B0120D9-2FF7-4855-AE0B-0C30561B61AE}",
+                    "title": "PGD Hùng Vương",
+                    "branch_name": "Bắc Giang - PGD Hùng Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02043.536.333 - 02043.829.646",
+                    "leader": "PTP PT. Phan Thị Ngọc Hà",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Thửa đất số 1035+1036, tờ bản đồ số 25, Khu số 2, Khu đô thị phía Nam, phường Tân Tiến, tỉnh Bắc Ninh",
+                    "longitude": "106.2095734",
+                    "latitude": "21.2643986",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thuận Thành",
+            "sortTitle": "phường thuận thành",
+            "branches": [
+                {
+                    "id": "{FD3EBFCE-C8B2-4D42-A5F9-9EBB6424AED6}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Nam Bắc Ninh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02222.201.555",
+                    "leader": "GĐ. Nguyễn Văn Hùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Đường Kinh Dương Vương, Phường Thuận Thành, tỉnh Bắc Ninh",
+                    "longitude": "106.0943424",
+                    "latitude": "21.0398727",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tiền Phong",
+            "sortTitle": "phường tiền phong",
+            "branches": [
+                {
+                    "id": "{57123DEC-84FB-4EB9-A3C6-943F6D4540A4}",
+                    "title": "PGD KCN Song Khê- Nội Hoàng",
+                    "branch_name": "Bắc Giang - PGD KCN Song Khê- Nội Hoàng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.3822.789",
+                    "leader": "PTP Phụ trách. Bùi Thị Thùy Vân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Khu hành chính dịch vụ số 1, thửa đất số 2, cụm công nghiệp Nội Hoàng, phường Tiền Phong, tỉnh Bắc Ninh",
+                    "longitude": "106.172684",
+                    "latitude": "21.243137",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Từ Sơn",
+            "sortTitle": "phường từ sơn",
+            "branches": [
+                {
+                    "id": "{F8F4EEC3-983A-4CC2-8584-FE62498E2298}",
+                    "title": "PGD Tân Hồng",
+                    "branch_name": "Kinh Bắc - PGD Tân Hồng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3765168",
+                    "leader": "TP. Trịnh Đức Trung Kiên",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "SH 10-11, Khu đô thị Mạnh Đức, đường Nguyên Phi Ỷ Lan , phường Từ Sơn, tỉnh Bắc Ninh",
+                    "longitude": "105.9656681",
+                    "latitude": "21.10623727",
+                    "distance": null
+                },
+                {
+                    "id": "{A25EFB89-831B-4CA1-9941-69AE8CAA061B}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Kinh Bắc - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3818828",
+                    "leader": "GĐ. Lê Nho Ích",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Tòa nhà Long Phương, số 370-372 đường Trần Phú, Phường Từ Sơn, tỉnh Bắc Ninh",
+                    "longitude": "105.9555666",
+                    "latitude": "21.1161538",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Võ Cường",
+            "sortTitle": "phường võ cường",
+            "branches": [
+                {
+                    "id": "{0DE74EA2-2087-4275-8232-AD990A22CD3F}",
+                    "title": "PGD Lê Thái Tổ",
+                    "branch_name": "Bắc Ninh - PGD Lê Thái Tổ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3906961",
+                    "leader": "TP. Nguyễn Thị Hải Yến",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô số 06/N16, dự án Khu ĐTM đường Lê Thái Tổ, phường Võ Cường, tỉnh Bắc Ninh",
+                    "longitude": "106.0585974",
+                    "latitude": "21.1706273",
+                    "distance": null
+                },
+                {
+                    "id": "{EBF3570C-B3BB-4F34-9FA6-7CC2E7927E8A}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bắc Ninh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3811568",
+                    "leader": "Giám đốc. Nguyễn Văn Vượng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Ngã 6, phường Võ Cường, tỉnh Bắc Ninh",
+                    "longitude": "106.0709797",
+                    "latitude": "21.1780951",
+                    "distance": null
+                },
+                {
+                    "id": "{98A3BB89-A5B9-4667-B160-376F5BC22244}",
+                    "title": "PGD Nguyễn Trãi",
+                    "branch_name": "Kinh Bắc - PGD Nguyễn Trãi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3760172",
+                    "leader": "TP. Nguyễn Thị Nhung ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 365, đường Nguyễn Trãi, phường Võ Cường, tỉnh Bắc Ninh.",
+                    "longitude": "106.0635833",
+                    "latitude": "21.1693611",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đại Đồng",
+            "sortTitle": "xã đại đồng",
+            "branches": [
+                {
+                    "id": "{D2D196B9-DBE6-4623-9F7A-97329CB929B7}",
+                    "title": "PGD Hoàn Sơn",
+                    "branch_name": "Bắc Ninh - PGD Hoàn Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3656568",
+                    "leader": "TP. Đặng Quốc Chiến",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tổ hợp TM5 + TM6 Khu shophouse Hoa Sơn, thôn Đoài, xã Đại Đồng, tỉnh Bắc Ninh",
+                    "longitude": "105.999415",
+                    "latitude": "21.105694",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hiệp Hoà",
+            "sortTitle": "xã hiệp hoà",
+            "branches": [
+                {
+                    "id": "{07E9ADD9-45A8-4058-A470-6C629C7AB136}",
+                    "title": "PGD Hiệp Hòa",
+                    "branch_name": "Tân Bắc Ninh - PGD Hiệp Hòa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.3535.789",
+                    "leader": "PGĐ Đỗ Tuấn Long",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Lô số 310, tờ bản đồ số 11, đường 19/5, khu 3, xã Hiệp Hòa, tỉnh Bắc Ninh.",
+                    "longitude": "105.9725",
+                    "latitude": "21.3425014",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Lạng Giang",
+            "sortTitle": "xã lạng giang",
+            "branches": [
+                {
+                    "id": "{91049B77-12D5-45F7-8C54-65986FF0C91C}",
+                    "title": "PGD Lạng Giang",
+                    "branch_name": "Bắc Giang - PGD Lạng Giang",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.390.0182",
+                    "leader": "TP. Ngô Thị Thu Hương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Khu đô thị mới phía Tây, Xã Lạng Giang, tỉnh Bắc Ninh",
+                    "longitude": "106.256826",
+                    "latitude": "21.350605",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Lục Nam",
+            "sortTitle": "xã lục nam",
+            "branches": [
+                {
+                    "id": "{29906C1F-8B2A-411D-9F15-7CE15F5EBFFA}",
+                    "title": "PGD Lục Nam",
+                    "branch_name": "Bắc Giang - PGD Lục Nam",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.3879.555",
+                    "leader": "TP. Bùi Đình Điền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Khu đô thị Đồng Cửa, Xã Lục Nam, tỉnh Bắc Ninh",
+                    "longitude": "106.37943",
+                    "latitude": "21.29989",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tân Yên",
+            "sortTitle": "xã tân yên",
+            "branches": [
+                {
+                    "id": "{BBACE5EA-A1F4-4559-B01D-350383BFB87B}",
+                    "title": "PGD Tân Yên",
+                    "branch_name": "Tân Bắc Ninh - PGD Tân Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0204.3766.789",
+                    "leader": "TP. Hà Văn Đông",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Đường Cao Kỳ Vân, Khu dân cư mới thị trấn Cao Thượng, xã Tân Yên, tỉnh Bắc Ninh.",
+                    "longitude": "106.12686",
+                    "latitude": "21.38611",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tiên Du",
+            "sortTitle": "xã tiên du",
+            "branches": [
+                {
+                    "id": "{98BF2B0F-2E70-48AD-8EB5-732CF9AF2CA1}",
+                    "title": "PGD Tiên Du",
+                    "branch_name": "Kinh Bắc - PGD Tiên Du",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3818195",
+                    "leader": "TP. Đỗ Quang Tùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 241, đường Hai Bà Trưng, xã Tiên Du, tỉnh Bắc Ninh",
+                    "longitude": "106.0253459",
+                    "latitude": "21.1474931",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Yên Phong",
+            "sortTitle": "xã yên phong",
+            "branches": [
+                {
+                    "id": "{0C8FE13E-D343-41BC-AD12-6361F28FE0DD}",
+                    "title": "PGD An Dương Vương",
+                    "branch_name": " - PGD An Dương Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3865988",
+                    "leader": "TP. Nguyễn Xuân Cường",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 165-167-169, đường An Dương Vương, xã Yên Phong, tỉnh Bắc Ninh",
+                    "longitude": "105.9496823",
+                    "latitude": "21.19932931",
+                    "distance": null
+                },
+                {
+                    "id": "{8E2AA9E2-BD22-44ED-9FAD-B1B1A4953024}",
+                    "title": "PGD Yên Phong",
+                    "branch_name": "Bắc Ninh - PGD Yên Phong",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0222.3699668",
+                    "leader": "TP. Trịnh Quốc Định",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô CC1, đường YP2, KCN Yên Phong, xã Yên Phong, tỉnh Bắc Ninh",
+                    "longitude": "105.9763339",
+                    "latitude": "21.1965163",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

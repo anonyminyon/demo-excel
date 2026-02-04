@@ -1,0 +1,323 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Bắc Nha Trang",
+            "sortTitle": "phường bắc nha trang",
+            "branches": [
+                {
+                    "id": "{B547C158-F4C6-4469-880C-CA1568457F0D}",
+                    "title": "PGD Vĩnh Phước",
+                    "branch_name": "Khánh Hòa - PGD Vĩnh Phước",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.830.949",
+                    "leader": "PTP PT. Vũ Thị Hiền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 626, đường 2/4, phường Bắc Nha Trang, tỉnh Khánh Hòa",
+                    "longitude": "109.1978012",
+                    "latitude": "12.2741131",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bảo An",
+            "sortTitle": "phường bảo an",
+            "branches": [
+                {
+                    "id": "{2B482E71-67DE-4C68-8234-083C30A85643}",
+                    "title": "PGD Tháp Chàm",
+                    "branch_name": "Ninh Thuận - PGD Tháp Chàm",
+                    "chip_type": "Transaction Offices",
+                    "phone": "",
+                    "leader": "TP. Nguyễn Hồng Khánh",
+                    "services_hour": "",
+                    "address": "Số 669 đường 21/8, phường Bảo An, tỉnh Khánh Hòa",
+                    "longitude": "108.9545591",
+                    "latitude": "11.59299105",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cam Linh",
+            "sortTitle": "phường cam linh",
+            "branches": [
+                {
+                    "id": "{CACA01CC-40AB-4508-9D5A-D5097751AA78}",
+                    "title": "PGD Cam Ranh",
+                    "branch_name": "Nha Trang - PGD Cam Ranh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0258.3956168 - 0258.3956268",
+                    "leader": "TP. Hà Việt Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 100, đường 22/8, phường Cam Linh, tỉnh Khánh Hòa",
+                    "longitude": "109.1497134",
+                    "latitude": "11.9138336",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nam Nha Trang",
+            "sortTitle": "phường nam nha trang",
+            "branches": [
+                {
+                    "id": "{89AC7D2F-B9C6-4DBA-B3DD-5133A0CCD858}",
+                    "title": "PGD Phước Hải",
+                    "branch_name": "Khánh Hòa - PGD Phước Hải",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.560.609 - 02583.819.989",
+                    "leader": "TP. Trần Đình Trung",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "STH 08.15, Đường Thích Quảng Đức, Khu đô thị Hà Quang 1, phường Nam Nha Trang, Tỉnh Khánh Hòa",
+                    "longitude": "109.179540880092",
+                    "latitude": "12.2338943481137",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nha Trang",
+            "sortTitle": "phường nha trang",
+            "branches": [
+                {
+                    "id": "{15109A3E-D7DB-46D3-8185-8577B0EBF417}",
+                    "title": "PGD Bình Tân",
+                    "branch_name": "Khánh Hòa - PGD Bình Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.880.881",
+                    "leader": "TP. Bùi Thị Hải Phú",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Lô 1+2 Chung cư 192 Dã Tượng, phường Nha Trang, tỉnh Khánh Hòa",
+                    "longitude": "109.2009517",
+                    "latitude": "12.2177311",
+                    "distance": null
+                },
+                {
+                    "id": "{908D742B-AAB2-4778-9B1E-0491A3B4A4EA}",
+                    "title": "PGD Nguyễn Thiện Thuật",
+                    "branch_name": "Khánh Hòa - PGD Nguyễn Thiện Thuật",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.524.676",
+                    "leader": "TP. Nguyễn Việt Cường",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 09 Nguyễn Thiện Thuật, phường Nha Trang, Tỉnh Khánh Hòa",
+                    "longitude": "109.193445118278",
+                    "latitude": "12.2397778680664",
+                    "distance": null
+                },
+                {
+                    "id": "{8234FA56-0DF6-4B06-B64A-F31DBAB774F7}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Khánh Hòa - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.568.899",
+                    "leader": "GĐ. Lương Phan Sảng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "17 Quang Trung, phường Nha Trang, tỉnh Khánh Hòa",
+                    "longitude": "109.1906144",
+                    "latitude": "12.2508365",
+                    "distance": null
+                },
+                {
+                    "id": "{743AA06D-56DC-47C9-A9F3-B9C50A3757A7}",
+                    "title": "PGD Lê Thành Phương",
+                    "branch_name": "Nha Trang - PGD Lê Thành Phương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0258.3563007",
+                    "leader": "TP. Trần Phương Thảo",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 21, đường Lê Thành Phương, phường Nha Trang, tỉnh Khánh Hòa",
+                    "longitude": "109.187919",
+                    "latitude": "12.25109",
+                    "distance": null
+                },
+                {
+                    "id": "{0ECC4144-7D33-4B55-9D31-C7B27D81AA39}",
+                    "title": "PGD Lê Thánh Tôn",
+                    "branch_name": "Nha Trang - PGD Lê Thánh Tôn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0258.3527928 - 0258.3527938",
+                    "leader": "TP. Phan Thị Phương Thúy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Một phần tầng 1, Tòa nhà Nha Trang Lodge Hotel, số 42 Trần Phú, phường Nha Trang, tỉnh Khánh Hòa",
+                    "longitude": "109.1961517",
+                    "latitude": "12.2417068",
+                    "distance": null
+                },
+                {
+                    "id": "{98F5359D-3750-4176-847D-F4951E842B65}",
+                    "title": "PGD Lộc Thọ",
+                    "branch_name": "Nha Trang - PGD Lộc Thọ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0258.3525665 - 0258.3525666",
+                    "leader": "TP. Nguyễn Ngọc Pizon",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 07 Khu tập thể Bệnh viện Quân dân Y 87, đường Tuệ Tĩnh, phường Nha Trang, tỉnh Khánh Hòa",
+                    "longitude": "109.1951897",
+                    "latitude": "12.2310479",
+                    "distance": null
+                },
+                {
+                    "id": "{48420C1B-0BC7-4C7E-8A3F-00F7F760482A}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Nha Trang - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0258.3826279 - 0258.3829689",
+                    "leader": "GĐ. Phạm Hồng Thái",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 14, đường Lê Thánh Tôn, phường Nha Trang, tỉnh Khánh Hòa",
+                    "longitude": "109.190288",
+                    "latitude": "12.243092",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Ninh Hòa",
+            "sortTitle": "phường ninh hòa",
+            "branches": [
+                {
+                    "id": "{DD97DB84-DD36-403C-8BF3-959EBBEE2567}",
+                    "title": "PGD Ninh Hòa",
+                    "branch_name": "Khánh Hòa - PGD Ninh Hòa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.634.969",
+                    "leader": "TP. Nguyễn Anh Vũ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 668 đường 2 tháng 4, phường Ninh Hòa, tỉnh Khánh Hòa",
+                    "longitude": "109.1283813",
+                    "latitude": "12.4894102",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phan Rang",
+            "sortTitle": "phường phan rang",
+            "branches": [
+                {
+                    "id": "{90217F51-582D-43E9-AD35-4F031D13D61C}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Ninh Thuận - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "",
+                    "leader": "GĐ. Nguyễn Tuấn Anh",
+                    "services_hour": "",
+                    "address": "Số 47 đường 16/4, phường Phan Rang, tỉnh Khánh Hòa",
+                    "longitude": "108.9923175",
+                    "latitude": "11.56626779",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Cam Lâm",
+            "sortTitle": "xã cam lâm",
+            "branches": [
+                {
+                    "id": "{B29CB94C-10EA-42D0-BC2A-93E04FF3C162}",
+                    "title": "PGD Bắc Bán Đảo Cam Ranh",
+                    "branch_name": "Khánh Hòa - PGD Bắc Bán Đảo Cam Ranh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.986.455 - 0258.986.456",
+                    "leader": "TP. Đinh Đức Thiện",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Thôn Bãi Giếng 3, xã Cam Lâm, Tỉnh Khánh Hòa",
+                    "longitude": "109.160547009357",
+                    "latitude": "12.0548841305809",
+                    "distance": null
+                },
+                {
+                    "id": "{C7537A6E-2FDB-4B28-88ED-F5E4EE0F4515}",
+                    "title": "PGD Cam Đức",
+                    "branch_name": "Nha Trang - PGD Cam Đức",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0258.3983800 - 0258.3983400",
+                    "leader": "TP. Nguyễn Đức Phong",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "346 Trường Chinh, xã Cam Lâm, tỉnh Khánh Hòa",
+                    "longitude": "109.1569699",
+                    "latitude": "12.0578273",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Diên Khánh",
+            "sortTitle": "xã diên khánh",
+            "branches": [
+                {
+                    "id": "{E29E773C-40C1-4AF8-9323-7063A9AA46FD}",
+                    "title": "PGD Diên Khánh",
+                    "branch_name": "Khánh Hòa - PGD Diên Khánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.850.627",
+                    "leader": "TP. Ngô Huyền Vương Nghi  ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 50 đường Nguyễn Trãi, xã Diên Khánh, tỉnh Khánh Hòa",
+                    "longitude": "109.0957366",
+                    "latitude": "12.2524741",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ninh Phước",
+            "sortTitle": "xã ninh phước",
+            "branches": [
+                {
+                    "id": "{3CBAB446-0818-451C-84FD-D2B30E2A440C}",
+                    "title": "PGD Ninh Phước",
+                    "branch_name": "Ninh Thuận - PGD Ninh Phước",
+                    "chip_type": "Transaction Offices",
+                    "phone": "",
+                    "leader": "TP. Nguyễn Bá Thái",
+                    "services_hour": "",
+                    "address": "Đường Nguyễn Huệ, xã Ninh Phước, tỉnh Khánh Hòa",
+                    "longitude": "108.9238112",
+                    "latitude": "11.52641433",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ninh Sơn",
+            "sortTitle": "xã ninh sơn",
+            "branches": [
+                {
+                    "id": "{566C804A-42D4-4FB0-B34D-A61B276DDDED}",
+                    "title": "PGD Ninh Sơn",
+                    "branch_name": "Ninh Thuận - PGD Ninh Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "",
+                    "leader": "TP. Nguyễn Ngọc Trung",
+                    "services_hour": "",
+                    "address": "Số 203 đường Lê Duẩn, xã Ninh Sơn, tỉnh Khánh Hòa",
+                    "longitude": "108.7873798",
+                    "latitude": "11.77462014",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vạn Ninh",
+            "sortTitle": "xã vạn ninh",
+            "branches": [
+                {
+                    "id": "{D4D55425-6C45-419B-84CD-0F94F6198C60}",
+                    "title": "PGD Vạn Ninh",
+                    "branch_name": "Khánh Hòa - PGD Vạn Ninh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02583.910.011",
+                    "leader": "TP. Đặng Phi Văn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 184 đường Lý Thường Kiệt, xã Vạn Ninh, tỉnh Khánh Hòa",
+                    "longitude": "109.222827",
+                    "latitude": "12.694589",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

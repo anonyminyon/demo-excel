@@ -1,0 +1,1066 @@
+[
+    {
+        "ma": "8",
+        "ten": "Chi nhánh An Đông",
+        "trang_thai": 1,
+        "mo_ta": "963-965-967 Trần Hưng Đạo, Phường An Đông , thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24441,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "9",
+        "ten": "PGD Sala",
+        "trang_thai": 1,
+        "mo_ta": "Một phần tầng 1, Khối đế thương mại Khu chung cư phức hợp M2, số 72 đường Nguyễn Cơ Thạch, Phường An Khánh, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24507,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "10",
+        "ten": "PGD Thảo Điền",
+        "trang_thai": 1,
+        "mo_ta": "Một phần tầng trệt tòa nhà Fideco Riverview số 14 Thảo Điền, Phường An Khánh, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24507,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "11",
+        "ten": "PGD An Lạc",
+        "trang_thai": 1,
+        "mo_ta": "Số 263-265 đường Vành Đai Trong, phường An Lạc, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24466,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "12",
+        "ten": "Chi nhánh Phường An Nhơn",
+        "trang_thai": 1,
+        "mo_ta": "Số 366A33 Đường Phan Văn Trị, Phường An Nhơn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24477,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "13",
+        "ten": "PGD Nam Thuận An",
+        "trang_thai": 1,
+        "mo_ta": "Ô 1, lô LK-A và Ô 2, lô LK-A, khu nhà ở thương mại Phú Hồng Thịnh VIII, phường An Phú, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24402,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "14",
+        "ten": "Chi nhánh Bà Rịa",
+        "trang_thai": 1,
+        "mo_ta": "Số 03 Trường Chinh, Phường Bà Rịa, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24372,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "15",
+        "ten": "PGD Quận 3",
+        "trang_thai": 1,
+        "mo_ta": "Một phần tầng trệt, tầng lửng tòa nhà số 596 Nguyễn Đình Chiểu, Phường Bàn Cờ, TP Hồ Chí Minh",
+        "ma_phuong_xa": 24434,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "16",
+        "ten": "PGD Đô Thành",
+        "trang_thai": 1,
+        "mo_ta": "Số 425 Đường Võ Văn Tần, Phường Bàn Cờ, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24434,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "17",
+        "ten": "PGD Cộng Hòa",
+        "trang_thai": 1,
+        "mo_ta": "Số 146 -148, đường Cộng Hòa, Phường Bảy Hiền, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24488,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "18",
+        "ten": "PGD Bảy Hiền",
+        "trang_thai": 1,
+        "mo_ta": "15-17-19 Trường Chinh, phường Bảy Hiền, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24488,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "19",
+        "ten": "Chi nhánh Bến Cát",
+        "trang_thai": 1,
+        "mo_ta": "Lô D1-4-TT, Đường NA3, Khu công nghiệp Mỹ Phước 2, Phường Bến Cát, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24416,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "20",
+        "ten": "PGD Mê Linh",
+        "trang_thai": 1,
+        "mo_ta": "Số 231 - 233 Đường Lê Thánh Tôn, Phường Bến Thành, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24432,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "21",
+        "ten": "Chi nhánh Bến Thành",
+        "trang_thai": 1,
+        "mo_ta": "Số 69 Bùi Thị Xuân, phường Bến Thành, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24432,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "22",
+        "ten": "PGD Nam Tân Uyên",
+        "trang_thai": 1,
+        "mo_ta": "Một phần Lô DVA5, Khu công nghiệp Nam Tân Uyên mở rộng, phường Bình Cơ, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24408,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "23",
+        "ten": "PGD VSIP III",
+        "trang_thai": 1,
+        "mo_ta": "Đường ĐT 747A, khu phố 2, phường Bình Cơ, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24408,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "24",
+        "ten": "Chi nhánh Bình Dương",
+        "trang_thai": 1,
+        "mo_ta": "Số 14 đường Lê Duẩn, khu phố Hòa Phú 2, phường Bình Dương, Thành phố  Hồ Chí Minh",
+        "ma_phuong_xa": 24403,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "25",
+        "ten": "PGD VSIP",
+        "trang_thai": 1,
+        "mo_ta": "Số 10A Đại lộ Hữu Nghị, KCN Việt Nam – Singapore (VSIP), Phường Bình Hòa, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24400,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "26",
+        "ten": "PGD Nơ Trang Long",
+        "trang_thai": 1,
+        "mo_ta": "354 Nơ Trang Long, Phường Bình Lợi Trung, TP Hồ Chí Minh",
+        "ma_phuong_xa": 24473,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "27",
+        "ten": "PGD KCN Vĩnh Lộc",
+        "trang_thai": 1,
+        "mo_ta": "Khu Hành chính, Đường số 7, Khu Công nghiệp Vĩnh Lộc, phường Bình Tân, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24468,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "28",
+        "ten": "PGD Bình Tây",
+        "trang_thai": 1,
+        "mo_ta": "129-129A Hậu Giang, phường Bình Tây,  thành phố HCM",
+        "ma_phuong_xa": 24443,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "29",
+        "ten": "PGD Thanh Đa",
+        "trang_thai": 1,
+        "mo_ta": "639 Xô Viết Nghệ Tĩnh, phường Bình Thạnh, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24472,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "30",
+        "ten": "PGD Đầm Sen",
+        "trang_thai": 1,
+        "mo_ta": "Cao ốc Res 11, số 205 Lạc Long Quân, Phường Bình Thới, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24458,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "31",
+        "ten": "PGD Đảo Kim Cương",
+        "trang_thai": 1,
+        "mo_ta": "Căn nhà LK3-23, Lô 23 SAIGON MYSTERY VILLAS, Số 60 Bát Nàn, Phường Bình Trưng, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24505,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "32",
+        "ten": "Chi nhánh Bình Trưng",
+        "trang_thai": 1,
+        "mo_ta": "55-56 đường Song Hành, Phường Bình Trưng, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24505,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "33",
+        "ten": "PGD Phú Nhuận",
+        "trang_thai": 1,
+        "mo_ta": "187 Phan Xích Long, Phường Cầu Kiệu, TP Hồ Chí Minh",
+        "ma_phuong_xa": 24483,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "34",
+        "ten": "PGD Hoàng Văn Thụ",
+        "trang_thai": 1,
+        "mo_ta": "Một phần tầng trệt nhà số 75 đường Hoàng Văn Thụ, Phường Cầu Kiệu, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24483,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "35",
+        "ten": "PGD Phan Đình Phùng",
+        "trang_thai": 1,
+        "mo_ta": "Số 303 đường Phan Đình Phùng, Phường Cầu Kiệu, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24483,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "36",
+        "ten": "PGD Bến Nghé",
+        "trang_thai": 1,
+        "mo_ta": "số 569 đường Trần Hưng Đạo, Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24433,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "37",
+        "ten": "PGD Nguyễn Trãi",
+        "trang_thai": 1,
+        "mo_ta": "214/B55 Nguyễn Trãi, Phường Cầu Ông Lãnh, Hồ Chí Minh",
+        "ma_phuong_xa": 24433,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "38",
+        "ten": "PGD Kim Biên",
+        "trang_thai": 1,
+        "mo_ta": "Số 280-282 Hải Thượng Lãn Ông, Phường Chợ Lớn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24442,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "39",
+        "ten": "Chi nhánh Chợ Lớn",
+        "trang_thai": 1,
+        "mo_ta": "2A-2B-2C Lý Thường Kiệt, phường Chợ Lớn, Thành phố Hồ Chí Minh.",
+        "ma_phuong_xa": 24442,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "40",
+        "ten": "PGD Trần Hưng Đạo",
+        "trang_thai": 1,
+        "mo_ta": "821– 823 đường Trần Hưng Đạo, phường Chợ Quán, Thành phố Hồ Chí Minh.",
+        "ma_phuong_xa": 24440,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "41",
+        "ten": "PGD Lê Hồng Phong",
+        "trang_thai": 1,
+        "mo_ta": "Số 182 đường Lê Hồng Phong, Phường Chợ Quán, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24440,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "42",
+        "ten": "PGD Dĩ An",
+        "trang_thai": 1,
+        "mo_ta": "Số 28, đường M, khu Trung tâm Hành chính, khu phố Nhị Đồng 2, phường Dĩ An, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24396,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "43",
+        "ten": "Chi nhánh Dĩ An",
+        "trang_thai": 1,
+        "mo_ta": "Số 121, đường ĐT 743B, khu phố Thống Nhất 1, phường Dĩ An, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24396,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "44",
+        "ten": "PGD Bắc Dĩ An",
+        "trang_thai": 1,
+        "mo_ta": "Số 43 đường Lê Hồng Phong, khu phố Đông Chiêu, phường Dĩ An, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24396,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "45",
+        "ten": "PGD Nam Dĩ An",
+        "trang_thai": 1,
+        "mo_ta": "Số 124 Nguyễn Trãi, Khu phố Thống Nhất 1, phường Dĩ An, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24396,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "46",
+        "ten": "Chi nhánh Dĩ An",
+        "trang_thai": 1,
+        "mo_ta": "Số 16 đường Lê Trọng Tấn, khu phố Bình Đường 2, phường Dĩ An, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24396,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "47",
+        "ten": "PGD Nguyễn Tri Phương",
+        "trang_thai": 1,
+        "mo_ta": "Số 255-257 đường Nguyễn Tri Phương, phường Diên Hồng, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24454,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "48",
+        "ten": "PGD Đông Dĩ An",
+        "trang_thai": 1,
+        "mo_ta": "Số 50/10 khu phố Đông A, phường Đông Hòa, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24395,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "49",
+        "ten": "Chi nhánh Đông Hưng Thuận",
+        "trang_thai": 1,
+        "mo_ta": "Số 155 - 155A đường Trường Chinh, phường Đông Hưng Thuận, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24461,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "50",
+        "ten": "PGD Phổ Quang",
+        "trang_thai": 1,
+        "mo_ta": "Số 119A và 119B Đường Phổ Quang, Phường Đức Nhuận, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24482,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "51",
+        "ten": "PGD Điện Biên Phủ",
+        "trang_thai": 1,
+        "mo_ta": "Số 227 đường Điện Biên Phủ, phường Gia Định, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24471,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "52",
+        "ten": "Chi nhánh Gia Định",
+        "trang_thai": 1,
+        "mo_ta": "22F-24 Phan Đăng Lưu, phường Gia Định, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24471,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "53",
+        "ten": "PGD Thống Nhất",
+        "trang_thai": 1,
+        "mo_ta": "Số 255A2 - 255A3 Đường Nguyễn Văn Lượng, Phường Gò Vấp, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24478,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "54",
+        "ten": "PGD Bình Triệu",
+        "trang_thai": 1,
+        "mo_ta": "200A Quốc lộ 13, phường Hiệp Bình, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24496,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "55",
+        "ten": "PGD Vạn Phúc",
+        "trang_thai": 1,
+        "mo_ta": "156 đường 16, Khu nhà Đông Nam, Khu phố 22, phường Hiệp Bình, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24496,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "56",
+        "ten": "PGD Lạc Long Quân",
+        "trang_thai": 1,
+        "mo_ta": "Số 479 -481-483 Lạc Long Quân, phường Hòa Bình, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24459,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "57",
+        "ten": "PGD Cách Mạng Tháng Tám",
+        "trang_thai": 1,
+        "mo_ta": "283B – 283C Cách Mạng Tháng Tám, Phường Hòa Hưng, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24456,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "58",
+        "ten": "Chi nhánh Hòa Hưng",
+        "trang_thai": 1,
+        "mo_ta": "664 Sư Vạn Hạnh, Phường Hòa Hưng, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24456,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "59",
+        "ten": "PGD Cao Thắng",
+        "trang_thai": 1,
+        "mo_ta": "316 - 318 Cao Thắng nối dài, Phường Hòa Hưng, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24456,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "60",
+        "ten": "PGD Thuận An",
+        "trang_thai": 1,
+        "mo_ta": "Số 53C, đường Nguyễn Văn Tiết, tổ 16, khu phố Bình Hòa, phường Lái Thiêu, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24401,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "61",
+        "ten": "PGD Phố Đông",
+        "trang_thai": 1,
+        "mo_ta": "Tòa nhà dịch vụ Linh Trung I – Joy Citipoint, Lô 99 Khu chế xuất Linh Trung I, phường Linh Xuân, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24499,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "62",
+        "ten": "PGD Vinhomes Grand Park",
+        "trang_thai": 1,
+        "mo_ta": "Số T3-15 thuộc dự án khu dân cư và Công viên Phước Thiện (Vinhomes Grand Park), phường Long Bình, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24501,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "63",
+        "ten": "Chi nhánh Nhiêu Lộc",
+        "trang_thai": 1,
+        "mo_ta": "13 – 13 Bis Kỳ Đồng, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24436,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "64",
+        "ten": "Chi nhánh Phú Mỹ",
+        "trang_thai": 1,
+        "mo_ta": "Số 2315 đường Độc Lập, phường Phú Mỹ, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24374,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "65",
+        "ten": "PGD Mỹ Xuân",
+        "trang_thai": 1,
+        "mo_ta": "Thửa đất số 8, tờ bản đồ số 9, Quốc lộ 51, tổ 5, khu phố Phước Lập, phường Phú Mỹ, Tp Hồ Chí Minh",
+        "ma_phuong_xa": 24374,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "66",
+        "ten": "PGD Lê Văn Sỹ",
+        "trang_thai": 1,
+        "mo_ta": "188B Lê Văn Sỹ, Phường Phú Nhuận, TP Hồ Chí Minh",
+        "ma_phuong_xa": 24484,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "67",
+        "ten": "Chi nhánh Phú Nhuận",
+        "trang_thai": 1,
+        "mo_ta": "Số 285 đường Nguyễn Văn Trỗi, Phường Phú Nhuận, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24484,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "68",
+        "ten": "PGD Nguyễn Văn Trỗi",
+        "trang_thai": 1,
+        "mo_ta": "Số 66A-66B Nguyễn Văn Trỗi, phường Phú Nhuận, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24484,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "69",
+        "ten": "PGD Nguyễn Sơn",
+        "trang_thai": 1,
+        "mo_ta": "67-67A Nguyễn Sơn, Phường Phú Thạnh, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24495,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "70",
+        "ten": "PGD Lũy Bán Bích",
+        "trang_thai": 1,
+        "mo_ta": "581-583 Lũy Bán Bích, Phường Phú Thạnh, Thành phố Hồ Chí Minh, Việt Nam.",
+        "ma_phuong_xa": 24495,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "71",
+        "ten": "PGD Lê Đại Hành",
+        "trang_thai": 1,
+        "mo_ta": "245 – 247 đường Lê Đại Hành, Phường Phú Thọ, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24460,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "72",
+        "ten": "PGD Tân Sơn Nhì",
+        "trang_thai": 1,
+        "mo_ta": "95 Gò Dầu, Phường Phú Thọ Hòa, Thành phố Hồ Chí Minh, Việt Nam.",
+        "ma_phuong_xa": 24493,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "73",
+        "ten": "PGD Phước Long",
+        "trang_thai": 1,
+        "mo_ta": "Số 133A đường Đỗ Xuân Hợp, phường Phước Long, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24506,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "74",
+        "ten": "PGD Rạch Dừa",
+        "trang_thai": 1,
+        "mo_ta": "Số 655-657 đường 30/4, phường Rạch Dừa, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24370,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "75",
+        "ten": "PGD Đồng Khởi",
+        "trang_thai": 1,
+        "mo_ta": "Phòng 03, Lầu 01, Tòa cao ốc The Metropolitan, số 235 Đồng Khởi, Phường Sài Gòn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "76",
+        "ten": "PGD Lê Thánh Tôn",
+        "trang_thai": 1,
+        "mo_ta": "Tầng trệt tòa nhà Gemadept - Số 2 Đường Lê Thánh Tôn, Phường Sài Gòn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "77",
+        "ten": "PGD Tôn Đức Thắng",
+        "trang_thai": 1,
+        "mo_ta": "P110, Saigon Trade Center, 37 Tôn Đức Thắng, Phường Sài Gòn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "78",
+        "ten": "PGD Võ Văn Kiệt",
+        "trang_thai": 1,
+        "mo_ta": "Số 10 Đường Võ Văn Kiệt, Phường Sài Gòn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "79",
+        "ten": "Chi nhánh Sài Gòn",
+        "trang_thai": 1,
+        "mo_ta": "Một phần tầng hầm B1, một phần tầng trệt, trọn tầng lửng, tầng lầu 01, 02, 03, 04, 05, 07 và 08 tòa nhà VBB, số 5 Công Trường Mê Linh, Phường Sài Gòn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "80",
+        "ten": "PGD Vinhomes BaSon",
+        "trang_thai": 1,
+        "mo_ta": "Căn biệt thự VIC1 14, Vinhomes Golden River, số 02 Tôn Đức Thắng, Phường Sài Gòn, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "81",
+        "ten": "PGD Mạc Đĩnh Chi",
+        "trang_thai": 1,
+        "mo_ta": "Tầng trệt tòa nhà PVFCCO Tower số 43 Mạc Đĩnh Chi, Phường Sài Gòn Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "82",
+        "ten": "PGD Nguyễn Thị Minh Khai",
+        "trang_thai": 1,
+        "mo_ta": "Số 2A Nguyễn Thị Minh Khai, Phường Sài Gòn, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24430,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "83",
+        "ten": "PGD Linh Trung",
+        "trang_thai": 1,
+        "mo_ta": "Lô 83, Khu chế xuất Linh Trung II, phường Tam Bình, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24498,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "84",
+        "ten": "PGD Nguyễn An Ninh",
+        "trang_thai": 1,
+        "mo_ta": "Số GA-01,02&03, Vũng Tàu GateWay, đường 3/2, khu đô thị Chí Linh, phường Tam Thắng, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24369,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "85",
+        "ten": "PGD Bàu Cát",
+        "trang_thai": 1,
+        "mo_ta": "240-242-244 Nguyễn Hồng Đào, Phường Tân Bình, Thành phố Hồ Chí Minh, Việt Nam.",
+        "ma_phuong_xa": 24489,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "86",
+        "ten": "PGD ETown",
+        "trang_thai": 1,
+        "mo_ta": "Phòng G1, Tầng Trệt, Tòa nhà Etown 5, Số 364 Cộng Hòa, Phường Tân Bình, Thành phố Hồ Chí Minh, Việt Nam.",
+        "ma_phuong_xa": 24489,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "87",
+        "ten": "PGD Tân Phú",
+        "trang_thai": 1,
+        "mo_ta": "Số 979 đường Nguyễn Thị Minh Khai, khu phố Tân Phú 2, phường Tân Đông Hiệp, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24397,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "88",
+        "ten": "PGD Tân Uyên",
+        "trang_thai": 1,
+        "mo_ta": "Lô DV-A11, đường D5, Khu công nghiệp Nam Tân Uyên, Phường Tân Hiệp, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24410,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "89",
+        "ten": "PGD Mỹ Toàn",
+        "trang_thai": 1,
+        "mo_ta": "Căn hộ Shophouse số 1397, Khu Mỹ Khánh 2-H4-2, đường Nguyễn Văn Linh, phường Tân Hưng, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24450,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "90",
+        "ten": "Chi nhánh Tân Hưng",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 (trệt), Tầng 2, Tầng 3, Tầng 4, Tòa nhà V6, Plot V, Khu đô thị mới Him Lam, số 23 đường Nguyễn Hữu Thọ, phường Tân Hưng, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24450,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "91",
+        "ten": "PGD Grand View",
+        "trang_thai": 1,
+        "mo_ta": "Số 165-167 Nguyễn Đức Cảnh, phường Tân Hưng, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24450,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "92",
+        "ten": "PGD Phú Mỹ Hưng",
+        "trang_thai": 1,
+        "mo_ta": "Tầng trệt và tầng 2, Số A0.04 & A0.03, Lô C13B, số 6 đường Raymondienne, khu phố 6, phường Tân Mỹ, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24449,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "93",
+        "ten": "PGD Tân Mỹ",
+        "trang_thai": 1,
+        "mo_ta": "Căn shop SO-04 & SP-05 Tầng triệt (Tầng 1), Khối nhà D, khu phố Reverside Residence (Lô P5), số 184-186 đường Nguyễn Lương Bằng, phường Tân Mỹ, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24449,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "94",
+        "ten": "PGD Phước Hòa",
+        "trang_thai": 1,
+        "mo_ta": "Đường Quốc lộ 51, Phường Tân Phước, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24377,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "95",
+        "ten": "PGD Sân bay Tân Sơn Nhất",
+        "trang_thai": 1,
+        "mo_ta": "Số 40 đường Phan Đình Giót, phường Tân Sơn Hòa, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24485,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "96",
+        "ten": "PGD Lý Thường Kiệt",
+        "trang_thai": 1,
+        "mo_ta": "454 Lý Thường Kiệt, Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh, Việt Nam.",
+        "ma_phuong_xa": 24486,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "97",
+        "ten": "PGD Tân Thuận",
+        "trang_thai": 1,
+        "mo_ta": "Khu chế xuất Tân Thuận, phường Tân Thuận, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24447,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "98",
+        "ten": "Chi nhánh Tăng Nhơn Phú",
+        "trang_thai": 1,
+        "mo_ta": "415 Lê Văn Việt, Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24500,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "99",
+        "ten": "PGD An Tây",
+        "trang_thai": 1,
+        "mo_ta": "Đường DT 744, phường Tây Nam, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24414,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "100",
+        "ten": "Chi nhánh Tây Thạnh",
+        "trang_thai": 1,
+        "mo_ta": "108 Tây Thạnh, Phường Tây Thạnh, Thành phố Hồ Chí Minh, Việt Nam.",
+        "ma_phuong_xa": 24491,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "101",
+        "ten": "PGD Pearl Plaza",
+        "trang_thai": 1,
+        "mo_ta": "L1-02, Tầng 1, Tòa nhà Pearl Plaza, 561A đường Điện Biên Phủ, phường Thạnh Mỹ Tây, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24474,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "102",
+        "ten": "PGD Sài Gòn Pearl",
+        "trang_thai": 1,
+        "mo_ta": "Tầng trệt tòa nhà S1-2-3 Shophouse Khu Sài Gòn Pearl, số 92 Nguyễn Hữu Cảnh, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24474,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "103",
+        "ten": "PGD Vinhomes Central Park",
+        "trang_thai": 1,
+        "mo_ta": "Tầng trệt (nhà dịch vụ) và tầng 1 (căn hộ ) số L1-0.04  tòa nhà Landmark 1, Khu đô thị Vinhomes Central Park, Số 720 Điện Biên Phủ, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24474,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "104",
+        "ten": "PGD Bình Thạnh",
+        "trang_thai": 1,
+        "mo_ta": "136-138 Nguyễn Gia Trí, phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh.",
+        "ma_phuong_xa": 24474,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "105",
+        "ten": "PGD Quang Trung",
+        "trang_thai": 1,
+        "mo_ta": "659 Quang Trung, Phường Thông Tây Hội, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24480,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "106",
+        "ten": "PGD Thủ Dầu Một",
+        "trang_thai": 1,
+        "mo_ta": "Số 516 đường Cách Mạng Tháng Tám, Phường Thủ Dầu Một, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24405,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "107",
+        "ten": "Chi nhánh Thủ Dầu Một",
+        "trang_thai": 1,
+        "mo_ta": "Số 185-187 Đại lộ Bình Dương, Phường Thủ Dầu Một, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24405,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "108",
+        "ten": "Chi nhánh Thủ Đức",
+        "trang_thai": 1,
+        "mo_ta": "Số 50A, đường Đặng Văn Bi, Khu phố 31, Phường Thủ Đức, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24497,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "109",
+        "ten": "PGD Bắc Thuận An",
+        "trang_thai": 1,
+        "mo_ta": "Số 1/379 khu phố Hòa Lân 1, phường Thuận Giao, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24399,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "110",
+        "ten": "PGD Tô Ký",
+        "trang_thai": 1,
+        "mo_ta": "Một phần Tầng Trệt Tòa nhà Orbital, Lô 42, đường số 3 Công viên phần mềm Quang Trung, Phường Trung Mỹ Tây, Thành phố Hồ Chí Minh, Việt Nam.",
+        "ma_phuong_xa": 24462,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "111",
+        "ten": "PGD KCN Tân Bình",
+        "trang_thai": 1,
+        "mo_ta": "Lô 3A Đường CN7, Khu công nghiệp Tân Bình, phường Vĩnh Tân, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24407,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "112",
+        "ten": "PGD VSIP II",
+        "trang_thai": 1,
+        "mo_ta": "Lô DV6-1, mặt đường Dân Chủ, Khu công nghiệp VSIP 2, phường Vĩnh Tân, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24407,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "113",
+        "ten": "PGD Nguyễn Văn Trỗi",
+        "trang_thai": 1,
+        "mo_ta": "169 Nguyễn Văn Trỗi, phường  Vũng Tàu, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24368,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "114",
+        "ten": "Chi nhánh Vũng Tàu",
+        "trang_thai": 1,
+        "mo_ta": "Số 27 Trần Hưng Đạo, phường Vũng Tàu, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24368,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "115",
+        "ten": "PGD Ngô Gia Tự",
+        "trang_thai": 1,
+        "mo_ta": "73-75 đường Ngô Gia Tự, phường Vườn Lài, Thành phố Hồ Chí Minh.",
+        "ma_phuong_xa": 24455,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "116",
+        "ten": "PGD Nhà Rồng",
+        "trang_thai": 1,
+        "mo_ta": "Số 49 đường Đoàn Như Hài, phường Xóm Chiếu, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24437,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "117",
+        "ten": "PGD Bến Thành",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 và tầng lửng tòa nhà số 78-80 Cách Mạng Tháng Tám, phường Xuân Hòa, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24435,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "118",
+        "ten": "PGD Võ Văn Tần",
+        "trang_thai": 1,
+        "mo_ta": "Tầng trệt tòa nhà Estar số 147-149 Võ Văn Tần, phường Xuân Hòa, Thành phố Hồ Chí Minh.",
+        "ma_phuong_xa": 24435,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "119",
+        "ten": "PGD Hai Bà Trưng",
+        "trang_thai": 1,
+        "mo_ta": "139 Hai Bà Trưng, Phường Xuân Hòa, Hồ Chí Minh",
+        "ma_phuong_xa": 24435,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "120",
+        "ten": "PGD Trần Quốc Toản",
+        "trang_thai": 1,
+        "mo_ta": "Số 83 Trần Quốc Toản, Phường Xuân Hòa,Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24435,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "121",
+        "ten": "Chi nhánh Xuân Hòa",
+        "trang_thai": 1,
+        "mo_ta": "72 Phạm Ngọc Thạch, Phường Xuân Hòa, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24435,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "122",
+        "ten": "PGD Nam Hóc Môn",
+        "trang_thai": 1,
+        "mo_ta": "Số 1821A đường Nguyễn Ảnh Thủ, Ấp Trung Lân, xã Bà Điểm, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24528,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "123",
+        "ten": "PGD Nguyễn Ảnh Thủ",
+        "trang_thai": 1,
+        "mo_ta": "144/1 và 144/2 Nguyễn Ảnh Thủ, Ấp Trung Chánh 2, xã Bà Điểm, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24528,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "124",
+        "ten": "PGD Bắc Tân Uyên",
+        "trang_thai": 1,
+        "mo_ta": "Thửa đất số 267, tờ bản đồ số 25, Đường ĐH411, xã Bắc Tân Uyên, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24418,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "125",
+        "ten": "PGD Bàu Bàng",
+        "trang_thai": 1,
+        "mo_ta": "Số A3-17 – A3-18 đường NC, Khu đô thị Bàu Bàng, ấp Đồng Sổ, xã Bàu Bàng, TP. Hồ Chí Minh",
+        "ma_phuong_xa": 24425,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "126",
+        "ten": "PGD Trung Sơn",
+        "trang_thai": 1,
+        "mo_ta": "Một phần căn nhà số 2-4-6 đường số 9A, khu dân cư Trung Sơn, ấp 4B, xã Bình Hưng, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24514,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "127",
+        "ten": "PGD Bình Hưng",
+        "trang_thai": 1,
+        "mo_ta": "Số 485 Quốc Lộ 50,  Ấp 13, xã Bình Hưng, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24514,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "128",
+        "ten": "Chi nhánh Bình Hưng",
+        "trang_thai": 1,
+        "mo_ta": "321 - 323 - 325 đường Phạm Hùng, khu dân cư Him Lam, Ấp 39, Xã Bình Hưng, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24514,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "129",
+        "ten": "PGD Dầu Tiếng",
+        "trang_thai": 1,
+        "mo_ta": "Số 262, đường 13/3, xã Dầu Tiếng, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24428,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "130",
+        "ten": "Chi nhánh Đông Thạnh",
+        "trang_thai": 1,
+        "mo_ta": "Số 30/11G đường Tô Ký, xã Đông Thạnh, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24525,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "131",
+        "ten": "PGD Hiệp Phước",
+        "trang_thai": 1,
+        "mo_ta": "Số 267 Nguyễn Văn Tạo, Ấp 16, Xã Hiệp Phước, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24530,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "132",
+        "ten": "PGD Xuyên Mộc",
+        "trang_thai": 1,
+        "mo_ta": "Số 10, Quốc lộ 55, Ấp Phước Hòa, Xã Hồ Tràm, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24386,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "133",
+        "ten": "PGD Tân Hóc Môn",
+        "trang_thai": 1,
+        "mo_ta": "Số 57 đường Lý Thường Kiệt, khu phố 2, xã Hóc Môn, thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24526,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "134",
+        "ten": "PGD Long Hải",
+        "trang_thai": 1,
+        "mo_ta": "Số 12, Tổ 8, Ấp Lò Vôi, Xã Long Hải, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24391,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "135",
+        "ten": "PGD Châu Đức",
+        "trang_thai": 1,
+        "mo_ta": "Số 268 đường Hội Bài - Phước Tân, thôn Đức Mỹ, xã Ngãi Giao, Tp. Hồ Chí Minh",
+        "ma_phuong_xa": 24380,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "136",
+        "ten": "PGD Bình Minh",
+        "trang_thai": 1,
+        "mo_ta": "Số 55 - 57 khu dân cư Phú Long, phân khu số 8, đường Nguyễn Hữu Thọ, ấp 5, xã Nhà Bè, Thành phố Hồ Chí Minh, Việt Nam",
+        "ma_phuong_xa": 24529,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "137",
+        "ten": "PGD Nhà Bè",
+        "trang_thai": 1,
+        "mo_ta": "Số 931 Lê Văn Lương, Ấp 73, Xã Nhà Bè, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24529,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "138",
+        "ten": "Chi nhánh Nhà Bè",
+        "trang_thai": 1,
+        "mo_ta": "Số 1943-1945  Huỳnh Tấn Phát, Ấp 4, Xã Nhà Bè, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24529,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "139",
+        "ten": "PGD Phú Giáo",
+        "trang_thai": 1,
+        "mo_ta": "Thửa đất số 1032, tờ bản đồ số 20, đường ĐT 741, xã Phước Hòa, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24422,
+        "ma_tinh": "81"
+    },
+    {
+        "ma": "140",
+        "ten": "PGD Bình Chánh",
+        "trang_thai": 1,
+        "mo_ta": "Căn C2-1.10, Tầng 1, tháp C2 thuộc Dự án Westgate có số nhà: 0.10 tại Trệt, tháp C2, khối C, dự án Khu Trung tâm thương mại dịch vụ và Nhà ở, Ấp 58, xã Tân Nhựt, Thành phố Hồ Chí Minh",
+        "ma_phuong_xa": 24511,
+        "ma_tinh": "81"
+    }
+]

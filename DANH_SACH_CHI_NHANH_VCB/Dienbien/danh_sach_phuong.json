@@ -1,0 +1,272 @@
+[
+    {
+        "id": 22279,
+        "ten": "Phường Điện Biên Phủ",
+        "tenNganGon": "Điện Biên Phủ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22281,
+        "ten": "Phường Mường Lay",
+        "tenNganGon": "Mường Lay",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22315,
+        "ten": "Xã Sín Thầu",
+        "tenNganGon": "Sín Thầu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22314,
+        "ten": "Xã Mường Nhé",
+        "tenNganGon": "Mường Nhé",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22317,
+        "ten": "Xã Nậm Kè",
+        "tenNganGon": "Nậm Kè",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22316,
+        "ten": "Xã Mường Toong",
+        "tenNganGon": "Mường Toong",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22318,
+        "ten": "Xã Quảng Lâm",
+        "tenNganGon": "Quảng Lâm",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22309,
+        "ten": "Xã Mường Chà",
+        "tenNganGon": "Mường Chà",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22310,
+        "ten": "Xã Nà Hỳ",
+        "tenNganGon": "Nà Hỳ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22298,
+        "ten": "Xã Na Sang",
+        "tenNganGon": "Na Sang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22312,
+        "ten": "Xã Chà Tở",
+        "tenNganGon": "Chà Tở",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22311,
+        "ten": "Xã Nà Bủng",
+        "tenNganGon": "Nà Bủng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22299,
+        "ten": "Xã Mường Tùng",
+        "tenNganGon": "Mường Tùng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22300,
+        "ten": "Xã Pa Ham",
+        "tenNganGon": "Pa Ham",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22301,
+        "ten": "Xã Nậm Nèn",
+        "tenNganGon": "Nậm Nèn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22313,
+        "ten": "Xã Si Pa Phìn",
+        "tenNganGon": "Si Pa Phìn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22302,
+        "ten": "Xã Mường Pồn",
+        "tenNganGon": "Mường Pồn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22303,
+        "ten": "Xã Na Son",
+        "tenNganGon": "Na Son",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22304,
+        "ten": "Xã Xa Dung",
+        "tenNganGon": "Xa Dung",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22306,
+        "ten": "Xã Mường Luân",
+        "tenNganGon": "Mường Luân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22293,
+        "ten": "Xã Tủa Chùa",
+        "tenNganGon": "Tủa Chùa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22296,
+        "ten": "Xã Tủa Thàng",
+        "tenNganGon": "Tủa Thàng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22294,
+        "ten": "Xã Sín Chải",
+        "tenNganGon": "Sín Chải",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22295,
+        "ten": "Xã Sính Phình",
+        "tenNganGon": "Sính Phình",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22297,
+        "ten": "Xã Sáng Nhè",
+        "tenNganGon": "Sáng Nhè",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22288,
+        "ten": "Xã Tuần Giáo",
+        "tenNganGon": "Tuần Giáo",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22319,
+        "ten": "Xã Mường Ảng",
+        "tenNganGon": "Mường Ảng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22291,
+        "ten": "Xã Pú Nhung",
+        "tenNganGon": "Pú Nhung",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22290,
+        "ten": "Xã Mường Mùn",
+        "tenNganGon": "Mường Mùn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22292,
+        "ten": "Xã Chiềng Sinh",
+        "tenNganGon": "Chiềng Sinh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22289,
+        "ten": "Xã Quài Tở",
+        "tenNganGon": "Quài Tở",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22321,
+        "ten": "Xã Búng Lao",
+        "tenNganGon": "Búng Lao",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22322,
+        "ten": "Xã Mường Lạn",
+        "tenNganGon": "Mường Lạn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22320,
+        "ten": "Xã Nà Tấu",
+        "tenNganGon": "Nà Tấu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22278,
+        "ten": "Xã Mường Phăng",
+        "tenNganGon": "Mường Phăng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22282,
+        "ten": "Xã Thanh Nưa",
+        "tenNganGon": "Thanh Nưa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22280,
+        "ten": "Phường Mường Thanh",
+        "tenNganGon": "Mường Thanh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22284,
+        "ten": "Xã Thanh Yên",
+        "tenNganGon": "Thanh Yên",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22283,
+        "ten": "Xã Thanh An",
+        "tenNganGon": "Thanh An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22285,
+        "ten": "Xã Sam Mứn",
+        "tenNganGon": "Sam Mứn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22286,
+        "ten": "Xã Núa Ngam",
+        "tenNganGon": "Núa Ngam",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22287,
+        "ten": "Xã Mường Nhà",
+        "tenNganGon": "Mường Nhà",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22305,
+        "ten": "Xã Pu Nhi",
+        "tenNganGon": "Pu Nhi",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22308,
+        "ten": "Xã Phình Giàng",
+        "tenNganGon": "Phình Giàng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22307,
+        "ten": "Xã Tìa Dình",
+        "tenNganGon": "Tìa Dình",
+        "capDiaChinh": "P"
+    }
+]

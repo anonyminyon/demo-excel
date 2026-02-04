@@ -1,0 +1,220 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Bắc Hồng Lĩnh",
+            "sortTitle": "phường bắc hồng lĩnh",
+            "branches": [
+                {
+                    "id": "{0F1258E9-ECA3-4450-A446-7C424C1FF964}",
+                    "title": "PGD Hồng Lĩnh",
+                    "branch_name": "Hà Tĩnh - PGD Hồng Lĩnh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3838868",
+                    "leader": "TP. Lê Gia Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 52, đường Trần Phú, phường Bắc Hồng Lĩnh, tỉnh Hà Tĩnh",
+                    "longitude": "105.7019892",
+                    "latitude": "18.5299446",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hoành Sơn",
+            "sortTitle": "phường hoành sơn",
+            "branches": [
+                {
+                    "id": "{EA1A4134-2EC4-42F8-AFF1-FC106F836689}",
+                    "title": "PGD Vũng Áng",
+                    "branch_name": "Hà Tĩnh - PGD Vũng Áng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3867799 - 0239.3868999",
+                    "leader": "TP. Nguyễn Xuân Hoàng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Đường Lê Thái Tổ, phường Hoành Sơn, tỉnh Hà Tĩnh",
+                    "longitude": "106.4006200",
+                    "latitude": "18.0258480",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Sông Trí",
+            "sortTitle": "phường sông trí",
+            "branches": [
+                {
+                    "id": "{F713E7C7-01BC-46A2-A5B1-2DCC976CB33F}",
+                    "title": "PGD Kỳ Anh",
+                    "branch_name": "Hà Tĩnh - PGD Kỳ Anh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3868568 - 0239.3869896",
+                    "leader": "TP. Nguyễn Hữu Quân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 172, đường Lê Đại Hành, phường Sông Trí, tỉnh Hà Tĩnh",
+                    "longitude": "106.2897950",
+                    "latitude": "18.0747280",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thành Sen",
+            "sortTitle": "phường thành sen",
+            "branches": [
+                {
+                    "id": "{C709D75D-9979-423F-83AD-6E764E04C444}",
+                    "title": "PGD Phan Đình Phùng",
+                    "branch_name": "Hà Tĩnh - PGD Phan Đình Phùng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3777995 - 0239.3777996",
+                    "leader": "TP. Trần Thị Hồng Thắm",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 11, đường phan Đình Phùng, phường Thành Thành Sen, Tỉnh Hà Tĩnh",
+                    "longitude": "105.896790",
+                    "latitude": "18.3388920",
+                    "distance": null
+                },
+                {
+                    "id": "{83CFCA04-1C5B-4DF6-A3A6-E02668E4D338}",
+                    "title": "PGD Tân Giang",
+                    "branch_name": "Hà Tĩnh - PGD Tân Giang",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3880979 - 0239.3777586",
+                    "leader": "TP. Lê Thị Nhàn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 18, đường Đặng Dung, phường Thành Sen, tỉnh Hà Tĩnh",
+                    "longitude": "105.9052730",
+                    "latitude": "18.3388020",
+                    "distance": null
+                },
+                {
+                    "id": "{D644DCCF-1A42-45B4-8C75-FADB183A7819}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hà Tĩnh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3857003 - 0239.3777886 - 0239.3777660 - 0239.3777661",
+                    "leader": "GĐ.Phan Viết Phong",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 02, đường Nguyễn Thị Minh Khai, phường Thành Sen, tỉnh Hà Tĩnh",
+                    "longitude": "105.8905940",
+                    "latitude": "18.3433760",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Cẩm Xuyên",
+            "sortTitle": "xã cẩm xuyên",
+            "branches": [
+                {
+                    "id": "{84AEC3B8-DB5B-4842-AC97-966A6B550BB2}",
+                    "title": "PGD Cẩm Xuyên",
+                    "branch_name": "Hà Tĩnh - PGD Cẩm Xuyên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3761988 - 0239.3761987",
+                    "leader": "TP. Trần Thị Tuyết",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 149 đường Hà Huy Tập, xã Cẩm Xuyên, tỉnh Hà Tĩnh",
+                    "longitude": "105.9990556",
+                    "latitude": "18.2516389",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Can Lộc",
+            "sortTitle": "xã can lộc",
+            "branches": [
+                {
+                    "id": "{8990E6E4-3CC9-4F94-AF75-46F86E21F739}",
+                    "title": "PGD Can Lộc",
+                    "branch_name": "Hà Tĩnh - PGD Can Lộc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3636637 - 0239.3636638",
+                    "leader": "TP.Bùi Quang Đạt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 21, đường Nguyễn Huệ, xã Can Lộc, tỉnh Hà Tĩnh",
+                    "longitude": "105.775333",
+                    "latitude": "18.4488056",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đức Thọ",
+            "sortTitle": "xã đức thọ",
+            "branches": [
+                {
+                    "id": "{CFDFEC7C-44EA-4297-9625-DA6AA8E3DE8F}",
+                    "title": "PGD Đức Thọ",
+                    "branch_name": "Hà Tĩnh - PGD Đức Thọ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3546768 - 0239.3546868",
+                    "leader": "TP. Tống Hải Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 82, đường Yên Trung, xã Đức Thọ, tỉnh Hà Tĩnh",
+                    "longitude": "105.8676680",
+                    "latitude": "18.3648240",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hương Sơn",
+            "sortTitle": "xã hương sơn",
+            "branches": [
+                {
+                    "id": "{6E27A5F7-5A10-4A7B-9B41-A3A51852193D}",
+                    "title": "PGD Hương Sơn",
+                    "branch_name": "Hà Tĩnh - PGD Hương Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3518995 - 0239.3518998",
+                    "leader": "TP. Nguyễn Văn Hiền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Đường Nguyễn Trãi, xã Hương Sơn, tỉnh Hà Tĩnh",
+                    "longitude": "105.4272540",
+                    "latitude": "18.5094510",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Nghi Xuân",
+            "sortTitle": "xã nghi xuân",
+            "branches": [
+                {
+                    "id": "{82F64332-86AC-436A-B590-093FDBC8734E}",
+                    "title": "PGD Nghi Xuân",
+                    "branch_name": "Hà Tĩnh - PGD Nghi Xuân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3825789",
+                    "leader": "PTP PT. Lê Đức Mạnh Hiền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Đường Nguyễn Du, thôn An Tiên, xã Nghi Xuân, tỉnh Hà Tĩnh",
+                    "longitude": "105.727995",
+                    "latitude": "18.657200",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Thạch Hà",
+            "sortTitle": "xã thạch hà",
+            "branches": [
+                {
+                    "id": "{3196226D-16EB-440A-A7E9-A08E08E940C9}",
+                    "title": "PGD Thạch Hà",
+                    "branch_name": "Hà Tĩnh - PGD Thạch Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0239.3513888 - 0239.3512666",
+                    "leader": "TP. Võ Văn Đài",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 12-12A Chợ Cày, đường Lý Tự Trọng, xã Thạch Hà, tỉnh Hà Tĩnh",
+                    "longitude": "105.8676680",
+                    "latitude": "18.3648240",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

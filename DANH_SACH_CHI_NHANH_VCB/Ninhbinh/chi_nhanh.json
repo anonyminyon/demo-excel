@@ -1,0 +1,315 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Đồng Văn",
+            "sortTitle": "phường đồng văn",
+            "branches": [
+                {
+                    "id": "{8B7523AD-38A9-46C6-B9B0-C5A39ADFA87D}",
+                    "title": "PGD Đồng Văn",
+                    "branch_name": "Hà Nam - PGD Đồng Văn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0226 361 6699",
+                    "leader": "TP. Nguyễn Thanh Loan",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Tầng 1, 2  Khu dịch vụ thương mại và nhà ở cho chuyên gia nước ngoài, Khu công nghiệp Đồng Văn 1, Phường Đồng Văn, tỉnh Ninh Bình",
+                    "longitude": "105.9241006",
+                    "latitude": "20.6450905",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Duy Tiên",
+            "sortTitle": "phường duy tiên",
+            "branches": [
+                {
+                    "id": "{F55CFC56-8696-4549-A0A8-B1F87A719C24}",
+                    "title": "PGD Hòa Mạc",
+                    "branch_name": "Hà Nam - PGD Hòa Mạc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0226 361 6866",
+                    "leader": "TP. Bùi Đức Long",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Thửa đất số 95, tờ bản đồ số 2, phường Duy Tiên, tỉnh Ninh Bình",
+                    "longitude": "105.9994660",
+                    "latitude": "20.6421980",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hoa Lư",
+            "sortTitle": "phường hoa lư",
+            "branches": [
+                {
+                    "id": "{AA8EF242-4FEF-4379-9A1F-EFD1BC618F9D}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Ninh Bình - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0229.3894444",
+                    "leader": "GĐ. Hà Đức Quân",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 17:00. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 1069 đường Trần Hưng Đạo, Phường Hoa Lư, Tỉnh Ninh Bình",
+                    "longitude": "105.9740032",
+                    "latitude": "20.2523736",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Kim Thanh",
+            "sortTitle": "phường kim thanh",
+            "branches": [
+                {
+                    "id": "{D5C338B8-1785-42E0-867E-58163063E327}",
+                    "title": "PGD KCN Đồng Văn IV",
+                    "branch_name": "Hà Nam - PGD KCN Đồng Văn IV",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0226 382 9688",
+                    "leader": "TP. Nguyễn Quang Vượng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Khu công nghiệp Đồng Văn IV, Phường Kim Thanh, tỉnh Ninh Bình",
+                    "longitude": "105.8930369",
+                    "latitude": "20.6361579",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nam Định",
+            "sortTitle": "phường nam định",
+            "branches": [
+                {
+                    "id": "{04A1F9FF-20BA-4831-83D4-AAED52990F83}",
+                    "title": "PGD Trần Hưng Đạo",
+                    "branch_name": "Nam Định - PGD Trần Hưng Đạo",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0228.3525299 - 0228.3525266",
+                    "leader": "TP Trịnh Quang Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 175-177-179 Quang Trung, phường Nam Định, tỉnh Ninh Bình",
+                    "longitude": "106.17676",
+                    "latitude": "20.4322",
+                    "distance": null
+                },
+                {
+                    "id": "{F3850554-D96C-47F7-8C6C-66A10E48E91C}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Nam Định - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0228.3558666",
+                    "leader": "PGĐ PTĐH. Lê Thị Kiều Nga",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 629 Trần Hưng Đạo, phường Nam Định, tỉnh Ninh Bình",
+                    "longitude": "106.16564",
+                    "latitude": "20.43336",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nam Hoa Lư",
+            "sortTitle": "phường nam hoa lư",
+            "branches": [
+                {
+                    "id": "{AFC152FB-3A98-4345-8EBE-E479A2F29F28}",
+                    "title": "PGD Ninh Sơn",
+                    "branch_name": "Ninh Bình - PGD Ninh Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0229.3886188",
+                    "leader": "TP. Trần Mạnh Hùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 17:00. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 722 đường Nguyễn Công Trứ, Phường Nam Hoa Lư, Tỉnh Ninh Bình",
+                    "longitude": "105.9926934",
+                    "latitude": "20.2439618",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phủ Lý",
+            "sortTitle": "phường phủ lý",
+            "branches": [
+                {
+                    "id": "{14FBBC7C-CF83-455D-A897-94B3960B286D}",
+                    "title": "PGD Phủ Lý",
+                    "branch_name": "Hà Nam - PGD Phủ Lý",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0226 361 6966",
+                    "leader": "TP. Vũ Tuấn Anh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 216-218 đường Biên Hòa, Phường Phủ Lý, tỉnh Ninh Bình",
+                    "longitude": "105.9216132",
+                    "latitude": "20.5425924",
+                    "distance": null
+                },
+                {
+                    "id": "{4F7F6BFC-27A3-4C0A-BCC5-8B34C2224D39}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hà Nam - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0226 361 6666",
+                    "leader": "GĐ. Vũ Huy Hoàng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Đường Lê Hoàn, phường Phủ Lý, tỉnh Ninh Bình",
+                    "longitude": "105.9122720",
+                    "latitude": "20.5398217",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tam Điệp",
+            "sortTitle": "phường tam điệp",
+            "branches": [
+                {
+                    "id": "{7111CFBC-0118-4581-B517-24E1BB37D75D}",
+                    "title": "PGD Tam Điệp",
+                    "branch_name": "Ninh Bình - PGD Tam Điệp",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0229.3865568",
+                    "leader": "TP. Vũ Biên Thùy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 54 đường Đồng Giao, Phường Tam Điệp, Tỉnh Ninh Bình",
+                    "longitude": "105.8884989",
+                    "latitude": "20.1620347",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Giao Thuỷ",
+            "sortTitle": "xã giao thuỷ",
+            "branches": [
+                {
+                    "id": "{B1CAB76B-30B8-44D7-8421-6C591C418876}",
+                    "title": "PGD Giao Thủy",
+                    "branch_name": "Nam Định - PGD Giao Thủy",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0228.3630066 - 0228.3630088",
+                    "leader": "TP. Phạm Ngọc Châu",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tổ dân phố Sơn Hòa, xã Giao Thủy, tỉnh Ninh Bình",
+                    "longitude": "106.4432230",
+                    "latitude": "20.2789332",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hải Hậu",
+            "sortTitle": "xã hải hậu",
+            "branches": [
+                {
+                    "id": "{4511A274-A216-4BE3-ACB3-226BD8D74ABE}",
+                    "title": "PGD Hải Hậu",
+                    "branch_name": "Nam Định - PGD Hải Hậu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0228.3785666 - 0228.3785888",
+                    "leader": "TP. Trần Thị Thanh Huyền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Thôn 1 Yên Định, xã Hải Hậu, tỉnh Ninh Bình",
+                    "longitude": "106.29897",
+                    "latitude": "20.19908",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Nho Quan",
+            "sortTitle": "xã nho quan",
+            "branches": [
+                {
+                    "id": "{52EBCCC1-0592-4266-AB90-E1501EB26F29}",
+                    "title": "PGD Nho Quan",
+                    "branch_name": "Ninh Bình - PGD Nho Quan",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02293673333",
+                    "leader": "TP. Nguyễn Trí Thanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 32 đường Lương Văn Thăng, Xã Nho Quan, Tỉnh Ninh Bình",
+                    "longitude": "105.7509072",
+                    "latitude": "20.3211801",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phát Diệm",
+            "sortTitle": "xã phát diệm",
+            "branches": [
+                {
+                    "id": "{1768F4A1-3461-44C1-9BD6-D72FC6DB446F}",
+                    "title": "PGD Kim Sơn",
+                    "branch_name": "Ninh Bình - PGD Kim Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0229.3888.288",
+                    "leader": "TP. Phạm Ngọc Khánh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 6-8 phố Phú Vinh, Xã Phát Diệm, Tỉnh Ninh Bình",
+                    "longitude": "106.08489",
+                    "latitude": "20.09041",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Rạng Đông",
+            "sortTitle": "xã rạng đông",
+            "branches": [
+                {
+                    "id": "{360A96C5-20FA-4E5A-A152-7C8A89CA5F25}",
+                    "title": "PGD Nghĩa Hưng",
+                    "branch_name": "Nam Định - PGD Nghĩa Hưng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0228.3639688 - 0228.3639866",
+                    "leader": "TP. Trần Sỹ Toản",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tổ dân phố Đông Bình, xã Rạng Đông, tỉnh Ninh Bình",
+                    "longitude": "106.1706854",
+                    "latitude": "19.9946135",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vĩnh Trụ",
+            "sortTitle": "xã vĩnh trụ",
+            "branches": [
+                {
+                    "id": "{67276688-9F8B-4D6B-ADCA-B8B69FAC0B2B}",
+                    "title": "PGD Vĩnh Trụ",
+                    "branch_name": "Hà Nam - PGD Vĩnh Trụ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0226 362 3168",
+                    "leader": "TP. Vũ Tuấn Anh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Khu đô thị Sông Châu, Xã Vĩnh Trụ, tỉnh Ninh Bình",
+                    "longitude": "106.0282953",
+                    "latitude": "20.5589791",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ý Yên",
+            "sortTitle": "xã ý yên",
+            "branches": [
+                {
+                    "id": "{89E4C6DE-EF59-41F7-A854-BBAF2A0F09CF}",
+                    "title": "PGD Ý Yên",
+                    "branch_name": "Nam Định - PGD Ý Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0228.3958288 - 0228.3958299",
+                    "leader": "TP Trần Văn Ca",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Ô M56 Cụm Công nghiệp làng nghề thương mại dịch vụ phía nam, xã Ý Yên, tỉnh Ninh Bình",
+                    "longitude": "106.0231542",
+                    "latitude": "20.3147347",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

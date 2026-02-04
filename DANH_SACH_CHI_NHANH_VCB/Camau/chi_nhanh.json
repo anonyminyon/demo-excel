@@ -1,0 +1,201 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường An Xuyên",
+            "sortTitle": "phường an xuyên",
+            "branches": [
+                {
+                    "id": "{C4DB4504-D8BC-4D5C-B62B-45BF8CD71032}",
+                    "title": "PGD Phường 2",
+                    "branch_name": "Cà Mau - PGD Phường 2",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0290.6259666-0290.6259777",
+                    "leader": "TP. Hà Thanh Hiền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 79 đường Phan Đình Phùng, Phường An Xuyên, Tỉnh Cà Mau",
+                    "longitude": "105.1464684",
+                    "latitude": "9.1809516",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bạc Liêu",
+            "sortTitle": "phường bạc liêu",
+            "branches": [
+                {
+                    "id": "{A8DB0276-14E1-4790-BEB5-E1F4A471AD22}",
+                    "title": "PGD Hoàng Văn Thụ",
+                    "branch_name": "Bạc Liêu - PGD Hoàng Văn Thụ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0291.3820888",
+                    "leader": "TP. Nguyễn Văn Bé",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 2, đường Hoàng Văn Thụ, phường Bạc Liêu, tỉnh Cà Mau.",
+                    "longitude": "105.7240225",
+                    "latitude": "9.2851077",
+                    "distance": null
+                },
+                {
+                    "id": "{0F2E9500-261C-4DD1-AE14-D12EF14452C9}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bạc Liêu - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0291.3955055",
+                    "leader": "GĐ. Đậu Tuấn Cường",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 49, đường Hòa Bình, phường Bạc Liêu, tỉnh Cà Mau.",
+                    "longitude": "105.721836",
+                    "latitude": "9.289413",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Giá Rai",
+            "sortTitle": "phường giá rai",
+            "branches": [
+                {
+                    "id": "{3313A6F0-96E8-4DFC-B731-49CF2C4BBF75}",
+                    "title": "PGD Giá Rai",
+                    "branch_name": "Bạc Liêu - PGD Giá Rai",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0291.3889899",
+                    "leader": "PTP PT. Quách Hưng Lợi",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Trung tâm thương mại Hộ Phòng, QL1A, khóm 2, phường Giá Rai, tỉnh Cà Mau.",
+                    "longitude": "105.40299",
+                    "latitude": "9.2258286",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Lý Văn Lâm",
+            "sortTitle": "phường lý văn lâm",
+            "branches": [
+                {
+                    "id": "{C176653B-2306-46C5-90FE-188A98CA2A27}",
+                    "title": "PGD Nguyễn Tất Thành",
+                    "branch_name": "Cà Mau - PGD Nguyễn Tất Thành",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0290 3628 999 - 0290 3615777",
+                    "leader": "TP. Trần Duy Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 126A, đường Nguyễn Tất Thành, Phường Lý Văn Lâm, Tỉnh Cà Mau",
+                    "longitude": "105.1467883",
+                    "latitude": "9.1703033",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân Thành",
+            "sortTitle": "phường tân thành",
+            "branches": [
+                {
+                    "id": "{503DADAB-7D4C-4242-8B08-5C929F6ED498}",
+                    "title": "PGD Trần Hưng Đạo",
+                    "branch_name": "Cà Mau - PGD Trần Hưng Đạo",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0290 3998 997 - 0290 3998996",
+                    "leader": "TP. Trịnh Kiều Oanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 174A, đường Trần Hưng Đạo, Phường Tân Thành, Tỉnh Cà Mau",
+                    "longitude": "105.1523306",
+                    "latitude": "9.1835878",
+                    "distance": null
+                },
+                {
+                    "id": "{20C63FFC-5E70-401D-BAF3-6F4DCC9D2B2A}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Cà Mau - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0290.3575857-0290.3835027",
+                    "leader": "GĐ. Chử Văn Nam",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 07 đường An Dương Vương, Phường Tân Thành, Tỉnh Cà Mau",
+                    "longitude": "105.1506581",
+                    "latitude": "9.1750339",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Gành Hào",
+            "sortTitle": "xã gành hào",
+            "branches": [
+                {
+                    "id": "{F829F949-0437-418D-82A0-54FCF9AAD9B7}",
+                    "title": "PGD Gành Hào",
+                    "branch_name": "Bạc Liêu - PGD Gành Hào",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02913.3668822 - 02913.3668833",
+                    "leader": "TP. Đỗ Hoài Thương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00",
+                    "address": "Đường 19/05, Ấp 4, xã Gành Hào, tỉnh Cà Mau.",
+                    "longitude": "105.421468",
+                    "latitude": "9.032628",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hòa Bình",
+            "sortTitle": "xã hòa bình",
+            "branches": [
+                {
+                    "id": "{112F0E04-3C20-4C0C-BF14-0E7829DA4BA1}",
+                    "title": "PGD Hòa Bình - Bạc Liêu",
+                    "branch_name": "Bạc Liêu - PGD Hòa Bình - Bạc Liêu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02913.3666889 - 02913.3666899",
+                    "leader": "TP. Nguyễn Thiện Phú",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00",
+                    "address": "Ấp thị trấn A1, xã Hòa Bình, tỉnh Cà Mau.",
+                    "longitude": "105.6256",
+                    "latitude": "9.281789",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phước Long",
+            "sortTitle": "xã phước long",
+            "branches": [
+                {
+                    "id": "{CF50A6C0-6F35-4C8D-8A56-886282CB4D24}",
+                    "title": "PGD Phước Long",
+                    "branch_name": "Bạc Liêu - PGD Phước Long",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02913.868386",
+                    "leader": "TP. Liên Thu An",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Đường Quản lộ Phụng Hiệp, ấp Long Thành, xã Phước Long, tỉnh Cà Mau.",
+                    "longitude": "105.4489927",
+                    "latitude": "9.426718493",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Sông Đốc",
+            "sortTitle": "xã sông đốc",
+            "branches": [
+                {
+                    "id": "{E40C50B7-B092-4267-89F8-02326E03A9AE}",
+                    "title": "PGD Sông Đốc",
+                    "branch_name": "Cà Mau - PGD Sông Đốc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0290.3968969 – 0290.3977979",
+                    "leader": "TP. Nguyễn Thị Thu Hiền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Khóm 9, Xã Sông Đốc, Tỉnh Cà Mau",
+                    "longitude": "104.828735",
+                    "latitude": "9.044071",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

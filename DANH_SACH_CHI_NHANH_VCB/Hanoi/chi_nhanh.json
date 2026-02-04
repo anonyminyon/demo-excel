@@ -1,0 +1,1472 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Ba Đình",
+            "sortTitle": "phường ba đình",
+            "branches": [
+                {
+                    "id": "{29E76BDF-0B3F-4A6D-9465-32DEA88578EE}",
+                    "title": "PGD Phạm Hồng Thái",
+                    "branch_name": "Bắc Hà Nội - PGD Phạm Hồng Thái",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.37151622",
+                    "leader": "TP. Bùi Tuấn Vinh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:30 đến 12:00, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "33-35 Phạm Hồng Thái, phường Ba Đình, thành phố Hà Nội",
+                    "longitude": "105.8447547",
+                    "latitude": "21.043668",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bạch Mai",
+            "sortTitle": "phường bạch mai",
+            "branches": [
+                {
+                    "id": "{7E586BC4-D0C3-442B-A29C-A033C3681AFD}",
+                    "title": "PGD Bạch Mai",
+                    "branch_name": "Hoàn Kiếm - PGD Bạch Mai",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 36276505",
+                    "leader": "TP. Khổng Minh Hải",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 131 Bạch Mai, phường Bạch Mai, thành phố Hà Nội",
+                    "longitude": "105.8397",
+                    "latitude": "21.0018",
+                    "distance": null
+                },
+                {
+                    "id": "{6851F2E3-F6DE-4FD7-A75F-B9EAD66B3327}",
+                    "title": "PGD Kim Ngưu",
+                    "branch_name": "Hoàng Mai - PGD Kim Ngưu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02436.368824",
+                    "leader": "TP. Đinh Viết Hạnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Ô số 3+4, Tòa nhà Hàn Việt, Số 203 Minh Khai, Phường Bạch Mai, Thành phố Hà Nội",
+                    "longitude": "105.8616667",
+                    "latitude": "20.9969444",
+                    "distance": null
+                },
+                {
+                    "id": "{C48E892D-0B5E-456A-BB2A-182213B942B3}",
+                    "title": "PGD Trần Đại Nghĩa",
+                    "branch_name": "Nam Hà Nội - PGD Trần Đại Nghĩa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243. 6625792",
+                    "leader": "TP. Bùi Hoàng Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 76 Trần Đại Nghĩa, phường  Bạch Mai, thành phố Hà Nội",
+                    "longitude": "105.84515",
+                    "latitude": "21.0003",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bồ Đề",
+            "sortTitle": "phường bồ đề",
+            "branches": [
+                {
+                    "id": "{27A96EBF-425F-40D0-AAB1-E855A14BFB7F}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Chương Dương - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3652 3333",
+                    "leader": "GĐ. Trần Mạnh Hùng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "564 Nguyễn Văn Cừ, phường Bồ Đề, thành phố Hà Nội",
+                    "longitude": "105.8849506",
+                    "latitude": "21.0504862",
+                    "distance": null
+                },
+                {
+                    "id": "{A5FAD74F-7194-455E-AE87-1602B08F7FEE}",
+                    "title": "PGD Long Biên",
+                    "branch_name": "Hà Nội - PGD Long Biên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39726092",
+                    "leader": "TP. Đoàn Anh Tuấn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1, Tòa nhà thuộc Dự án Khu nhà ở 319 Bồ Đề (319 phố Hồng Tiến), phường Bồ Đề, thành phố Hà Nội (HC Golden City)",
+                    "longitude": "105.87693",
+                    "latitude": "21.03838",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cầu Giấy",
+            "sortTitle": "phường cầu giấy",
+            "branches": [
+                {
+                    "id": "{CAAE1B57-7E5E-4068-B0FF-0FF0532A2740}",
+                    "title": "PGD Khúc Thừa Dụ",
+                    "branch_name": "Thăng Long - PGD Khúc Thừa Dụ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02437.938546",
+                    "leader": "TP. Trương Thị Nhung",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 18 phố Khúc Thừa Dụ, Phường Cầu Giấy, Thành phố Hà Nội",
+                    "longitude": "105.7920856",
+                    "latitude": "21.03297269",
+                    "distance": null
+                },
+                {
+                    "id": "{8D29C24D-5F69-4812-B0D6-DEB4A6FA0DF2}",
+                    "title": "PGD Phạm Hùng",
+                    "branch_name": "Thăng Long - PGD Phạm Hùng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3 768 7993",
+                    "leader": "TP. Trần Thị Lan Anh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1 tòa nhà IDMC, Số 15 Phạm Hùng, Phường Cầu Giấy, Thành phố Hà Nội",
+                    "longitude": "105.7795346",
+                    "latitude": "21.02654867",
+                    "distance": null
+                },
+                {
+                    "id": "{27D11626-BBFE-4A5B-9914-58A1BB796C76}",
+                    "title": "PGD Duy Tân",
+                    "branch_name": "Thành Công - PGD Duy Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35134146 - 024.37764627",
+                    "leader": "TP Nguyễn Hồng Nhung",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 02 Phố Duy Tân, phường Cầu Giấy, thành phố Hà Nội",
+                    "longitude": "105.7871575",
+                    "latitude": "21.0308051",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cửa Nam",
+            "sortTitle": "phường cửa nam",
+            "branches": [
+                {
+                    "id": "{A8930D7A-48C0-4EFC-8115-339AB48F0434}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Ba Đình - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 37665318",
+                    "leader": "GĐ. Bùi Thị Ngọc Bích",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 72 đường Trần Hưng Đạo, phường Cửa Nam, thành phố Hà Nội",
+                    "longitude": "105.8446583",
+                    "latitude": "21.0227599",
+                    "distance": null
+                },
+                {
+                    "id": "{46B87881-5818-483E-A2EC-68218A6266D8}",
+                    "title": "PGD Quang Trung",
+                    "branch_name": "Hà Nội - PGD Quang Trung",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39410134",
+                    "leader": "PTP PT. Nguyễn Thị Diệu Thúy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 2F Quang Trung, phường Cửa Nam, thành phố Hà Nội",
+                    "longitude": "105.849678",
+                    "latitude": "21.025106",
+                    "distance": null
+                },
+                {
+                    "id": "{7E7CBB81-373B-4404-ABD1-A8D175120470}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hà Thành - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024. 3650 3333",
+                    "leader": "GĐ. Nguyễn Văn Lành",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 78 Nguyễn Du, phường Cửa Nam, TP. Hà Nội",
+                    "longitude": "105.844081",
+                    "latitude": "21.0200105",
+                    "distance": null
+                },
+                {
+                    "id": "{F65579EE-978C-435F-9C67-D77256A07373}",
+                    "title": "PGD Hai Bà Trưng",
+                    "branch_name": "Hoàn Kiếm - PGD Hai Bà Trưng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 393608798",
+                    "leader": "TP. Hoàng Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 32 Hàng Bài, phường Cửa Nam, thành phố Hà Nội",
+                    "longitude": "105.8533",
+                    "latitude": "21.0267",
+                    "distance": null
+                },
+                {
+                    "id": "{BD90F927-FE2A-42EE-B519-135AECAB9B58}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hoàn Kiếm - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 39335566",
+                    "leader": "GĐ. Nguyễn Bá Minh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 23 Phan Chu Trinh, phường Cửa Nam, Thành phố Hà Nội",
+                    "longitude": "105.85627449970484",
+                    "latitude": "21.020828303928987",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Đại Mỗ",
+            "sortTitle": "phường đại mỗ",
+            "branches": [
+                {
+                    "id": "{3B8CBB67-20E2-4A37-A7AC-86176F70D8C7}",
+                    "title": "PGD Nam Thanh Xuân",
+                    "branch_name": "Tây Hà Nội - PGD Nam Thanh Xuân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3552.6662",
+                    "leader": "TP. Phan Thế Quyền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 436 đường Nguyễn Trãi, Phường Đại Mỗ, Thành phố Hà Nội",
+                    "longitude": "105.7933708",
+                    "latitude": "20.9847808",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Định Công",
+            "sortTitle": "phường định công",
+            "branches": [
+                {
+                    "id": "{B932FA25-1D8B-48EA-981B-F6E7F8ED8C1A}",
+                    "title": "PGD Linh Đàm",
+                    "branch_name": "Hà Nội - PGD Linh Đàm",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.36415946",
+                    "leader": "TP. Hoàng Minh Hà",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Nhà CC2 Bắc Linh Đàm, phường Định Công, thành phố Hà Nội",
+                    "longitude": "105.827194",
+                    "latitude": "20.968067",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Đống Đa",
+            "sortTitle": "phường đống đa",
+            "branches": [
+                {
+                    "id": "{9C2869E2-5EEC-47AB-9158-4502B6096F20}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Thành Công - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.62578686",
+                    "leader": "GĐ. Đậu Thị Thúy Vân",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 01 Thái Hà, phường Đống Đa, thành phố Hà Nội",
+                    "longitude": "105.8238222",
+                    "latitude": "21.0095866",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Dương Nội",
+            "sortTitle": "phường dương nội",
+            "branches": [
+                {
+                    "id": "{998580A6-A643-46CA-86F4-D1E500579572}",
+                    "title": "PGD Nam An Khánh",
+                    "branch_name": "Bắc Hà Nội - PGD Nam An Khánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.66879275",
+                    "leader": "PTP PT. Nguyễn Hoàng Long",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "C16-NV5 ô số 20, Khu đô thị mới hai bên đường Lê Trọng Tấn, phường Dương Nội, thành phố Hà Nội",
+                    "longitude": "105.740823633992",
+                    "latitude": "20.9840780735281",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Giảng Võ",
+            "sortTitle": "phường giảng võ",
+            "branches": [
+                {
+                    "id": "{8DA68B49-9C8C-4CB7-BD22-529810DB71B9}",
+                    "title": "PGD Đào Tấn",
+                    "branch_name": "Ba Đình - PGD Đào Tấn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 37669706",
+                    "leader": "TP. Nguyễn Hải Hương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 39 Đào Tấn, phường Giảng Võ, thành phố Hà Nội",
+                    "longitude": "105.8048496",
+                    "latitude": "21.032738",
+                    "distance": null
+                },
+                {
+                    "id": "{5D35B984-F4E1-4D83-9382-85338DC80F97}",
+                    "title": "PGD Nam Cao",
+                    "branch_name": "Sở Giao dịch - PGD Nam Cao",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024. 32373593",
+                    "leader": "TP. Nguyễn Thị Hồng Hạnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": " B6 Nam Cao, Phường Giảng Võ, Thành phố Hà Nội",
+                    "longitude": "105.821611652962",
+                    "latitude": "21.0296769725924",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hà Đông",
+            "sortTitle": "phường hà đông",
+            "branches": [
+                {
+                    "id": "{AB2E8502-A02B-4162-ACC9-FA8EE7EA54E6}",
+                    "title": "PGD Quang Trung",
+                    "branch_name": "Tây Hà Nội - PGD Quang Trung",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3311.7822",
+                    "leader": "TP.  Đào Anh Tùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 80 đường Quang Trung, Phường Hà Đông, Thành phố Hà Nội",
+                    "longitude": "105.7742033",
+                    "latitude": "20.970015",
+                    "distance": null
+                },
+                {
+                    "id": "{581FB454-75E8-410D-BA8E-78458BA01B91}",
+                    "title": "PGD Tân Triều",
+                    "branch_name": "Tây Hà Nội - PGD Tân Triều",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3628.8687",
+                    "leader": "TP. Đỗ Lan Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô 12 Tân Triều, Phường Hà Đông, Thành phố Hà Nội",
+                    "longitude": "105.791739",
+                    "latitude": "20.972618",
+                    "distance": null
+                },
+                {
+                    "id": "{49B945BD-BBC8-4481-ADB6-4C7D94F4A62B}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tây Hà Nội - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3355.4545",
+                    "leader": "GĐ. Nguyễn Hữu Bằng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Lô HH-03 Đường Tố Hữu, Phường Hà Đông, Thành phố Hà Nội",
+                    "longitude": "105.772111",
+                    "latitude": "20.9830898",
+                    "distance": null
+                },
+                {
+                    "id": "{0D2F0129-6FB7-4D34-A7AD-ADDF36045420}",
+                    "title": "PGD Văn Quán",
+                    "branch_name": "Thanh Xuân - PGD Văn Quán",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.33542273",
+                    "leader": "TP. Cao Minh Hồng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "BT8, Lô 44 khu đô thị Văn Quán, Phường Hà Đông, Thành phố Hà Nội",
+                    "longitude": "105.7316",
+                    "latitude": "21.00524",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hai Bà Trưng",
+            "sortTitle": "phường hai bà trưng",
+            "branches": [
+                {
+                    "id": "{C90E8B88-AF68-4A6A-A183-AE1EADBCF3FE}",
+                    "title": "PGD Phố Huế",
+                    "branch_name": "Hà Nội - PGD Phố Huế",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39233518",
+                    "leader": "TP. Nguyễn Anh Tuấn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 179 Phố Huế, phường Hai Bà Trưng, thành phố Hà Nội",
+                    "longitude": "105.851761",
+                    "latitude": "21.013357",
+                    "distance": null
+                },
+                {
+                    "id": "{FAF2F0CC-91A2-435B-AAD0-7538B31BA984}",
+                    "title": "PGD Trần Khát Chân",
+                    "branch_name": "Hà Thành - PGD Trần Khát Chân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024. 3972 6042",
+                    "leader": "PTP PT. Phan Lê Độ",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 402 Trần Khát Chân, phường Hai Bà Trưng, TP. Hà Nội",
+                    "longitude": "105.8564611",
+                    "latitude": "21.00944372",
+                    "distance": null
+                },
+                {
+                    "id": "{3F248804-F9B0-41E4-B5A0-25FA3A37D0CC}",
+                    "title": "PGD Hòa Mã",
+                    "branch_name": "Hoàn Kiếm - PGD Hòa Mã",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 39784540",
+                    "leader": "PTP PT. Nguyễn Văn Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "số 24-26-28 phố Hòa Mã, phường Hai Bà Trưng, thành phố Hà Nội",
+                    "longitude": "105.85283",
+                    "latitude": "21.01565",
+                    "distance": null
+                },
+                {
+                    "id": "{A7AB3B91-37A2-4848-BF2C-F6DBA7127742}",
+                    "title": "PGD Lò Đúc",
+                    "branch_name": "Hoàng Mai - PGD Lò Đúc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02439.747030",
+                    "leader": "TP. Lê Thị Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "222 Lò Đúc, Phường Hai Bà Trưng, Thành phố Hà Nội",
+                    "longitude": "105.86031",
+                    "latitude": "21.010398",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hoàn Kiếm",
+            "sortTitle": "phường hoàn kiếm",
+            "branches": [
+                {
+                    "id": "{123EEF12-95DD-48E7-866B-E4D1EA2D51C6}",
+                    "title": "PGD Trần Nhật Duật",
+                    "branch_name": "Chương Dương - PGD Trần Nhật Duật",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3537 8441",
+                    "leader": "TP. Lê Quang Thảo",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 24-26 Trần Nhật Duật, phường Hoàn Kiếm, thành phố Hà Nội",
+                    "longitude": "105.8516182",
+                    "latitude": "21.03871",
+                    "distance": null
+                },
+                {
+                    "id": "{30918DD0-B87C-47F1-A1DB-FA7DF1F45472}",
+                    "title": "PGD Hàng Bông",
+                    "branch_name": "Đông Anh - PGD Hàng Bông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.38835888",
+                    "leader": "PTP PT. Nguyễn Tiến Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 40 Phùng Hưng, Phường Hoàn Kiếm, Thành phố Hà Nội",
+                    "longitude": "105.84455",
+                    "latitude": "21.02961",
+                    "distance": null
+                },
+                {
+                    "id": "{46CDBAA4-44F9-46A7-B264-1530F0BFF978}",
+                    "title": "PGD Cầu Gỗ",
+                    "branch_name": "Sở Giao dịch - PGD Cầu Gỗ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 39261249",
+                    "leader": "TP. Nguyễn Thị Diễm Trang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 110 Cầu Gỗ, Phường Hoàn KIếm, Thành phố Hà Nội",
+                    "longitude": "105.851723243412",
+                    "latitude": "21.0323498100182",
+                    "distance": null
+                },
+                {
+                    "id": "{290605CC-F976-437F-98DA-EF176A343BEF}",
+                    "title": "PGD Trần Phú",
+                    "branch_name": "Sở Giao dịch - PGD Trần Phú",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.37100370",
+                    "leader": "TP. Phạm Thanh Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 34B Trần Phú, Phường Hoàn Kiếm, Thành phố Hà Nội",
+                    "longitude": "105.8431508",
+                    "latitude": "21.0304733",
+                    "distance": null
+                },
+                {
+                    "id": "{F4154408-D97A-4988-9F6E-54D8453AAC57}",
+                    "title": "PGD Trần Quang Khải",
+                    "branch_name": "Sở Giao dịch - PGD Trần Quang Khải",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39343137",
+                    "leader": "TP. Trần Minh Hoàng ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 198 Trần Quang Khải, Phường Hoàn Kiếm, Thành phố Hà Nội",
+                    "longitude": "105.8574856",
+                    "latitude": "21.0279726",
+                    "distance": null
+                },
+                {
+                    "id": "{E882EF77-8CBF-4DFC-B944-C45459C3B293}",
+                    "title": "PGD Cửa Đông",
+                    "branch_name": "Tây Hồ - PGD Cửa Đông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243722.8678",
+                    "leader": "TP. Nguyễn Hải Nam",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "tầng 1 nhà số 67, 69, 71 Hàng Điều, phường Hoàn Kiếm, thành phố Hà Nội",
+                    "longitude": "105.846833",
+                    "latitude": "21.032223",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hoàng Mai",
+            "sortTitle": "phường hoàng mai",
+            "branches": [
+                {
+                    "id": "{BBC91D2A-9052-4E37-8F3D-7678274F23DA}",
+                    "title": "PGD Vĩnh Hoàng",
+                    "branch_name": "Chương Dương - PGD Vĩnh Hoàng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3632 0475",
+                    "leader": "TP. Lê Văn Hưởng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô 02 - 9A, Khu công nghiệp Hoàng Mai, phường Hoàng Mai, thành phố Hà Nội",
+                    "longitude": "105.8673666",
+                    "latitude": "20.9834",
+                    "distance": null
+                },
+                {
+                    "id": "{1199706C-78FB-476D-930A-8711CB204566}",
+                    "title": "PGD Kim Đồng",
+                    "branch_name": "Nam Hà Nội - PGD Kim Đồng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243. 6686538",
+                    "leader": "TP. Nguyễn Quốc Đạt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 809 Giải phóng, phường Hoàng Mai, thành phố Hà Nội",
+                    "longitude": "105.84158",
+                    "latitude": "20.98354",
+                    "distance": null
+                },
+                {
+                    "id": "{72AA53E8-8AD0-49C0-82E5-1A39DA39F9B5}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Nam Hà Nội - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243. 8699696",
+                    "leader": "GĐ. Thái Thăng Long",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Tầng 1-2-3, Tòa nhà số 1277 đường Giải Phóng, phường Hoàng Mai, thành phố Hà Nội",
+                    "longitude": "105.84178",
+                    "latitude": "20.97104",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Kim Liên",
+            "sortTitle": "phường kim liên",
+            "branches": [
+                {
+                    "id": "{F40DC2D6-934E-4205-B71C-897AFD03828E}",
+                    "title": "PGD Đống Đa",
+                    "branch_name": "Chương Dương - PGD Đống Đa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3574 6055",
+                    "leader": "TP. Nguyễn Hồng Hiếu",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 07 phố Chùa Bộc, phường Kim Liên, thành phố Hà Nội",
+                    "longitude": "105.8304329",
+                    "latitude": "21.00661809",
+                    "distance": null
+                },
+                {
+                    "id": "{2AEED20E-96D2-44E6-BEF2-A3FBD6165EFB}",
+                    "title": "PGD Xã Đàn",
+                    "branch_name": "Hà Thành - PGD Xã Đàn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024. 3573 7792",
+                    "leader": "TP. Đỗ Đức Thông",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 07 Xã Đàn, phường Kim Liên, TP. Hà Nội",
+                    "longitude": "105.8379056",
+                    "latitude": "21.009565",
+                    "distance": null
+                },
+                {
+                    "id": "{8618B358-616E-40D2-B498-48CE3E874E52}",
+                    "title": "PGD Trường Chinh",
+                    "branch_name": "Sở Giao dịch - PGD Trường Chinh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35665717",
+                    "leader": "TP. Lê Thục Trinh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 188 Trường Chinh, Phường Kim Liên , Thành phố Hà Nội",
+                    "longitude": "105.8307633",
+                    "latitude": "21.00048656",
+                    "distance": null
+                },
+                {
+                    "id": "{2810E93F-CA0E-4533-A881-7F61F0A62D2A}",
+                    "title": "PGD Phương Mai",
+                    "branch_name": "Thanh Xuân - PGD Phương Mai",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.33844889",
+                    "leader": "TP. Lê Văn Thiết",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Toà nhà Bảo Long, số 75 phố Phương Mai, Phường Kim Liên, Thành phố Hà Nội",
+                    "longitude": "105.8094",
+                    "latitude": "20.99756",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Láng",
+            "sortTitle": "phường láng",
+            "branches": [
+                {
+                    "id": "{A9DF10C8-32CA-4212-8F0D-96FB81E2CEF0}",
+                    "title": "PGD Nguyễn Chí Thanh",
+                    "branch_name": "Sở Giao dịch - PGD Nguyễn Chí Thanh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 32321267",
+                    "leader": "TP. Nguyễn Tiến Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 52 Nguyễn Chí Thanh, Phường Láng, Thành phố Hà Nội",
+                    "longitude": "105.810363255777",
+                    "latitude": "21.0240841330728",
+                    "distance": null
+                },
+                {
+                    "id": "{0F1338D7-0C4B-4513-A353-9114F33D919C}",
+                    "title": "PGD Láng Hạ",
+                    "branch_name": "Thành Công - PGD Láng Hạ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.37761812 - 024.37763724-024.37764908",
+                    "leader": "TP. Nguyễn Thị Minh Thảo",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 30-32 đường Láng Hạ, phường Láng, thành phố Hà Nội",
+                    "longitude": "105.813705",
+                    "latitude": "21.01494",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nghĩa Đô",
+            "sortTitle": "phường nghĩa đô",
+            "branches": [
+                {
+                    "id": "{58614095-32FB-4C58-A870-D47B79FB3C63}",
+                    "title": "PGD Starlake",
+                    "branch_name": "Thăng Long - PGD Starlake",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.22484111",
+                    "leader": "TP. Nguyễn Thị Thùy Dương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "NV01 – Ô đất số 016 – HH1, Khu đô thị mới Tây Hồ Tây, phường Nghĩa Đô, thành phố Hà Nội",
+                    "longitude": "105.7962078",
+                    "latitude": "21.05166383",
+                    "distance": null
+                },
+                {
+                    "id": "{AA0EAB74-9431-475F-844A-12E79457DCFB}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Thăng Long - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3755.7194",
+                    "leader": "GĐ. Thiều Quang Hiệp",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tòa nhà PVOIL TOWER, số 148 Hoàng Quốc Việt, Phường Nghĩa Đô, Thành phố Hà Nội",
+                    "longitude": "105.7907357",
+                    "latitude": "21.0459519",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Ngọc Hà",
+            "sortTitle": "phường ngọc hà",
+            "branches": [
+                {
+                    "id": "{E14D2C76-A3B1-4A32-A12F-F5B554A54297}",
+                    "title": "PGD Đội Cấn",
+                    "branch_name": "Sở Giao dịch - PGD Đội Cấn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 37280953",
+                    "leader": "TP. Ngô Thanh Hà",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "285 Đội Cấn, phường Ngọc Hà, Thành phố Hà Nội",
+                    "longitude": "105.81904112783",
+                    "latitude": "21.0354898826171",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Ô Chợ Dừa",
+            "sortTitle": "phường ô chợ dừa",
+            "branches": [
+                {
+                    "id": "{7AD01F96-DD56-47C7-B42F-9B382DD00006}",
+                    "title": "PGD Hoàng Cầu",
+                    "branch_name": "Hà Nội - PGD Hoàng Cầu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35147201",
+                    "leader": "TP. Lê Thị Khánh Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "36 Hoàng Cầu, phường Ô Chợ Dừa, thành phố Hà Nội",
+                    "longitude": "105.824081",
+                    "latitude": "21.018158",
+                    "distance": null
+                },
+                {
+                    "id": "{D4473B54-0B99-4DD7-B455-6402681F4207}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hà Nội - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39746666",
+                    "leader": "GĐ. Lê Ngọc Thái",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1 đến tầng 5, số 11B Cát Linh, phường Ô Chợ Dừa, thành phố Hà Nội",
+                    "longitude": "105.832787",
+                    "latitude": "21.027782",
+                    "distance": null
+                },
+                {
+                    "id": "{87614A9B-6075-479A-8482-644E781683C4}",
+                    "title": "PGD Hào Nam",
+                    "branch_name": "Sở Giao dịch - PGD Hào Nam",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 35641619",
+                    "leader": "TP. Đặng Việt Hải",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 83 Hào Nam, Phường Ô Chợ Dừa,Thành phố Hà Nội",
+                    "longitude": "105.826855066518",
+                    "latitude": "21.0241874737419",
+                    "distance": null
+                },
+                {
+                    "id": "{9483DF0E-7B4B-48BC-AD68-DDD1B06F647F}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Sở Giao dịch - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39368547",
+                    "leader": "GĐ. Đặng Kiên Định",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 11 Láng Hạ, Phường Ô Chợ Dừa, Thành phố Hà Nội",
+                    "longitude": "105.8151331",
+                    "latitude": "21.0210647",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phúc Lợi",
+            "sortTitle": "phường phúc lợi",
+            "branches": [
+                {
+                    "id": "{DBCE2E8E-1C9B-4048-8B4F-CF3CACB09663}",
+                    "title": "PGD Việt Hưng",
+                    "branch_name": "Chương Dương - PGD Việt Hưng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3674 0829",
+                    "leader": "TP. Nguyễn Hải Minh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô 6 – Dãy NO1A, Khu đô thị mới Sài Đồng, phường Phúc Lợi, thành phố Hà Nội",
+                    "longitude": "105.9037875",
+                    "latitude": "21.0390099",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phương Liệt",
+            "sortTitle": "phường phương liệt",
+            "branches": [
+                {
+                    "id": "{D2F74A00-D17C-4AC1-B6DA-95B76FF3EF66}",
+                    "title": "PGD Định Công",
+                    "branch_name": "Hoàn Kiếm - PGD Định Công",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 36402704 ",
+                    "leader": "TP. Nguyễn Thị Hương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Lô CN 2 Khu đô thị Định Công, phường Phương Liệt, Thành phố Hà Nội",
+                    "longitude": "105.8331717",
+                    "latitude": "20.9843488",
+                    "distance": null
+                },
+                {
+                    "id": "{E0F77509-B0F7-4E73-AE3E-A6FBB83C732C}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Thanh Xuân - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35578589",
+                    "leader": "GĐ. Lê Huy Hoàng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1-2 Trung tâm thương mại, văn phòng và căn hộ Artemis số 3 Lê Trọng Tấn, Phường Phương Liệt, Thành phố Hà Nội",
+                    "longitude": "105.8012",
+                    "latitude": "21.01492",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tây Hồ",
+            "sortTitle": "phường tây hồ",
+            "branches": [
+                {
+                    "id": "{EBE092F0-AF17-43AD-AC21-7D1F6759AAA3}",
+                    "title": "PGD Hồ Tây",
+                    "branch_name": "Ba Đình - PGD Hồ Tây",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 37172374",
+                    "leader": "TP. Đào Quang Minh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 82 Yên Phụ, phường Tây Hồ, thành phố Hà Nội",
+                    "longitude": "105.8346393",
+                    "latitude": "21.0528662",
+                    "distance": null
+                },
+                {
+                    "id": "{A90DF3B3-FDBD-462C-B171-0A05615696AC}",
+                    "title": "PGD Xuân Diệu",
+                    "branch_name": "Hà Nội - PGD Xuân Diệu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39423252",
+                    "leader": "TP. Hà Đức Tùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1 và tầng 2 nhà số 76 đường Xuân Diệu, tổ 29, cụm 4, phường Tây Hồ, thành phố Hà Nội",
+                    "longitude": "105.830414",
+                    "latitude": "21.062262",
+                    "distance": null
+                },
+                {
+                    "id": "{3E9ECCCA-518A-4509-8755-5F845FFAF6C8}",
+                    "title": "PGD Lạc Long Quân",
+                    "branch_name": "Tây Hồ - PGD Lạc Long Quân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3722.7840",
+                    "leader": "TP. Nguyễn Viết Lê",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "tầng 1 và tầng 2 nhà số 131+135 Lạc Long Quân, phường Tây Hồ, thành phố Hà Nội",
+                    "longitude": "105.80846",
+                    "latitude": "21.05173",
+                    "distance": null
+                },
+                {
+                    "id": "{5C3BA35C-E26A-431A-BB97-209E705BE59D}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tây Hồ - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": " \r\n0243.3758.1111",
+                    "leader": "GĐ. Bùi Thị Thanh Thu",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 565 Lạc Long Quân, phường Tây Hồ, thành phố Hà Nội",
+                    "longitude": "105.809799",
+                    "latitude": "21.064855",
+                    "distance": null
+                },
+                {
+                    "id": "{CAA5A394-60C4-46C3-9F74-016C8B7CD123}",
+                    "title": "PGD Thụy Khuê",
+                    "branch_name": "Thăng Long - PGD Thụy Khuê",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3 728 6372",
+                    "leader": "TP. Nguyễn Thị Hải Triều",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "152 Thụy Khuê, Phường Tây Hồ, Thành phố Hà Nội",
+                    "longitude": "105.8228627",
+                    "latitude": "21.04331422",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tây Tựu",
+            "sortTitle": "phường tây tựu",
+            "branches": [
+                {
+                    "id": "{B9687E6B-7FAF-474F-90FD-5CD88A2E0660}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bắc Hà Nội - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35950000",
+                    "leader": "GĐ. Nguyễn Quang Hưng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 12:00, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Cụm công nghiệp Lai Xá, đường Vạn Xuân, phường Tây Tựu, thành phố Hà Nội",
+                    "longitude": "105.7263904",
+                    "latitude": "21.064793",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thanh Liệt",
+            "sortTitle": "phường thanh liệt",
+            "branches": [
+                {
+                    "id": "{D4D795B7-A4DE-41B1-9022-E9F79FF1A577}",
+                    "title": "PGD Nguyễn Xiển",
+                    "branch_name": "Nam Hà Nội - PGD Nguyễn Xiển",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.3338333 - 0243.7181555",
+                    "leader": "PTP PT. Nguyễn Mạnh Hùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Shophouse 3, tầng 1 (TƠ-1) tòa nhà thuộc Dự án Tổ hợp văn phòng và nhà ở Housinco Tân Triều tại Ô đất CT5, Khu đô thị Tây Nam Kim Giang I, phường Thanh Liệt, thành phố Hà Nội",
+                    "longitude": "105.809293",
+                    "latitude": "20.982719",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thanh Xuân",
+            "sortTitle": "phường thanh xuân",
+            "branches": [
+                {
+                    "id": "{EE8577B7-300A-4624-8F9D-F8AB04C4AD9F}",
+                    "title": "PGD Lê Văn Thiêm",
+                    "branch_name": "Ba Đình - PGD Lê Văn Thiêm",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 39369040",
+                    "leader": "TP. Phạm Thị Thanh Hoài",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1 thuộc Tòa 24T3 Dự án Thanh Xuân Complex, số 6 Phố Lê Văn Thiêm, phường Thanh Xuân, thành phố Hà Nội",
+                    "longitude": "105.8020897",
+                    "latitude": "20.9999413",
+                    "distance": null
+                },
+                {
+                    "id": "{3523DD79-B4A4-47CA-B0E4-5AE214825FAF}",
+                    "title": "PGD Ngụy Như Kon Tum",
+                    "branch_name": "Sở Giao dịch - PGD Ngụy Như Kon Tum",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 32011668",
+                    "leader": "TP. Hoàng Thị Lan Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 61 Ngụy Như Kon Tum, Phường Thanh Xuân, Thành phố Hà Nội",
+                    "longitude": "105.80089846244",
+                    "latitude": "21.0000766876959",
+                    "distance": null
+                },
+                {
+                    "id": "{EF3C34D4-BCB3-499D-9B58-67FCFF8DCACD}",
+                    "title": "PGD Khuất Duy Tiến",
+                    "branch_name": "Tây Hà Nội - PGD Khuất Duy Tiến",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3855.4276",
+                    "leader": "TP. Lê Văn Quyết",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 89 đường Khuất Duy Tiến, Phường  Thanh Xuân, Thành phố Hà Nội",
+                    "longitude": "105.795128",
+                    "latitude": "20.998675",
+                    "distance": null
+                },
+                {
+                    "id": "{154C91F4-38C5-4C3C-947D-8FB102306415}",
+                    "title": "PGD Trung Hòa Nhân Chính",
+                    "branch_name": "Thành Công - PGD Trung Hòa Nhân Chính",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.62815343 - 024.62815344",
+                    "leader": "TP. Trần Doãn Long",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô 3 ô 4.1 CC đường Hoàng Đạo Thúy, Phường Thanh Xuân, Thành phố Hà Nội, ",
+                    "longitude": "105.8148672",
+                    "latitude": "21.0070113",
+                    "distance": null
+                },
+                {
+                    "id": "{29E0908C-088A-4D45-818D-8A3C8E0CD10C}",
+                    "title": "PGD Vũ Trọng Phụng",
+                    "branch_name": "Thanh Xuân - PGD Vũ Trọng Phụng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39352330",
+                    "leader": "TP. Lê Văn Đạo",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1 toà nhà Sakura, 47 Vũ Trọng Phụng, Phường Thanh Xuân, Thành phố Hà Nội",
+                    "longitude": "105.7929",
+                    "latitude": "20.97789",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Từ Liêm",
+            "sortTitle": "phường từ liêm",
+            "branches": [
+                {
+                    "id": "{693BA0F2-14D3-452F-8B87-B40331FA25D1}",
+                    "title": "PGD Lê Quang Đạo",
+                    "branch_name": "Thăng Long - PGD Lê Quang Đạo",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 3 759 1348",
+                    "leader": "TP. Nguyễn Thị Huế",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1-2, Căn hộ Chung cư số SAP.B08, Chung cư cao tầng HH2-1 (The Matrix One), Phường Từ Liêm, thành phố Hà Nội",
+                    "longitude": "105.77356159672937",
+                    "latitude": "21.010951916818193",
+                    "distance": null
+                },
+                {
+                    "id": "{3B0E8C1E-EC78-4483-8FB4-A7517A7F1BFF}",
+                    "title": "PGD Nguyễn Cơ Thạch",
+                    "branch_name": "Thăng Long - PGD Nguyễn Cơ Thạch",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 2 221 3650",
+                    "leader": "PTP PT. Đặng Lê Hoài Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1, Chung cư A2 Khu đô thị Mỹ Đình I, Phường Từ Liêm, Thành phố Hà Nội",
+                    "longitude": "105.7660812",
+                    "latitude": "21.03586227",
+                    "distance": null
+                },
+                {
+                    "id": "{362F5B80-4E25-4400-B637-0AE9D7B162F4}",
+                    "title": "PGD Hàm Nghi",
+                    "branch_name": "Thành Công - PGD Hàm Nghi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.37368078 - 024.32115584",
+                    "leader": "TP. Phạm Quang Hiệp",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1+2 CC CT02(A2) Dự án khu chức năng Đô thị thành phố Xanh, Vinhomes Gardenia, Phố Hàm Nghi, Phường Từ Liêm, Hà Nội",
+                    "longitude": "105.7590924",
+                    "latitude": "21.0356203",
+                    "distance": null
+                },
+                {
+                    "id": "{0F4AB060-9D61-47D9-A4AB-5F782D59F626}",
+                    "title": "PGD MỸ ĐÌNH",
+                    "branch_name": "Thành Công - PGD MỸ ĐÌNH",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.37875987 - 024.32123676",
+                    "leader": "TP. Nguyễn Xuân Thị Kim Cúc",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1 nhà A, tòa nhà HH4 Sông Đà, đường Phạm Hùng, phường Từ Liêm, Thành phố Hà Nội",
+                    "longitude": "105.7809957",
+                    "latitude": "21.0176356",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Văn Miếu - Quốc Tử Giám",
+            "sortTitle": "phường văn miếu - quốc tử giám",
+            "branches": [
+                {
+                    "id": "{C8BF986B-E7D7-4BF2-A526-118166144EE8}",
+                    "title": "PGD Khâm Thiên",
+                    "branch_name": "Sở Giao dịch - PGD Khâm Thiên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 35135676",
+                    "leader": "TP. Lê Thị Vân Trang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 195 Khâm Thiên, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội",
+                    "longitude": "105.834526740175",
+                    "latitude": "21.0189807771676",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Vĩnh Tuy",
+            "sortTitle": "phường vĩnh tuy",
+            "branches": [
+                {
+                    "id": "{47296CBB-1534-4245-9C27-E4790EDAEAEF}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hoàng Mai - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02438.383383",
+                    "leader": "GĐ. Phạm Thị An Bình",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Tầng 1- 2, Tower 1, Times City, số 458 Phố Minh Khai, Phường Vĩnh Tuy, Thành phố Hà Nội",
+                    "longitude": "105.869611",
+                    "latitude": "20.994934",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Xuân Đỉnh",
+            "sortTitle": "phường xuân đỉnh",
+            "branches": [
+                {
+                    "id": "{1A351A44-34F2-4CA4-814D-E3F589A01848}",
+                    "title": "PGD Kosmo Xuân La",
+                    "branch_name": "Thành Công - PGD Kosmo Xuân La",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.37264333",
+                    "leader": "TP. Bùi Thúy Quỳnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1+2 tòa nhà Metro thuộc dự án tổng hợp chung cư, văn phòng kết hợp dịch vụ thương mại Newtatco, Phường Xuân Đỉnh, Hà Nội",
+                    "longitude": "105.771132",
+                    "latitude": "21.052541",
+                    "distance": null
+                },
+                {
+                    "id": "{99FA6E9B-41BB-4E8F-940D-EAD614A11991}",
+                    "title": "PGD Tây Hồ Tây",
+                    "branch_name": "Thành Công - PGD Tây Hồ Tây",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35377400-024.32000404",
+                    "leader": "PTP PT Trần Quang Thịnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Tầng 1, Tòa nhà N01-T5, Khu Ngoại giao đoàn, phường Xuân Đỉnh, thành phố Hà Nội",
+                    "longitude": "105.7967162",
+                    "latitude": "21.0637129",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Yên Hòa",
+            "sortTitle": "phường yên hòa",
+            "branches": [
+                {
+                    "id": "{41C2F621-CAEB-40D3-A022-4E39F4719A69}",
+                    "title": "PGD Mandarin",
+                    "branch_name": "Ba Đình - PGD Mandarin",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024 37832918",
+                    "leader": "TP. Phan Thị Thanh Nga",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Ô số D7.1 và D7.2, khu D, khu phức hợp Mandarin Garden, khu đô thị Đông Nam Trần Duy Hưng, đường Hoàng Minh Giám, phường Yên Hòa, thành phố Hà Nội",
+                    "longitude": "105.7940593",
+                    "latitude": "21.00455",
+                    "distance": null
+                },
+                {
+                    "id": "{687154FB-323E-468F-9D4A-C231CE87AC99}",
+                    "title": "PGD Nguyễn Chánh",
+                    "branch_name": "Hà Nội - PGD Nguyễn Chánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.38251139",
+                    "leader": "TP. Nguyễn Huy Hoàng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 16C Khu biệt thự A10 khu đô thị Nam Trung Yên, đường Nguyễn Chánh, phường Yên Hòa, thành phố Hà Nội",
+                    "longitude": "105.787392",
+                    "latitude": "21.018192",
+                    "distance": null
+                },
+                {
+                    "id": "{5E364D82-8B29-43B5-A43C-FED624EAC2DC}",
+                    "title": "PGD Trung Kính",
+                    "branch_name": "Hà Nội - PGD Trung Kính",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.39726926",
+                    "leader": "TP. Trần Thượng Anh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 187 Trung Kính, phường Yên Hòa, thành phố Hà Nội",
+                    "longitude": "105.793175",
+                    "latitude": "21.017614",
+                    "distance": null
+                },
+                {
+                    "id": "{408D4469-EE62-401E-92E3-90F75CA3B7BE}",
+                    "title": "PGD Trung Hòa",
+                    "branch_name": "Thanh Xuân - PGD Trung Hòa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.37830743",
+                    "leader": "TP.  Ngô Thị Thúy Hằng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số nhà 29 phố Trung Hòa, Phường Yên Hoà, Thành phố Hà Nội",
+                    "longitude": "105.8364",
+                    "latitude": "21.00341",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã An Khánh",
+            "sortTitle": "xã an khánh",
+            "branches": [
+                {
+                    "id": "{68D3CDDE-1647-446B-8073-67401B60363C}",
+                    "title": "PGD An Khánh",
+                    "branch_name": "Thanh Xuân - PGD An Khánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.32006799",
+                    "leader": "TP. Dương Xuân Hà",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Lô số A10-NV4, Ô số 1, Khu A, Khu đô thị mới Lê Trọng Tấn-Geleximco, Xã An Khánh, Thành Phố Hà Nội",
+                    "longitude": "105.8286",
+                    "latitude": "20.00001",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đan Phượng",
+            "sortTitle": "xã đan phượng",
+            "branches": [
+                {
+                    "id": "{5690DBC9-AF04-40B1-AADF-B97ADE838706}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đông Đô - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.38379999",
+                    "leader": "GĐ. Đinh Mạnh Tuân",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7, CN: Không làm việc",
+                    "address": "Số 26 phố Tây Sơn, xã Đan Phượng, thành phố Hà Nội",
+                    "longitude": "105.6743403",
+                    "latitude": "21.0818467",
+                    "distance": null
+                },
+                {
+                    "id": "{379BB236-8D48-4873-8081-85006EF94E15}",
+                    "title": "PGD Đan Phượng",
+                    "branch_name": "Tây Hà Nội - PGD Đan Phượng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3388.7502",
+                    "leader": "TP. Trần Minh Thảo",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "TTTM Tuấn Quỳnh, Xã Đan Phượng, Thành phố Hà Nội",
+                    "longitude": "105.6635223",
+                    "latitude": "21.0861881",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đông Anh",
+            "sortTitle": "xã đông anh",
+            "branches": [
+                {
+                    "id": "{C368AB8D-7399-408F-A191-85FBA6F245ED}",
+                    "title": "PGD Đông Anh",
+                    "branch_name": "Đông Anh - PGD Đông Anh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.38835888",
+                    "leader": "TP. Trương Thế Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Khu đấu giá quyền sử dụng đất X3, xã Đông Anh, thành phố Hà Nội ",
+                    "longitude": "105.84599",
+                    "latitude": "21.13751",
+                    "distance": null
+                },
+                {
+                    "id": "{C323DBE9-325A-4314-A412-39C07D51D52F}",
+                    "title": "PGD Lộc Hà",
+                    "branch_name": "Đông Anh - PGD Lộc Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.8835888",
+                    "leader": "PTP PT. Trần Minh Luận",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30. Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Km 4 Quốc lộ 3, xã Đông Anh, thành phố Hà Nội",
+                    "longitude": "105.883",
+                    "latitude": "21.100806",
+                    "distance": null
+                },
+                {
+                    "id": "{8EEBC0DB-E574-42A1-8BCB-509DA56B76E8}",
+                    "title": "PGD Vĩnh Ngọc",
+                    "branch_name": "Đông Anh - PGD Vĩnh Ngọc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.3883.5888",
+                    "leader": "PTP PT Nguyễn Như Nguyệt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 207 - 209 đường gom Võ Nguyên Giáp, xã Vĩnh Thanh, thành phố Hà Nội",
+                    "longitude": "105.828008",
+                    "latitude": "21.115265",
+                    "distance": null
+                },
+                {
+                    "id": "{8A8AEA5E-C72A-4B17-9F74-2448DDAF50FA}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đông Anh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.38835999",
+                    "leader": "GĐ. Chu Thị Châu Hạnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Km 10, quốc lộ 3, xã Đông Anh, Thành phố Hà Nội",
+                    "longitude": "105.84385",
+                    "latitude": "21.12794",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Gia Lâm",
+            "sortTitle": "xã gia lâm",
+            "branches": [
+                {
+                    "id": "{ED045829-2D1C-4E87-A3B2-C6FBC456B7F8}",
+                    "title": "PGD Gia Lâm",
+                    "branch_name": "Đông Hà Nội - PGD Gia Lâm",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.2161668",
+                    "leader": "TP. Hoàng Thị Châu Giang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 141 Ngô Xuân Quảng, xã Gia Lâm, thành phố Hà Nội",
+                    "longitude": "105.936875",
+                    "latitude": "21.017107",
+                    "distance": null
+                },
+                {
+                    "id": "{A982D3F2-678A-4F17-9FA7-37F910E33E3E}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đông Hà Nội - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.2088686",
+                    "leader": "GĐ. Nguyễn Thanh Ngọc",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 12:00, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số HD03-SP.BH 74-76-80-82, đường Biển Hồ, khu đô thị Vinhomes Ocean Park, xã Gia Lâm, Thành phố Hà Nội",
+                    "longitude": "105.943536",
+                    "latitude": "20.999272",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phù Đổng",
+            "sortTitle": "xã phù đổng",
+            "branches": [
+                {
+                    "id": "{CF244691-1AD5-43DC-BC5B-F61562A3D25E}",
+                    "title": "PGD Yên Viên",
+                    "branch_name": "Đông Anh - PGD Yên Viên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.36715999",
+                    "leader": "TP. Nguyễn Thị Bích Phượng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 71, Đường Đặng Phúc Thông, Xã Phù Đổng, Thành phố Hà Nội",
+                    "longitude": "105.92852",
+                    "latitude": "21.09699",
+                    "distance": null
+                },
+                {
+                    "id": "{0CB927D6-6F2B-4DCE-9499-0DC9C727F07F}",
+                    "title": "PGD Ninh Hiệp",
+                    "branch_name": "Đông Hà Nội - PGD Ninh Hiệp",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.7263555",
+                    "leader": "PTP PT. Phạm Thị Minh Thoa",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:30 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 363 đường Ninh Hiệp, xã Phù Đổng, thành phố Hà Nội",
+                    "longitude": "105.939779",
+                    "latitude": "21.081292",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Quang Minh",
+            "sortTitle": "xã quang minh",
+            "branches": [
+                {
+                    "id": "{ADB31867-6D62-458F-BE20-9D2CBD008464}",
+                    "title": "PGD Bắc Thăng Long",
+                    "branch_name": "Bắc Hà Nội - PGD Bắc Thăng Long",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35960888",
+                    "leader": "TP. Nguyễn Trọng Định Thành",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:30 đến 12:00, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Lô số 4, khu Công nghiệp Quang Minh, xã Quang Minh, TP Hà Nội",
+                    "longitude": "105.7772468",
+                    "latitude": "21.1808185",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Sóc Sơn",
+            "sortTitle": "xã sóc sơn",
+            "branches": [
+                {
+                    "id": "{DD67DE4A-10D0-40BB-8F44-F8A94F1264F7}",
+                    "title": "PGD Sóc Sơn",
+                    "branch_name": "Bắc Hà Nội - PGD Sóc Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "024.35950692",
+                    "leader": "TP. Phạm Ngọc Dũng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:30 đến 12:00, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số nhà 60 Khu đô thị mới, xã Sóc Sơn, Thành phố Hà Nội",
+                    "longitude": "105.8505542",
+                    "latitude": "21.260102",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tây Phương",
+            "sortTitle": "xã tây phương",
+            "branches": [
+                {
+                    "id": "{6077EEB7-5975-4EAE-8BE3-F6AF91B51EA5}",
+                    "title": "PGD Thạch Thất",
+                    "branch_name": "Đông Đô - PGD Thạch Thất",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.8826666",
+                    "leader": "TP. Nguyễn Thị Xuân Huyền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 12:00. Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1,2 thuộc Toà nhà trên thửa đất số 699 và 700, tờ bản đồ số 20, khu Ó Trong, xã Tây Phương, thành phố Hà Nội",
+                    "longitude": "105.6223207",
+                    "latitude": "21.0105186",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Thanh Trì",
+            "sortTitle": "xã thanh trì",
+            "branches": [
+                {
+                    "id": "{1E9121A3-8931-4EBF-BFA4-B3B1E13DEB81}",
+                    "title": "PGD Ngọc Hồi",
+                    "branch_name": "Nam Thăng Long - PGD Ngọc Hồi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.6880099",
+                    "leader": "TP. Chu Việt Hưng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 12:00. Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tầng 1+2, số 283-285 đường Ngọc Hồi, xã Thanh Trì, thành phố Hà Nội",
+                    "longitude": "105.844651",
+                    "latitude": "20.948885",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Thường Tín",
+            "sortTitle": "xã thường tín",
+            "branches": [
+                {
+                    "id": "{4EB6D326-A807-47C9-8F7D-B4C8B9449A4A}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Nam Thăng Long - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.2002299",
+                    "leader": "GĐ. Nguyễn Tuấn Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Khu đất kinh doanh dịch vụ, thôn Bình Vọng, Xã Thường Tín, TP Hà Nội",
+                    "longitude": "105.8655332",
+                    "latitude": "20.8793181",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vĩnh Thanh",
+            "sortTitle": "xã vĩnh thanh",
+            "branches": [
+                {
+                    "id": "{2C45E484-B700-45EB-B91A-DF3D3B9A2D2D}",
+                    "title": "PGD Vĩnh Ngọc",
+                    "branch_name": "Đông Anh - PGD Vĩnh Ngọc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0243.8835888",
+                    "leader": "PTP PT. Nguyễn Như Nguyệt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30. Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 207-209 đường gom Võ Nguyên Giáp, xã Vĩnh Thanh, thành phố Hà Nội",
+                    "longitude": "105.828008",
+                    "latitude": "21.115265",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

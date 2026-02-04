@@ -1,0 +1,443 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường An Khê",
+            "sortTitle": "phường an khê",
+            "branches": [
+                {
+                    "id": "{4F2930F5-0F56-4239-BB4A-D34B0566BF67}",
+                    "title": "PGD An Khê",
+                    "branch_name": "Bắc Gia Lai - PGD An Khê",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3538255",
+                    "leader": "TP. Đặng Công Nguyên",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "01 Hai Bà Trưng, Phường An Khê, Tỉnh Gia Lai",
+                    "longitude": "108.6588737",
+                    "latitude": "13.9533293",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bình Định",
+            "sortTitle": "phường bình định",
+            "branches": [
+                {
+                    "id": "{208554E1-C962-485F-9830-7CE5755EAE9A}",
+                    "title": "PGD An Nhơn",
+                    "branch_name": "Quy Nhơn - PGD An Nhơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.3635944",
+                    "leader": "TP. Lê Tiến Việt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 194 - 196 Ngô Gia Tự, phường  Bình Định, tỉnh Gia Lai",
+                    "longitude": "109.1149031",
+                    "latitude": "13.8889468",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bồng Sơn",
+            "sortTitle": "phường bồng sơn",
+            "branches": [
+                {
+                    "id": "{C6A967DD-45FF-4B00-B391-83F978CD51A9}",
+                    "title": "PGD Bồng Sơn",
+                    "branch_name": "Bình Định - PGD Bồng Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02563.661279 - 0256.3661689",
+                    "leader": "TP. Hoàng Tuấn Minh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 3314-3316-3318 đường Quang Trung, phường Bồng Sơn, tỉnh Gia Lai",
+                    "longitude": "109.0147",
+                    "latitude": "14.43015",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Diên Hồng",
+            "sortTitle": "phường diên hồng",
+            "branches": [
+                {
+                    "id": "{14895E3A-17B7-4235-B47F-293AF0C95D88}",
+                    "title": "PGD Pleiku",
+                    "branch_name": "Bắc Gia Lai - PGD Pleiku",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3729979",
+                    "leader": "TP. Nguyễn Ngọc Thủy",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "156 Hai Bà Trưng, Phường Diên Hồng, Tỉnh Gia Lai",
+                    "longitude": "107.99347",
+                    "latitude": "13.97994",
+                    "distance": null
+                },
+                {
+                    "id": "{111E3B29-8A78-4EFE-869E-DE7644DCDA65}",
+                    "title": "PGD Diên Hồng",
+                    "branch_name": "Gia Lai - PGD Diên Hồng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3720118",
+                    "leader": "TP. Trương Đoàn Hiệp",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 150, đường Trần Phú, phường Diên Hồng, tỉnh Gia Lai",
+                    "longitude": "108.0095052",
+                    "latitude": "13.9821303",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hội Phú",
+            "sortTitle": "phường hội phú",
+            "branches": [
+                {
+                    "id": "{9A372BA0-6B2B-497E-B75E-D7FA94F62E9A}",
+                    "title": "PGD Trà Bá",
+                    "branch_name": "Gia Lai - PGD Trà Bá",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3759628",
+                    "leader": "TP. Trần Văn Nguyên",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 133, đường Trường Chinh, phường Hội Phú, tỉnh Gia Lai",
+                    "longitude": "108.0034307",
+                    "latitude": "13.9771352",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Pleiku",
+            "sortTitle": "phường pleiku",
+            "branches": [
+                {
+                    "id": "{7200F304-B844-4813-910E-9C7CC074868A}",
+                    "title": "PGD Hoa Lư",
+                    "branch_name": "Gia Lai - PGD Hoa Lư",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.2222261",
+                    "leader": "TP. Trương Xuân Hiếu",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 56, đường Nguyễn Tất Thành, phường Pleiku, tỉnh Gia Lai",
+                    "longitude": "107.99347",
+                    "latitude": "13.97994",
+                    "distance": null
+                },
+                {
+                    "id": "{DAC4ADC2-DE3F-4F3B-9152-8DDCD0205A18}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Gia Lai - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3875566",
+                    "leader": "GĐ. Đỗ Thị Việt Hằng",
+                    "services_hour": "",
+                    "address": "Số 33, đường Quang Trung, phường Pleiku, tỉnh Gia Lai",
+                    "longitude": "107.9895014",
+                    "latitude": "14.0281419",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quy Nhơn",
+            "sortTitle": "phường quy nhơn",
+            "branches": [
+                {
+                    "id": "{2D604ACD-E440-499F-8903-93F162AF835D}",
+                    "title": "PGD Lê Lợi",
+                    "branch_name": "Bình Định - PGD Lê Lợi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.3820542 - 0256.3821497",
+                    "leader": "TP. Hồ Văn Diệt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 152 đường Lê Lợi, phường Quy Nhơn, tỉnh Gia Lai",
+                    "longitude": "109.2324289",
+                    "latitude": "13.7759992",
+                    "distance": null
+                },
+                {
+                    "id": "{D8DCBDED-B0DC-4D60-8151-7F3E6608357D}",
+                    "title": "PGD Trần Hưng Đạo",
+                    "branch_name": "Bình Định - PGD Trần Hưng Đạo",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.3815038 - 0256.3815039",
+                    "leader": "TP. Hồ Quang Huy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 550 – 552 đường Trần Hưng Đạo, phường Quy Nhơn, tỉnh Gia Lai",
+                    "longitude": "109.2197202",
+                    "latitude": "13.7813135",
+                    "distance": null
+                },
+                {
+                    "id": "{636AA5DF-BA67-40A5-ABA6-50D13E3E4F66}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bình Định - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.3526666 - 0256.3526526",
+                    "leader": "GĐ. Nguyễn Văn Thúy",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 66C đường Lê Duẩn, phường Quy Nhơn, tỉnh Gia Lai",
+                    "longitude": "109.2210468",
+                    "latitude": "13.7700824",
+                    "distance": null
+                },
+                {
+                    "id": "{44FE577A-7601-4A10-836C-28F1A6602EF5}",
+                    "title": "PGD Hùng Vương",
+                    "branch_name": "Quy Nhơn - PGD Hùng Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02563.748449",
+                    "leader": "TP. Đào Thị Bích Liên",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 223 Tăng Bạt Hổ, phường Quy Nhơn, tỉnh Gia Lai",
+                    "longitude": "109.2246079",
+                    "latitude": "13.772857",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quy Nhơn Bắc",
+            "sortTitle": "phường quy nhơn bắc",
+            "branches": [
+                {
+                    "id": "{5914A6B6-3CE6-4149-AB7B-1D8AC07E1D29}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Quy Nhơn - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.3541377",
+                    "leader": "GĐ. Lê Xuân Bình",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 433 Lạc Long Quân, phường Quy Nhơn Bắc, tỉnh Gia Lai",
+                    "longitude": "109.1486688",
+                    "latitude": "13.7818915",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quy Nhơn Nam",
+            "sortTitle": "phường quy nhơn nam",
+            "branches": [
+                {
+                    "id": "{49FD16BB-02E1-4B71-A58E-6C8A69C13730}",
+                    "title": "PGD Nguyễn Thái Học",
+                    "branch_name": "Bình Định - PGD Nguyễn Thái Học",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.3946273 - 0256.3946274",
+                    "leader": "TP. Trần Đức Thọ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 422 đường Nguyễn Thái Học, phường Quy Nhơn Nam, tỉnh Gia Lai",
+                    "longitude": "109.2131352",
+                    "latitude": "13.7625361",
+                    "distance": null
+                },
+                {
+                    "id": "{55281472-21F4-4AF1-A9C1-E969F23A444E}",
+                    "title": "PGD Tây Sơn",
+                    "branch_name": "Bình Định - PGD Tây Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.3946692 - 0256.3946693",
+                    "leader": "TP. Đào Duy Nhật",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 184-186 đường Tây Sơn, phường Quy Nhơn Nam, tỉnh Gia Lai",
+                    "longitude": "109.2105657",
+                    "latitude": "13.75196912",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thống Nhất",
+            "sortTitle": "phường thống nhất",
+            "branches": [
+                {
+                    "id": "{066BC0EB-8F21-42A9-9C27-18B1FDD1670F}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bắc Gia Lai - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3867927",
+                    "leader": "GĐ. Đinh Văn Toàn",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "737 Phạm Văn Đồng, Phường Thống Nhất,  Tỉnh Gia Lai",
+                    "longitude": "107.9895014",
+                    "latitude": "14.0281419",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã An Hòa",
+            "sortTitle": "xã an hòa",
+            "branches": [
+                {
+                    "id": "{29CC9AE8-7D4E-4CB0-9A70-380A2820B563}",
+                    "title": "PGD An Lão",
+                    "branch_name": "Bình Định - PGD An Lão",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02563.878777",
+                    "leader": "TP. Nguyễn Chí Thắng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Thôn Xuân Phong Bắc, xã An Hòa, tỉnh Gia Lai",
+                    "longitude": "108.90097",
+                    "latitude": "14.557775",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Chư Prông",
+            "sortTitle": "xã chư prông",
+            "branches": [
+                {
+                    "id": "{821DD032-11F4-4B1B-A8C1-F82DBC39CA0F}",
+                    "title": "PGD Chư prông",
+                    "branch_name": "Gia Lai - PGD Chư prông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "026.93729078",
+                    "leader": "TP. Nguyễn Tấn Đạt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 573 Hùng Vương, xã Chư Prông, tỉnh Gia Lai",
+                    "longitude": "108.0760214",
+                    "latitude": "13.6958504",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Chư Sê",
+            "sortTitle": "xã chư sê",
+            "branches": [
+                {
+                    "id": "{1F316D35-046B-4A3F-A182-58F4537DC605}",
+                    "title": "PGD Chư Sê",
+                    "branch_name": "Gia Lai - PGD Chư Sê",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3886367",
+                    "leader": "TP. Võ Văn Hiệp",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 804 Hùng Vương, xã Chư Sê, tỉnh Gia Lai",
+                    "longitude": "108.1126946",
+                    "latitude": "13.9943981",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đak Đoa",
+            "sortTitle": "xã đak đoa",
+            "branches": [
+                {
+                    "id": "{0E38D27B-9787-4129-9ACD-DB461DC8D958}",
+                    "title": "PGD Đăk Đoa",
+                    "branch_name": "Bắc Gia Lai - PGD Đăk Đoa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3777577",
+                    "leader": "TP. Trần Nam Nguyên",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "259 Nguyễn Huệ, Xã Đak Đoa, Tỉnh Gia Lai",
+                    "longitude": "108.1126946",
+                    "latitude": "13.9943981",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đức Cơ",
+            "sortTitle": "xã đức cơ",
+            "branches": [
+                {
+                    "id": "{6A9FADB7-FA79-436A-8A33-741EA2058764}",
+                    "title": "PGD Đức Cơ",
+                    "branch_name": "Bắc Gia Lai - PGD Đức Cơ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3500992",
+                    "leader": "TP. Phan Hoàng Trọng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "667 Quang Trung, Xã Đức Cơ, Tỉnh Gia Lai",
+                    "longitude": "107.687026",
+                    "latitude": "13.800252",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ia Grai",
+            "sortTitle": "xã ia grai",
+            "branches": [
+                {
+                    "id": "{92AF8632-1C01-429C-BB10-78544A71D30A}",
+                    "title": "PGD Ia Grai",
+                    "branch_name": "Bắc Gia Lai - PGD Ia Grai",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0269.3505052",
+                    "leader": "PTP PT. Nguyễn Công Binh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "269 Hùng Vương, Xã Ia Grai, Tỉnh Gia Lai",
+                    "longitude": "107.846486",
+                    "latitude": "13.961335",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phù Cát",
+            "sortTitle": "xã phù cát",
+            "branches": [
+                {
+                    "id": "{70862EA4-0F17-4134-A760-218F858394FE}",
+                    "title": "PGD Phù Cát",
+                    "branch_name": "Quy Nhơn - PGD Phù Cát",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0256.2474139",
+                    "leader": "TP. Nguyễn Việt Trung",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 85 – 87 đường 3 tháng 2,xã Phù Cát, tỉnh Gia Lai",
+                    "longitude": "109.0552204",
+                    "latitude": "14.0128263",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tây Sơn",
+            "sortTitle": "xã tây sơn",
+            "branches": [
+                {
+                    "id": "{40B32F32-E3E2-4E05-B946-D1532250992B}",
+                    "title": "PGD Quang Trung",
+                    "branch_name": "Quy Nhơn - PGD Quang Trung",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02563.900126",
+                    "leader": "PTP PT. Hà Trọng Toàn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Thôn 2, xã Tây Sơn, tỉnh Gia Lai",
+                    "longitude": "108.974205",
+                    "latitude": "13.892818",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tuy Phước",
+            "sortTitle": "xã tuy phước",
+            "branches": [
+                {
+                    "id": "{C3CF8EFF-129D-4359-B820-FA9D121D4807}",
+                    "title": "PGD Diêu Trì",
+                    "branch_name": "Quy Nhơn - PGD Diêu Trì",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02563.734309",
+                    "leader": "PTP PT. Nguyễn Như Anh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 60 Trần Phú, xã Tuy Phước, tỉnh Gia Lai",
+                    "longitude": "109.147701",
+                    "latitude": "13.803286",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

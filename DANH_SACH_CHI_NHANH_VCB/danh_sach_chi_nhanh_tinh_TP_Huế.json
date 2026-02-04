@@ -1,0 +1,58 @@
+[
+    {
+        "ma": "1",
+        "ten": "PGD Phú Vang",
+        "trang_thai": 1,
+        "mo_ta": "Số 387, đường Phạm Văn Đồng, phường Mỹ Thượng, thành phố Huế",
+        "ma_phuong_xa": 26119,
+        "ma_tinh": "64"
+    },
+    {
+        "ma": "2",
+        "ten": "PGD Phong Điền",
+        "trang_thai": 1,
+        "mo_ta": "Đường Phò Trạch, phường Phong Điền, thành phố Huế",
+        "ma_phuong_xa": 26132,
+        "ma_tinh": "64"
+    },
+    {
+        "ma": "3",
+        "ten": "PGD Hương Thủy",
+        "trang_thai": 1,
+        "mo_ta": "Số 1151, đường Nguyễn Tất Thành, phường Phú Bài, thành phố Huế",
+        "ma_phuong_xa": 26131,
+        "ma_tinh": "64"
+    },
+    {
+        "ma": "4",
+        "ten": "PGD Mai Thúc Loan",
+        "trang_thai": 1,
+        "mo_ta": "Số 39-41, đường Mai Thúc Loan, phường Phú Xuân, thành phố Huế",
+        "ma_phuong_xa": 26126,
+        "ma_tinh": "64"
+    },
+    {
+        "ma": "5",
+        "ten": "PGD Tây Lộc",
+        "trang_thai": 1,
+        "mo_ta": "Số 160, đường Nguyễn Trãi, phường Phú Xuân, thành phố Huế",
+        "ma_phuong_xa": 26126,
+        "ma_tinh": "64"
+    },
+    {
+        "ma": "6",
+        "ten": "PGD Bến Ngự",
+        "trang_thai": 1,
+        "mo_ta": "Số 48D, đường Nguyễn Huệ, phường Thuận Hóa, thành phố Huế",
+        "ma_phuong_xa": 26121,
+        "ma_tinh": "64"
+    },
+    {
+        "ma": "7",
+        "ten": "Chi nhánh Thuận Hóa",
+        "trang_thai": 1,
+        "mo_ta": "Số 78 Hùng Vương, phường Thuận Hóa, thành phố Huế",
+        "ma_phuong_xa": 26121,
+        "ma_tinh": "64"
+    }
+]

@@ -1,0 +1,341 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Đặc khu Phú Quốc",
+            "sortTitle": "đặc khu phú quốc",
+            "branches": [
+                {
+                    "id": "{C04F552F-1C30-4AE9-8960-33AA6234A6AA}",
+                    "title": "PGD An Thới",
+                    "branch_name": "Phú Quốc - PGD An Thới",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297 3986 888 ",
+                    "leader": "PTP PT. Hoàng Minh Thiềm",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11h30; Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc.",
+                    "address": "Số 199 đường Nguyễn Văn Cừ, khu phố 8 An Thới, đặc khu Phú Quốc, tỉnh An Giang.",
+                    "longitude": "104.0173675",
+                    "latitude": "10.02341987",
+                    "distance": null
+                },
+                {
+                    "id": "{FFA1F41A-C6DB-4891-A293-F6C7DB50EE66}",
+                    "title": "PGD Dương Đông",
+                    "branch_name": "Phú Quốc - PGD Dương Đông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02973.996.888",
+                    "leader": "TP. Đặng Hồng Khanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11h30; Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc.",
+                    "address": "Số 193 đường Nguyễn Trung Trực, khu phố 5 Dương Đông, đặc khu Phú Quốc, tỉnh An Giang.",
+                    "longitude": "103.9667308",
+                    "latitude": "10.22346673",
+                    "distance": null
+                },
+                {
+                    "id": "{2379AC19-C663-46CF-B19D-7D280FC8BF0A}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Phú Quốc - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02973.981.037",
+                    "leader": "GĐ. Hoàng Văn Long",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11h30; Chiều từ 13:00 đến 16:30. Thứ 7, Chủ nhật: Không làm việc.",
+                    "address": "Số 1A đường Hùng Vương, khu phố 1 Dương Đông, đặc khu Phú Quốc, tỉnh An Giang.",
+                    "longitude": "103.9708235",
+                    "latitude": "10.21723746",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Châu Đốc",
+            "sortTitle": "phường châu đốc",
+            "branches": [
+                {
+                    "id": "{23C4EC64-F195-437B-94DB-DAAFE860CF5A}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Châu Đốc - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.550211-02963.561702-02963.565603",
+                    "leader": "GĐ. Huỳnh Văn Phương",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 20 Lê Lợi, phường  Châu Đốc, tỉnh An Giang",
+                    "longitude": "105.1233274",
+                    "latitude": "10.7081041",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hà Tiên",
+            "sortTitle": "phường hà tiên",
+            "branches": [
+                {
+                    "id": "{78E34233-F7FB-40A5-BE32-E8FC81F581AD}",
+                    "title": "PGD Hà TIên",
+                    "branch_name": "Kiên Giang - PGD Hà TIên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297.3951066",
+                    "leader": "PTP PT. Tạ Tuấn Hải",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 04, đường Phương Thành, Khu phố 2, Phường Hà Tiên, tỉnh An Giang",
+                    "longitude": "104.4875869",
+                    "latitude": "10.3816951",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Long Xuyên",
+            "sortTitle": "phường long xuyên",
+            "branches": [
+                {
+                    "id": "{286AEB03-556A-4CD6-B817-A2C5651B8786}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "An Giang - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.898999-02963.841075-02963.841816",
+                    "leader": "GĐ. Trần Lý Phước Thọ",
+                    "services_hour": "Thứ 2 đến Thứ  6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 26 Hai Bà Trưng, phường Long Xuyên, tỉnh An Giang",
+                    "longitude": "105.441395",
+                    "latitude": "10.3801083",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Mỹ Thới",
+            "sortTitle": "phường mỹ thới",
+            "branches": [
+                {
+                    "id": "{389A4BE1-6792-47C5-8236-82DBB4810C53}",
+                    "title": "PGD Vàm Cống",
+                    "branch_name": "An Giang - PGD Vàm Cống",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.930887 - 02963.930890",
+                    "leader": "PTP PT. Nguyễn Trung Thành",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: nghỉ giao dịch ",
+                    "address": "Số 2272 đường Trần Hưng Đạo, tổ 01, khóm Trung Hưng, phường Mỹ Thới, tỉnh An Giang",
+                    "longitude": "105.46657",
+                    "latitude": "10.3458",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Rạch Giá",
+            "sortTitle": "phường rạch giá",
+            "branches": [
+                {
+                    "id": "{D7268E56-B4BD-4330-A75B-A5AB9F66B3E0}",
+                    "title": "PGD Rạch Giá",
+                    "branch_name": "Kiên Giang - PGD Rạch Giá",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297.3717979",
+                    "leader": "PTP PT. Nguyễn Thị Nguyệt Trinh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 02, đường Mạc Cửu, phường Rạch Giá, tỉnh An Giang",
+                    "longitude": "105.083453",
+                    "latitude": "10.012555",
+                    "distance": null
+                },
+                {
+                    "id": "{E55E2BEA-0832-4CED-9EDF-CEDEFCA98B69}",
+                    "title": "PGD Rạch Sỏi",
+                    "branch_name": "Kiên Giang - PGD Rạch Sỏi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297.3919736",
+                    "leader": "TP. Nhan Trường Phúc",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô 05,Căn 10-11, đường Mai Thị Hồng Hạnh, Phường Rạch Giá, tỉnh An Giang",
+                    "longitude": "105.121361",
+                    "latitude": "9.954083",
+                    "distance": null
+                },
+                {
+                    "id": "{7655B106-51D4-4258-A54B-CA252DD84D6B}",
+                    "title": "Trụ sở chi nhánh",
+                    "branch_name": "Kiên Giang - Trụ sở chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297.3862749",
+                    "leader": "GĐ. Phan Duy Phúc",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 89, đường 3 tháng 2, Phường Rạch Giá, Tỉnh An Giang",
+                    "longitude": "105.082467",
+                    "latitude": "10.003154",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân Châu",
+            "sortTitle": "phường tân châu",
+            "branches": [
+                {
+                    "id": "{21BD9954-F9DC-4BC8-AF83-63C60255277F}",
+                    "title": "PGD Tân Châu",
+                    "branch_name": "Châu Đốc - PGD Tân Châu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.595777-02963.595778",
+                    "leader": "TP.  Đoàn Nguyễn Huy Quan",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "127 Tôn Đức Thắng, phường Tân Châu, tỉnh An Giang",
+                    "longitude": "105.2471913",
+                    "latitude": "10.7981857",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tịnh Biên",
+            "sortTitle": "phường tịnh biên",
+            "branches": [
+                {
+                    "id": "{70B7709C-7E2A-4A24-AEBA-80D1E3B03EA9}",
+                    "title": "PGD Tịnh Biên",
+                    "branch_name": "Châu Đốc - PGD Tịnh Biên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.751496 - 02963.751497",
+                    "leader": "PTP PT. Châu Phương Khanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - chủ nhật: Không làm việc",
+                    "address": "Số 462 đường Hữu nghị, phường Tịnh Biên, tỉnh An Giang",
+                    "longitude": "104.95097",
+                    "latitude": "10.60201",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã An Châu",
+            "sortTitle": "xã an châu",
+            "branches": [
+                {
+                    "id": "{E1F9C806-129B-4FF1-97B0-8B8A91E009BC}",
+                    "title": "PGD Tứ Giác Long Xuyên",
+                    "branch_name": "An Giang - PGD Tứ Giác Long Xuyên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.660660, 02963.660156",
+                    "leader": "PTP PT. Nguyễn Văn Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7, Chủ nhật: nghỉ giao dịch ",
+                    "address": "Số 217 đường Lê Lợi, khóm Hòa Phú III, xã An Châu, tỉnh An Giang",
+                    "longitude": "105.39214",
+                    "latitude": "10.44044",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Châu Phú",
+            "sortTitle": "xã châu phú",
+            "branches": [
+                {
+                    "id": "{7B54188E-CEC3-45F4-8989-36F39B3CC496}",
+                    "title": "PGD Châu Phú",
+                    "branch_name": "Châu Đốc - PGD Châu Phú",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.687018-02963.687020",
+                    "leader": "TP. Lê Minh Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 36 Quốc lộ 91, Xã Châu Phú, tỉnh An Giang",
+                    "longitude": "105.249289",
+                    "latitude": "10.5671715",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Giồng Riềng",
+            "sortTitle": "xã giồng riềng",
+            "branches": [
+                {
+                    "id": "{8C534452-1197-4196-9F9B-B7DF39263BF7}",
+                    "title": "PGD Giồng Riềng",
+                    "branch_name": "Kiên Giang - PGD Giồng Riềng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297.3631179",
+                    "leader": "PTP PT. Võ Thanh Hải",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 312A, Khu phố 6, xã Giồng Riềng, tỉnh An Giang",
+                    "longitude": "105.318765",
+                    "latitude": "9.909336",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Kiên Lương",
+            "sortTitle": "xã kiên lương",
+            "branches": [
+                {
+                    "id": "{C78F9407-2135-4E29-B606-38B02858DBD1}",
+                    "title": "PGD Kiên Lương",
+                    "branch_name": "Kiên Giang - PGD Kiên Lương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297.3750654",
+                    "leader": "TP. Lê Thanh Quí",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Nền 19-20,Lô L1,đường số 06,quốc lộ 80, khu phố Ba Hòn, xã Kiên Lương, tỉnh An Giang",
+                    "longitude": "104.5933098",
+                    "latitude": "10.2516783",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Long Điền",
+            "sortTitle": "xã long điền",
+            "branches": [
+                {
+                    "id": "{72B851B3-5405-49E5-9C9D-4372A2EA8123}",
+                    "title": "PGD Mỹ Luông",
+                    "branch_name": "An Giang - PGD Mỹ Luông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.622298, 02963.622300",
+                    "leader": "PTP PT. Nguyễn Quốc Duy Khương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: nghỉ giao dịch ",
+                    "address": "số 296, tỉnh lộ 942, xã Long Điền, tỉnh An Giang",
+                    "longitude": "105.48683",
+                    "latitude": "10.51533",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tân Hiệp",
+            "sortTitle": "xã tân hiệp",
+            "branches": [
+                {
+                    "id": "{8D64D628-8193-441B-ACCA-3B00129755AC}",
+                    "title": "PGD Tân Hiệp",
+                    "branch_name": "Kiên Giang - PGD Tân Hiệp",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0297.3717818",
+                    "leader": "PTP PT. Trần Hà Giang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 819, Quốc lộ 80, Khu phố B, xã Tân Hiệp, tỉnh An Giang",
+                    "longitude": "105.283952",
+                    "latitude": "10.115561",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Thoại Sơn",
+            "sortTitle": "xã thoại sơn",
+            "branches": [
+                {
+                    "id": "{16073D82-4B5A-41CC-A695-0CDBE94B4C8F}",
+                    "title": "PGD Thoại Sơn",
+                    "branch_name": "An Giang - PGD Thoại Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02963.940023-02963.940024",
+                    "leader": "PTP PT. Phan Duy Thanh ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: nghỉ giao dịch ",
+                    "address": "Số 327 Nguyễn Huệ, ấp Bắc Sơn, xã Thoại Sơn, tỉnh An Giang",
+                    "longitude": "105.26766",
+                    "latitude": "10.26923",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

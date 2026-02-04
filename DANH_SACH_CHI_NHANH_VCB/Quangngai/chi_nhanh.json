@@ -1,0 +1,315 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Cẩm Thành",
+            "sortTitle": "phường cẩm thành",
+            "branches": [
+                {
+                    "id": "{9F81EA11-183F-41A3-84A1-91D614CB971E}",
+                    "title": "PGD Quang Trung",
+                    "branch_name": "Dung Quất - PGD Quang Trung",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3717878",
+                    "leader": "TP. Nguyễn Cao Tiến",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "493-495 Quang Trung, Phường Cẩm Thành, Tỉnh Quảng Ngãi",
+                    "longitude": "108.8053345",
+                    "latitude": "15.1202919",
+                    "distance": null
+                },
+                {
+                    "id": "{349F4830-5B0E-4E4A-9F20-D49B2395B3CB}",
+                    "title": "PGD Hùng Vương",
+                    "branch_name": "Quảng Ngãi - PGD Hùng Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3710801 - 0255.2220828",
+                    "leader": "TP Tạ Ý Giao",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 và CHỦ Nhật Không làm việc",
+                    "address": "Số 30, đường Phan Chu Trinh, phường Cẩm Thành, tỉnh Quảng Ngãi",
+                    "longitude": "108.80209",
+                    "latitude": "15.12232",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Đăk Cấm",
+            "sortTitle": "phường đăk cấm",
+            "branches": [
+                {
+                    "id": "{15BFBC9F-4C0A-42C5-9CCA-0E1BC8A48059}",
+                    "title": "PGD Duy Tân",
+                    "branch_name": "Kon Tum - PGD Duy Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0260.3933667",
+                    "leader": "TP. Huỳnh Công Danh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 04 - 06 Duy Tân, Phường Đăk Cấm, Tỉnh Quảng Ngãi",
+                    "longitude": "108.0023636",
+                    "latitude": "14.3669271",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Đức Phổ",
+            "sortTitle": "phường đức phổ",
+            "branches": [
+                {
+                    "id": "{589E3CE3-07D7-4228-80D0-E74A3D8BBBE4}",
+                    "title": "PGD Đức Phổ",
+                    "branch_name": "Quảng Ngãi - PGD Đức Phổ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.220833 - 0255.2471318",
+                    "leader": "TP. Bùi Quốc Tuấn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 và CHỦ Nhật Không làm việc",
+                    "address": "Số 266, đường Nguyễn Nghiêm, phường Đức Phổ, tỉnh Quảng Ngãi",
+                    "longitude": "108.95258",
+                    "latitude": "14.81785",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Kon Tum",
+            "sortTitle": "phường kon tum",
+            "branches": [
+                {
+                    "id": "{DC5D8AE2-E47B-4D5A-9407-73460C0D8FC3}",
+                    "title": "PGD Trần Phú",
+                    "branch_name": "Kon Tum - PGD Trần Phú",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0260.3918005",
+                    "leader": "TP. Đỗ Nguyễn Nguyệt Hạnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 672 Trần Phú, Phường Kon Tum, Tỉnh Quảng Ngãi",
+                    "longitude": "108.0052544",
+                    "latitude": "14.3488696",
+                    "distance": null
+                },
+                {
+                    "id": "{864BC7F0-F0BE-4045-8EC1-D3065CAFAD66}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Kon Tum - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0260.3703337",
+                    "leader": "GĐ. Trương Sỹ Nghị",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 01 Phan Đình Phùng, Phường Kon Tum, Tỉnh Quảng Ngãi",
+                    "longitude": "108.0012034",
+                    "latitude": "14.3511013",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nghĩa Lộ",
+            "sortTitle": "phường nghĩa lộ",
+            "branches": [
+                {
+                    "id": "{513BF368-E0A7-459F-B1C6-4645030A214D}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Quảng Ngãi - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3816353 - 0255.3828578",
+                    "leader": "GĐ. Võ Văn Linh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 345, đường Hùng Vương, phường Nghĩa Lộ, tỉnh Quảng Ngãi",
+                    "longitude": "108.78821",
+                    "latitude": "15.18268",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Trương Quang Trọng",
+            "sortTitle": "phường trương quang trọng",
+            "branches": [
+                {
+                    "id": "{A262D903-CB57-40F9-9070-0BBA8257308A}",
+                    "title": "PGD Sơn Tịnh",
+                    "branch_name": "Quảng Ngãi - PGD Sơn Tịnh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3674867",
+                    "leader": "TP Nguyễn Quốc Duy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 và CHỦ Nhật Không làm việc",
+                    "address": "Số 480, đường Nguyễn Văn Linh, phường Trương Quang Trọng, tỉnh Quảng Ngãi",
+                    "longitude": "108.79708",
+                    "latitude": "15.14843",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bình Sơn",
+            "sortTitle": "xã bình sơn",
+            "branches": [
+                {
+                    "id": "{885D8012-E13D-4D81-BD60-C7C77631465B}",
+                    "title": "PGD Bình Sơn",
+                    "branch_name": "Quảng Ngãi - PGD Bình Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.2220823 - 0255.3512627",
+                    "leader": "PTP PT Nguyễn Duy Thanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 và CHỦ Nhật Không làm việc",
+                    "address": "Số 463, đường Phạm Văn Đồng, xã Bình Sơn, tỉnh Quảng Ngãi",
+                    "longitude": "108.76195",
+                    "latitude": "15.19538",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bờ Y",
+            "sortTitle": "xã bờ y",
+            "branches": [
+                {
+                    "id": "{B9E2FAA8-4ABF-489A-A837-0C2B7CE6FC99}",
+                    "title": "PGD Ngọc Hồi",
+                    "branch_name": "Kon Tum - PGD Ngọc Hồi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0260.3885887",
+                    "leader": "TP. Nguyễn Quốc Hoàng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 957 Hùng Vương, Xã Bờ Y, Tỉnh Quảng Ngãi",
+                    "longitude": "107.6861128",
+                    "latitude": "14.7052867",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đăk Hà",
+            "sortTitle": "xã đăk hà",
+            "branches": [
+                {
+                    "id": "{6A7CCBE1-D07B-4D32-919A-8A20867CF2C2}",
+                    "title": "PGD Đắk Hà",
+                    "branch_name": "Kon Tum - PGD Đắk Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0260.3825679/ 0987054590",
+                    "leader": "TP. Trần Thiện Viễn Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 152 Hùng Vương, Xã Đăk Hà, Tỉnh Quảng Ngãi",
+                    "longitude": "107.92342",
+                    "latitude": "14.508833",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đăk Tô",
+            "sortTitle": "xã đăk tô",
+            "branches": [
+                {
+                    "id": "{7C583A27-09A9-41C0-9C47-BC8454FBE4F8}",
+                    "title": "PGD Đắk Tô",
+                    "branch_name": "Kon Tum - PGD Đắk Tô",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0260.3933958",
+                    "leader": "TP. Nguyễn Anh Tú",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 346A-346B Hùng Vương, Xã Đăk Tô, Tỉnh Quảng Ngãi",
+                    "longitude": "107.8441026",
+                    "latitude": "14.6465253",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Mộ Đức",
+            "sortTitle": "xã mộ đức",
+            "branches": [
+                {
+                    "id": "{D73A6377-0CFF-47DC-83A2-E4BDFD59D387}",
+                    "title": "PGD Mộ Đức",
+                    "branch_name": "Dung Quất - PGD Mộ Đức",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3939888",
+                    "leader": "TP. Thái Đức Tuấn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Xã Mộ Đức, Tỉnh Quảng Ngãi",
+                    "longitude": "108.8885886",
+                    "latitude": "14.9527092",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tịnh Khê",
+            "sortTitle": "xã tịnh khê",
+            "branches": [
+                {
+                    "id": "{14FF52E1-781C-44FF-AFB6-F822950F7693}",
+                    "title": "PGD Tịnh Khê",
+                    "branch_name": "Quảng Ngãi - PGD Tịnh Khê",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3853777 - 0255.3853779",
+                    "leader": "TP Phạm Ngọc Thiện",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 và CHỦ Nhật Không làm việc",
+                    "address": "Thôn Mỹ Lại, xã Tịnh Khê, tỉnh Quảng Ngãi",
+                    "longitude": "108.88952",
+                    "latitude": "15.18268",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tư Nghĩa",
+            "sortTitle": "xã tư nghĩa",
+            "branches": [
+                {
+                    "id": "{5270E2E6-3205-4A84-B06F-89A895DD220C}",
+                    "title": "PGD La Hà",
+                    "branch_name": "Dung Quất - PGD La Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3968888",
+                    "leader": "TP. Lê Tôn Quang Trí",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Số 42 - 44 Nguyễn Huệ, Xã Tư Nghĩa, Tỉnh Quảng Ngãi",
+                    "longitude": "108.8188277",
+                    "latitude": "15.0958865",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vạn Tường",
+            "sortTitle": "xã vạn tường",
+            "branches": [
+                {
+                    "id": "{EEAE8564-A19F-4357-B79D-29C0C0DB0E34}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Dung Quất - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.3632333- 0255.3632212-0255.3632797",
+                    "leader": "GĐ. Nguyễn Đào Tố",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "KCN Đông Dung Quất, KKT Dung Quất, Xã Vạn Tường, Tỉnh Quảng Ngãi",
+                    "longitude": "108.8079618",
+                    "latitude": "15.3664939",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vệ Giang",
+            "sortTitle": "xã vệ giang",
+            "branches": [
+                {
+                    "id": "{C6656798-4959-47B5-88FB-23DB11DE1CBA}",
+                    "title": "PGD Sông Vệ",
+                    "branch_name": "Quảng Ngãi - PGD Sông Vệ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0255.2470402",
+                    "leader": "TP. Nguyễn Lê Nguyên Hạ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 và CHỦ Nhật Không làm việc",
+                    "address": "Số 169, đường Phạm Văn Đồng, xã Vệ Giang, tỉnh Quảng Ngãi",
+                    "longitude": "108.85057",
+                    "latitude": "15.04377",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,183 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Đào Duy Từ",
+            "sortTitle": "phường đào duy từ",
+            "branches": [
+                {
+                    "id": "{A5E3208C-DFA0-4876-A2F6-A457B0F58443}",
+                    "title": "PGD Nghi Sơn",
+                    "branch_name": "Thanh Hóa - PGD Nghi Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02373.613999",
+                    "leader": "PTP PT. Lê Thị Nguyệt",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Thôn Nam Yến, phường Đào Duy Từ, Tỉnh Thanh Hóa.",
+                    "longitude": "105.770615",
+                    "latitude": "19.433929",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hạc Thành",
+            "sortTitle": "phường hạc thành",
+            "branches": [
+                {
+                    "id": "{8E4A15A3-C77E-4ABA-9A82-65A3AC821130}",
+                    "title": "PGD Đông Vệ",
+                    "branch_name": "Bắc Thanh Hóa - PGD Đông Vệ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02378.999669",
+                    "leader": "TP. Ngô Văn Thắng",
+                    "services_hour": "Thứ  2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 154 Lạc Long Quân, phường Hạc Thành, tỉnh Thanh Hóa",
+                    "longitude": "105.782634",
+                    "latitude": "19.795217",
+                    "distance": null
+                },
+                {
+                    "id": "{86095D2F-E253-4981-B7DE-68781A66529F}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bắc Thanh Hóa - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0237.3693999",
+                    "leader": "GĐ. Nguyễn Xuân Quang",
+                    "services_hour": "Thứ 2 - Thứ  6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "SH01-SH05, đường Phú Châu - Khu đô thị Eurowindow Garden City Thanh Hóa - Ngã tư Hồng Hạc - Đại lộ Nguyễn Hoàng, phường Hạc Thành, thành phố Thanh Hóa",
+                    "longitude": "105.80172",
+                    "latitude": "19.80753",
+                    "distance": null
+                },
+                {
+                    "id": "{54AE67DE-4A6C-4CE5-A242-00DF467EB494}",
+                    "title": "PGD Cao Thắng",
+                    "branch_name": "Thanh Hóa - PGD Cao Thắng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0237.3719727",
+                    "leader": "TP. Nguyễn Thị Minh Nghĩa",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 30 Cao Thắng, Phường Hạc Thành, Tỉnh Thanh Hóa",
+                    "longitude": "105.77785",
+                    "latitude": "19.80738",
+                    "distance": null
+                },
+                {
+                    "id": "{1377D0CA-B57F-4FA2-A50C-D77FC81CD7E6}",
+                    "title": "PGD Hạc Thành",
+                    "branch_name": "Thanh Hóa - PGD Hạc Thành",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02373.755286",
+                    "leader": "PTP PT. Lê Anh Quân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 09 Hạc Thành, Phường Hạc Thành, Tỉnh Thanh Hóa",
+                    "longitude": "105.7724975",
+                    "latitude": "19.8093891",
+                    "distance": null
+                },
+                {
+                    "id": "{92153C09-7DF0-4C75-8D50-86F128C2B27F}",
+                    "title": "PGD Trần Phú",
+                    "branch_name": "Thanh Hóa - PGD Trần Phú",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02373.651888",
+                    "leader": "PTP PT. Lê Văn Hùng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "175 Trần Phú, Phường Hạc Thành, Tỉnh Thanh Hóa.",
+                    "longitude": "105.774182",
+                    "latitude": "19.803697",
+                    "distance": null
+                },
+                {
+                    "id": "{66B9116D-A601-4AA5-90FC-3D492E4EE251}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Thanh Hóa - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0237.3728286",
+                    "leader": "GĐ. Lê Thị Hiền",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 05 đường Phan Chu Trinh, Phường Hạc Thành, Tỉnh Thanh Hóa",
+                    "longitude": "105.7763647",
+                    "latitude": "19.8115221",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quang Trung",
+            "sortTitle": "phường quang trung",
+            "branches": [
+                {
+                    "id": "{F6F41995-F494-434D-9A08-CC3D1631B75A}",
+                    "title": "PGD Bỉm Sơn",
+                    "branch_name": "Bắc Thanh Hóa - PGD Bỉm Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02373.512268",
+                    "leader": "PTP PT. Võ Xuân Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Trung tâm thương mại chợ Bỉm Sơn, Đường Nguyễn Huệ, Phường Quang Trung, Tỉnh Thanh Hóa",
+                    "longitude": "105.8574722",
+                    "latitude": "20.0828611",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hoằng Hóa",
+            "sortTitle": "xã hoằng hóa",
+            "branches": [
+                {
+                    "id": "{6D7F3D77-D285-4C39-B197-53498A5B0F5E}",
+                    "title": "PGD Hoằng Hóa",
+                    "branch_name": "Bắc Thanh Hóa - PGD Hoằng Hóa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02373.611286",
+                    "leader": "PTP PT. Nguyễn Mạnh Hoàng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8h00 đến 11h30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 107 Đường ĐT 510 Trung Sơn, phố Vinh Sơn, xã Hoằng Hóa, tỉnh Thanh Hóa.",
+                    "longitude": "105.8587265",
+                    "latitude": "19.84991024",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Lưu Vệ",
+            "sortTitle": "xã lưu vệ",
+            "branches": [
+                {
+                    "id": "{51FD72E4-9567-42D4-AD29-9DCADC0D680B}",
+                    "title": "PGD Quảng Xương",
+                    "branch_name": "Bắc Thanh Hóa - PGD Quảng Xương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02737.733686",
+                    "leader": "TP. Nguyễn Ngọc Hiếu",
+                    "services_hour": "Thứ  2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Lô 52, 53 - MBQH số 403, xã Lưu Vệ, tỉnh Thanh Hóa",
+                    "longitude": "105.779427",
+                    "latitude": "19.747549",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Yên Định",
+            "sortTitle": "xã yên định",
+            "branches": [
+                {
+                    "id": "{AC8BA5A5-9B30-4CF7-B73B-19B3AB2573D1}",
+                    "title": "PGD Yên Định",
+                    "branch_name": "Thanh Hóa - PGD Yên Định",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02373.512668",
+                    "leader": "TP. Nguyễn Đức Trường",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 334 đường 10 tháng 6, xã Yên Định, Tỉnh Thanh Hóa",
+                    "longitude": "105.6519985",
+                    "latitude": "19.9712109",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,251 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Đông Thành",
+            "sortTitle": "phường đông thành",
+            "branches": [
+                {
+                    "id": "{C2994ADF-910D-4FF4-80E9-94B57A1624CF}",
+                    "title": "PGD Bình Minh",
+                    "branch_name": "Vĩnh Long - PGD Bình Minh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02703.741279 - 02703.741379",
+                    "leader": "TP. Lê Thị Trúc Linh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 336,  tổ 19, Khóm Đông Bình, Phường Đông Thành, tỉnh Vĩnh Long",
+                    "longitude": "105.828823368679",
+                    "latitude": "10.056005349424",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Duyên Hải",
+            "sortTitle": "phường duyên hải",
+            "branches": [
+                {
+                    "id": "{D2A3165F-68C7-4F64-80BC-2610AED27874}",
+                    "title": "PGD Duyên Hải",
+                    "branch_name": "Trà Vinh - PGD Duyên Hải",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0294.3832989",
+                    "leader": "TP. Trần Văn Trạng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Điện Biên Phủ, Khóm 1, Phường Duyên Hải, Tỉnh Vĩnh Long",
+                    "longitude": "106.4953839",
+                    "latitude": "9.6331661",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Long Châu",
+            "sortTitle": "phường long châu",
+            "branches": [
+                {
+                    "id": "{5A8708FC-9888-4C4F-8521-D550EE0B4613}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Vĩnh Long - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02703.888288",
+                    "leader": "GĐ. Vũ Trung Kiên",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 5C, Hưng Đạo Vương, Phường Long Châu, tỉnh Vĩnh Long",
+                    "longitude": "105.973676299165",
+                    "latitude": "10.253721653639",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phú Khương",
+            "sortTitle": "phường phú khương",
+            "branches": [
+                {
+                    "id": "{6FA56410-2D89-48EB-963A-9593D0959538}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bến Tre - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0275.6255888",
+                    "leader": "GĐ. Đỗ Trọng Phát",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 55B3, Đại lộ Đồng Khởi, phường Phú Khương, tỉnh Vĩnh Long",
+                    "longitude": "106.372102",
+                    "latitude": "10.251443",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Trà Vinh",
+            "sortTitle": "phường trà vinh",
+            "branches": [
+                {
+                    "id": "{A0CB6ACD-CE08-434F-B00B-732E06B103E9}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Trà Vinh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0294.3868791",
+                    "leader": "GĐ. Đỗ Thành Lý",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc.",
+                    "address": "Số 05 Lê Thanh Tôn, Phường Trà Vinh, Tỉnh Vĩnh Long",
+                    "longitude": "106.3405737",
+                    "latitude": "9.9364194",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ba Tri",
+            "sortTitle": "xã ba tri",
+            "branches": [
+                {
+                    "id": "{778589F4-CF93-4C64-A948-045209E73645}",
+                    "title": "PGD Ba Tri",
+                    "branch_name": "Bến Tre - PGD Ba Tri",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0275.3766888",
+                    "leader": "TP. Nguyễn Phước Hoài",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 25B, đường 19/5, xã Ba Tri, tỉnh Vĩnh Long",
+                    "longitude": "106.591303",
+                    "latitude": "10.045819",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Càng Long",
+            "sortTitle": "xã càng long",
+            "branches": [
+                {
+                    "id": "{6C8977A1-42A4-4777-8C49-98E39100D950}",
+                    "title": "PGD Càng Long",
+                    "branch_name": "Trà Vinh - PGD Càng Long",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0294.3882979",
+                    "leader": "Manager. Ma Thanh Phong",
+                    "services_hour": "Monday to Friday: Morning from 8:00 to 11:30 Afternoon from 13:00 to 16:00. Saturday - Sunday: Closed",
+                    "address": "My Truong Hamlet, Cang Long Commune, Vinh Long Province",
+                    "longitude": "106.2051389",
+                    "latitude": "9.9989722",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Chợ Lách",
+            "sortTitle": "xã chợ lách",
+            "branches": [
+                {
+                    "id": "{05034954-F685-423F-B299-7B6F6D2FCB3F}",
+                    "title": "PGD Chợ Lách",
+                    "branch_name": "Bến Tre - PGD Chợ Lách",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0275.3712888",
+                    "leader": "PTP PT. Nguyễn Thanh Xuân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 339/10A, đường 30/4, xã Chợ Lách, tỉnh Vĩnh Long",
+                    "longitude": "106.123048",
+                    "latitude": "10.256474",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Mỏ Cày",
+            "sortTitle": "xã mỏ cày",
+            "branches": [
+                {
+                    "id": "{47FD8089-50CE-44E7-85B5-B0A682F3C1CE}",
+                    "title": "PGD Mỏ Cày Nam",
+                    "branch_name": "Bến Tre - PGD Mỏ Cày Nam",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0275.3660888",
+                    "leader": "TP. Nguyễn Văn Duy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 77-78, Quốc lộ 60, xã Mỏ Cày, tỉnh Vĩnh Long",
+                    "longitude": "106.333893",
+                    "latitude": "10.127819",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phú Quới",
+            "sortTitle": "xã phú quới",
+            "branches": [
+                {
+                    "id": "{6B498A68-38CD-482C-AED7-9C61BA6174AC}",
+                    "title": "PGD Long Hồ",
+                    "branch_name": "Vĩnh Long - PGD Long Hồ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02703.837898 - 02703.829969 ",
+                    "leader": "TP. Nguyễn Anh Thảo",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Lô BL1-02, số 22/11 KCN ấp Phước Hòa, xã Phú Quới, tỉnh Vĩnh Long",
+                    "longitude": "105.934699833525",
+                    "latitude": "10.181067565564",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tam Bình",
+            "sortTitle": "xã tam bình",
+            "branches": [
+                {
+                    "id": "{EA4C3D87-5030-4354-933F-8438B8F42497}",
+                    "title": "PGD Tam Bình",
+                    "branch_name": "Vĩnh Long - PGD Tam Bình",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02703.860068 - 02703.860168",
+                    "leader": "TP. Trần Quốc Thành",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 17-18,   Phan Văn Đáng, Khóm 3, tổ 18, xã Tam Bình, tỉnh Vĩnh Long",
+                    "longitude": "105.998640679522",
+                    "latitude": "10.047432714628",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tiểu Cần",
+            "sortTitle": "xã tiểu cần",
+            "branches": [
+                {
+                    "id": "{127224CE-B6E9-4680-9659-AF79CA9A1B4E}",
+                    "title": "PGD Tiểu Cần",
+                    "branch_name": "Trà Vinh - PGD Tiểu Cần",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0294.3612989",
+                    "leader": "TP. Trần Việt Bình",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Ấp Cây Hẹ, Xã Tiểu Cần, Tỉnh Vĩnh Long",
+                    "longitude": "106.19203",
+                    "latitude": "9.83588",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Trà Ôn",
+            "sortTitle": "xã trà ôn",
+            "branches": [
+                {
+                    "id": "{4325A414-DE9B-41D3-BF13-A20B036F8234}",
+                    "title": "PGD Trà Ôn",
+                    "branch_name": "Vĩnh Long - PGD Trà Ôn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02703.770699 - 02703.770889",
+                    "leader": "TP. Phạm Thị Cẩm Tú",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 169, đường 30/4, khu 5, xã Trà Ôn, tỉnh Vĩnh Long",
+                    "longitude": "105.925174378931",
+                    "latitude": "9.965065541529",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

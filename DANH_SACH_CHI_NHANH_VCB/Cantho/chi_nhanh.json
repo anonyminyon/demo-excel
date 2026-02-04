@@ -1,0 +1,379 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường An Bình",
+            "sortTitle": "phường an bình",
+            "branches": [
+                {
+                    "id": "{355225BE-AA8D-4922-BB79-FF35FE55A7FF}",
+                    "title": "PGD Nguyễn Văn Cừ",
+                    "branch_name": "Tây Cần Thơ - PGD Nguyễn Văn Cừ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0292.3686 079",
+                    "leader": "TP. Nguyễn Thị Kim Tuyến",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Số 31A-33-35AA, đường Nguyễn Văn Cừ, phường An Bình, thành phố Cần Thơ",
+                    "longitude": "105.7485379",
+                    "latitude": "10.0268855",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cái Khế",
+            "sortTitle": "phường cái khế",
+            "branches": [
+                {
+                    "id": "{C43878C2-4713-4569-88D4-EEE1F483C065}",
+                    "title": "PGD An Hoà",
+                    "branch_name": "Cần Thơ - PGD An Hoà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02923.898179 - 02923.896307",
+                    "leader": "TP. Lê Cảnh Quốc",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 34-36 Võ Văn Kiệt, Phường Cái Khế, Thành phố Cần Thơ",
+                    "longitude": "105.76345",
+                    "latitude": "10.04510",
+                    "distance": null
+                },
+                {
+                    "id": "{8756C47B-64B8-4A3E-8825-71BA93219767}",
+                    "title": "PGD Ninh Kiều",
+                    "branch_name": "Cần Thơ - PGD Ninh Kiều",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02923.764525 - 02923.768878",
+                    "leader": "TP. Đặng Mỹ Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 49-51 đường Trần Văn Khéo, Phường Cái Khế, Thành phố Cần Thơ",
+                    "longitude": "105.78324",
+                    "latitude": "10.04411",
+                    "distance": null
+                },
+                {
+                    "id": "{26F70C43-B35F-4DF7-9660-061B57FD97F7}",
+                    "title": "PGD Cách Mạng Tháng 8",
+                    "branch_name": "Tây Cần Thơ - PGD Cách Mạng Tháng 8",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0292.3887 889",
+                    "leader": "TP. Đỗ Thành Thưởng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Số 110, đường Cách mạng tháng 8, phường Cái Khế, thành phố Cần Thơ",
+                    "longitude": "105.7756433",
+                    "latitude": "10.0501091",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cái Răng",
+            "sortTitle": "phường cái răng",
+            "branches": [
+                {
+                    "id": "{F903D017-46EE-4510-A024-D619A9A3DC3B}",
+                    "title": "PGD Cái Răng",
+                    "branch_name": "Cần Thơ - PGD Cái Răng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02923.910499 - 02923.525499",
+                    "leader": "TP. Nguyễn Thị Thanh Lê",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 164/2C Phạm Hùng, Phường Cái Răng, Thành phố Cần Thơ",
+                    "longitude": "105.75032",
+                    "latitude": "10.00113",
+                    "distance": null
+                },
+                {
+                    "id": "{DA3C4AB0-F63D-4782-9C44-E58097ED6A3D}",
+                    "title": "PGD Nam Cần Thơ",
+                    "branch_name": "Cần Thơ - PGD Nam Cần Thơ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02923.918088 - 02923.837005",
+                    "leader": "TP. Võ Anh Kiệt",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Đường số 2, Lô đất D13-D14, Công ty Nam Long, Phường Cái Răng, Thành phố Cần Thơ",
+                    "longitude": "105.78580",
+                    "latitude": "10.00752",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hưng Phú",
+            "sortTitle": "phường hưng phú",
+            "branches": [
+                {
+                    "id": "{5ED31142-07C8-4DE1-8455-7919036AA9D2}",
+                    "title": "PGD Lý Thái Tổ",
+                    "branch_name": "Tây Cần Thơ - PGD Lý Thái Tổ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0292.3681 186",
+                    "leader": "TP. Kiều Lưu Phúc Quân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Số 38-40-42, đường Lý Thái Tổ, phường Hưng Phú, thành phố Cần Thơ",
+                    "longitude": "105.7881330",
+                    "latitude": "10.0211698",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Ngã Bảy",
+            "sortTitle": "phường ngã bảy",
+            "branches": [
+                {
+                    "id": "{F1AB6644-5B57-4F43-9BE5-A27A28AB9F00}",
+                    "title": "PGD Ngã Bảy",
+                    "branch_name": "Sóc Trăng - PGD Ngã Bảy",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02933.900988",
+                    "leader": "PTP PT. Trần Thanh Hải",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng 08:00 đến 11:30. Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 120-122 đường Nguyễn Thị Minh Khai, khu vực 03, phường Ngã Bảy, thành phố Cần Thơ",
+                    "longitude": "105.8204520",
+                    "latitude": "9.8129680",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Ninh Kiều",
+            "sortTitle": "phường ninh kiều",
+            "branches": [
+                {
+                    "id": "{D9CD2457-7BEE-42D1-9728-CB6D9A95FE8B}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Cần Thơ - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02923.814299",
+                    "leader": "GĐ. Nguyễn Văn Tùng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch",
+                    "address": "Số 03-05-07 Hòa Bình, Phường Ninh Kiều, Thành phố Cần Thơ",
+                    "longitude": "105.78482",
+                    "latitude": "10.03368",
+                    "distance": null
+                },
+                {
+                    "id": "{65857604-1355-4795-BE3D-5E60BF032979}",
+                    "title": "PGD 3/2",
+                    "branch_name": "Tây Cần Thơ - PGD 3/2",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0292.3680 086",
+                    "leader": "PTP PT. Phạm Minh Tuấn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Số 70, đường 3/2, phường Ninh Kiều, thành phố Cần Thơ",
+                    "longitude": "105.7731921",
+                    "latitude": "10.0309008",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Ô Môn",
+            "sortTitle": "phường ô môn",
+            "branches": [
+                {
+                    "id": "{4B340AE2-E15C-43E5-839B-0447DC707478}",
+                    "title": "PGD Ô Môn",
+                    "branch_name": "Tây Cần Thơ - PGD Ô Môn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0292.3662 888",
+                    "leader": "PTP PT. Huỳnh Chánh Tín",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Số 152, đường 26/3, phường Ô Môn, thành phố Cần Thơ",
+                    "longitude": "105.6212728",
+                    "latitude": "10.1123639",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phú Lợi",
+            "sortTitle": "phường phú lợi",
+            "branches": [
+                {
+                    "id": "{512FF76B-89DF-48E8-AF5C-06E7262A5B45}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Sóc Trăng - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02993 883888 - 02993 641678",
+                    "leader": "GĐ. Trần Chí Luận",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 03 đường Trần Hưng Đạo, Phường Phú Lợi, thành phố Cần Thơ",
+                    "longitude": "105.9738333",
+                    "latitude": "9.6016944",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân An",
+            "sortTitle": "phường tân an",
+            "branches": [
+                {
+                    "id": "{1AE84933-1F56-4ACA-A556-555AA91F41FC}",
+                    "title": "PGD Hưng Lợi",
+                    "branch_name": "Cần Thơ - PGD Hưng Lợi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02923.782562 - 02923.782563",
+                    "leader": "TP. Lương Thị Thuý An",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 420-420A đường 30/4, Phường Tân An, Thành phố Cần Thơ",
+                    "longitude": "105.76933",
+                    "latitude": "10.02077",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thới An Đông",
+            "sortTitle": "phường thới an đông",
+            "branches": [
+                {
+                    "id": "{046D2D49-B5B8-4FD6-96ED-910E751927A1}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tây Cần Thơ - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0292.3844 272",
+                    "leader": "GĐ. Nguyễn Đăng Hộ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Lô 30A7A, Khu công nghiệp Trà Nóc 1, phường Thới An Đông, thành phố Cần Thơ",
+                    "longitude": "105.7133215",
+                    "latitude": "10.1003849",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thuận Hưng",
+            "sortTitle": "phường thuận hưng",
+            "branches": [
+                {
+                    "id": "{C62BC42F-485D-40DC-806A-95451E35F1E9}",
+                    "title": "PGD Thốt Nốt",
+                    "branch_name": "Tây Cần Thơ - PGD Thốt Nốt",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0292.3611 911",
+                    "leader": "TP. Trần Thanh Toàn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7, Chủ nhật: Không làm việc",
+                    "address": "Số 178-180, Quốc lộ 91, khu vực Phụng Thạnh 1, phường Thuận Hưng, thành phố Cần Thơ",
+                    "longitude": "105.5370556",
+                    "latitude": "10.2679444",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Vị Tân",
+            "sortTitle": "phường vị tân",
+            "branches": [
+                {
+                    "id": "{C9FA01FD-112F-4FD5-82D0-AC173F18CFB0}",
+                    "title": "PGD Vị Tân",
+                    "branch_name": "Cần Thơ - PGD Vị Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02933.949888",
+                    "leader": "TP. Huỳnh Minh Tuấn",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 197A - 197B - 197C đường Trần Hưng Đạo, khu vực 9, phường Vị Tân, thành phố Cần Thơ",
+                    "longitude": "105.4733902",
+                    "latitude": "9.7890635",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Vĩnh Châu",
+            "sortTitle": "phường vĩnh châu",
+            "branches": [
+                {
+                    "id": "{A635435D-F290-457F-927B-B724A0B7B772}",
+                    "title": "PGD Vĩnh Châu",
+                    "branch_name": "Sóc Trăng - PGD Vĩnh Châu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02993 888567",
+                    "leader": "TP. Mã Quốc Thạnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 195 đường 30/4, Phường Vĩnh Châu, thành phố Cần Thơ",
+                    "longitude": "105.9796389",
+                    "latitude": "9.3303889",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Châu Thành",
+            "sortTitle": "xã châu thành",
+            "branches": [
+                {
+                    "id": "{19841277-F11D-4A2C-8DDA-0B7B3BFF4318}",
+                    "title": "PGD Châu Thành",
+                    "branch_name": "Tây Cần Thơ - PGD Châu Thành",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02933.838989",
+                    "leader": "PTP PT. Phạm Vân Anh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 239 đường Hùng Vương, ấp Thị Trấn, xã Châu Thành, thành phố Cần Thơ",
+                    "longitude": "105.8046769",
+                    "latitude": "9.9223327",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phong Điền",
+            "sortTitle": "xã phong điền",
+            "branches": [
+                {
+                    "id": "{27A03EEC-1B7F-4B60-82A7-CD0E9C097D96}",
+                    "title": "PGD Phong Điền",
+                    "branch_name": "Cần Thơ - PGD Phong Điền",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02923.943131 - 02923.943132",
+                    "leader": "TP. Nguyễn Trọng Vĩnh Phúc",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Lô A5-6 và A5-7 ấp Thị Tứ, Xã Phong Điền, Thành phố Cần Thơ",
+                    "longitude": "105.66647",
+                    "latitude": "9.99842",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phú Lộc",
+            "sortTitle": "xã phú lộc",
+            "branches": [
+                {
+                    "id": "{A69AA49D-383C-4D2F-A8A5-F15229B1324A}",
+                    "title": "PGD Thạnh Trị",
+                    "branch_name": "Sóc Trăng - PGD Thạnh Trị",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02993 870999",
+                    "leader": "PTP PT. Nguyễn Thị Hồng Nhanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7  - Chủ nhật: Không làm việc",
+                    "address": "Số 261, Ấp 2, Quốc lộ 1A, xã Phú Lộc, thành phố Cần Thơ",
+                    "longitude": "105.7508333",
+                    "latitude": "9.4319167",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Trần Đề",
+            "sortTitle": "xã trần đề",
+            "branches": [
+                {
+                    "id": "{A419500E-62A6-4155-9454-0A27ACC7B16B}",
+                    "title": "PGD Trần Đề",
+                    "branch_name": "Sóc Trăng - PGD Trần Đề",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02993 846079",
+                    "leader": "TP. Trịnh Duy Tân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 15 Ấp Đầu Giồng, xã Trần Đề, thành phố Cần Thơ",
+                    "longitude": "106.1900278",
+                    "latitude": "9.5242778",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

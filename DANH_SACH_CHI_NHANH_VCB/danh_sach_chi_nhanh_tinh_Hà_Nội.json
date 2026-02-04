@@ -1,0 +1,738 @@
+[
+    {
+        "ma": "141",
+        "ten": "PGD Phạm Hồng Thái",
+        "trang_thai": 1,
+        "mo_ta": "33-35 Phạm Hồng Thái, phường Ba Đình, thành phố Hà Nội",
+        "ma_phuong_xa": 21974,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "142",
+        "ten": "PGD Bạch Mai",
+        "trang_thai": 1,
+        "mo_ta": "Số 131 Bạch Mai, phường Bạch Mai, thành phố Hà Nội",
+        "ma_phuong_xa": 21979,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "143",
+        "ten": "PGD Kim Ngưu",
+        "trang_thai": 1,
+        "mo_ta": "Ô số 3+4, Tòa nhà Hàn Việt, Số 203 Minh Khai, Phường Bạch Mai, Thành phố Hà Nội",
+        "ma_phuong_xa": 21979,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "144",
+        "ten": "PGD Trần Đại Nghĩa",
+        "trang_thai": 1,
+        "mo_ta": "Số 76 Trần Đại Nghĩa, phường  Bạch Mai, thành phố Hà Nội",
+        "ma_phuong_xa": 21979,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "145",
+        "ten": "Chi nhánh Bồ Đề",
+        "trang_thai": 1,
+        "mo_ta": "564 Nguyễn Văn Cừ, phường Bồ Đề, thành phố Hà Nội",
+        "ma_phuong_xa": 22011,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "146",
+        "ten": "PGD Long Biên",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1, Tòa nhà thuộc Dự án Khu nhà ở 319 Bồ Đề (319 phố Hồng Tiến), phường Bồ Đề, thành phố Hà Nội (HC Golden City)",
+        "ma_phuong_xa": 22011,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "147",
+        "ten": "PGD Khúc Thừa Dụ",
+        "trang_thai": 1,
+        "mo_ta": "Số 18 phố Khúc Thừa Dụ, Phường Cầu Giấy, Thành phố Hà Nội",
+        "ma_phuong_xa": 21996,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "148",
+        "ten": "PGD Phạm Hùng",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 tòa nhà IDMC, Số 15 Phạm Hùng, Phường Cầu Giấy, Thành phố Hà Nội",
+        "ma_phuong_xa": 21996,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "149",
+        "ten": "PGD Duy Tân",
+        "trang_thai": 1,
+        "mo_ta": "Số 02 Phố Duy Tân, phường Cầu Giấy, thành phố Hà Nội",
+        "ma_phuong_xa": 21996,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "150",
+        "ten": "Chi nhánh Cửa Nam",
+        "trang_thai": 1,
+        "mo_ta": "Số 72 đường Trần Hưng Đạo, phường Cửa Nam, thành phố Hà Nội",
+        "ma_phuong_xa": 21973,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "151",
+        "ten": "PGD Quang Trung",
+        "trang_thai": 1,
+        "mo_ta": "Số 2F Quang Trung, phường Cửa Nam, thành phố Hà Nội",
+        "ma_phuong_xa": 21973,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "152",
+        "ten": "Chi nhánh Cửa Nam",
+        "trang_thai": 1,
+        "mo_ta": "Số 78 Nguyễn Du, phường Cửa Nam, TP. Hà Nội",
+        "ma_phuong_xa": 21973,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "153",
+        "ten": "PGD Hai Bà Trưng",
+        "trang_thai": 1,
+        "mo_ta": "Số 32 Hàng Bài, phường Cửa Nam, thành phố Hà Nội",
+        "ma_phuong_xa": 21973,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "154",
+        "ten": "Chi nhánh Cửa Nam",
+        "trang_thai": 1,
+        "mo_ta": "Số 23 Phan Chu Trinh, phường Cửa Nam, Thành phố Hà Nội",
+        "ma_phuong_xa": 21973,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "155",
+        "ten": "PGD Nam Thanh Xuân",
+        "trang_thai": 1,
+        "mo_ta": "Số 436 đường Nguyễn Trãi, Phường Đại Mỗ, Thành phố Hà Nội",
+        "ma_phuong_xa": 22009,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "156",
+        "ten": "PGD Linh Đàm",
+        "trang_thai": 1,
+        "mo_ta": "Nhà CC2 Bắc Linh Đàm, phường Định Công, thành phố Hà Nội",
+        "ma_phuong_xa": 21990,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "157",
+        "ten": "Chi nhánh Đống Đa",
+        "trang_thai": 1,
+        "mo_ta": "Số 01 Thái Hà, phường Đống Đa, thành phố Hà Nội",
+        "ma_phuong_xa": 21980,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "158",
+        "ten": "PGD Nam An Khánh",
+        "trang_thai": 1,
+        "mo_ta": "C16-NV5 ô số 20, Khu đô thị mới hai bên đường Lê Trọng Tấn, phường Dương Nội, thành phố Hà Nội",
+        "ma_phuong_xa": 22015,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "159",
+        "ten": "PGD Đào Tấn",
+        "trang_thai": 1,
+        "mo_ta": "Số 39 Đào Tấn, phường Giảng Võ, thành phố Hà Nội",
+        "ma_phuong_xa": 21976,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "160",
+        "ten": "PGD Nam Cao",
+        "trang_thai": 1,
+        "mo_ta": "B6 Nam Cao, Phường Giảng Võ, Thành phố Hà Nội",
+        "ma_phuong_xa": 21976,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "161",
+        "ten": "PGD Quang Trung",
+        "trang_thai": 1,
+        "mo_ta": "Số 80 đường Quang Trung, Phường Hà Đông, Thành phố Hà Nội",
+        "ma_phuong_xa": 22014,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "162",
+        "ten": "PGD Tân Triều",
+        "trang_thai": 1,
+        "mo_ta": "Lô 12 Tân Triều, Phường Hà Đông, Thành phố Hà Nội",
+        "ma_phuong_xa": 22014,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "163",
+        "ten": "Chi nhánh Hà Đông",
+        "trang_thai": 1,
+        "mo_ta": "Lô HH-03 Đường Tố Hữu, Phường Hà Đông, Thành phố Hà Nội",
+        "ma_phuong_xa": 22014,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "164",
+        "ten": "PGD Văn Quán",
+        "trang_thai": 1,
+        "mo_ta": "BT8, Lô 44 khu đô thị Văn Quán, Phường Hà Đông, Thành phố Hà Nội",
+        "ma_phuong_xa": 22014,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "165",
+        "ten": "PGD Phố Huế",
+        "trang_thai": 1,
+        "mo_ta": "Số 179 Phố Huế, phường Hai Bà Trưng, thành phố Hà Nội",
+        "ma_phuong_xa": 21977,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "166",
+        "ten": "PGD Trần Khát Chân",
+        "trang_thai": 1,
+        "mo_ta": "Số 402 Trần Khát Chân, phường Hai Bà Trưng, TP. Hà Nội",
+        "ma_phuong_xa": 21977,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "167",
+        "ten": "PGD Hòa Mã",
+        "trang_thai": 1,
+        "mo_ta": "số 24-26-28 phố Hòa Mã, phường Hai Bà Trưng, thành phố Hà Nội",
+        "ma_phuong_xa": 21977,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "168",
+        "ten": "PGD Lò Đúc",
+        "trang_thai": 1,
+        "mo_ta": "222 Lò Đúc, Phường Hai Bà Trưng, Thành phố Hà Nội",
+        "ma_phuong_xa": 21977,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "169",
+        "ten": "PGD Trần Nhật Duật",
+        "trang_thai": 1,
+        "mo_ta": "Số 24-26 Trần Nhật Duật, phường Hoàn Kiếm, thành phố Hà Nội",
+        "ma_phuong_xa": 21972,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "170",
+        "ten": "PGD Hàng Bông",
+        "trang_thai": 1,
+        "mo_ta": "Số 40 Phùng Hưng, Phường Hoàn Kiếm, Thành phố Hà Nội",
+        "ma_phuong_xa": 21972,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "171",
+        "ten": "PGD Cầu Gỗ",
+        "trang_thai": 1,
+        "mo_ta": "Số 110 Cầu Gỗ, Phường Hoàn KIếm, Thành phố Hà Nội",
+        "ma_phuong_xa": 21972,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "172",
+        "ten": "PGD Trần Phú",
+        "trang_thai": 1,
+        "mo_ta": "Số 34B Trần Phú, Phường Hoàn Kiếm, Thành phố Hà Nội",
+        "ma_phuong_xa": 21972,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "173",
+        "ten": "PGD Trần Quang Khải",
+        "trang_thai": 1,
+        "mo_ta": "Số 198 Trần Quang Khải, Phường Hoàn Kiếm, Thành phố Hà Nội",
+        "ma_phuong_xa": 21972,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "174",
+        "ten": "PGD Cửa Đông",
+        "trang_thai": 1,
+        "mo_ta": "tầng 1 nhà số 67, 69, 71 Hàng Điều, phường Hoàn Kiếm, thành phố Hà Nội",
+        "ma_phuong_xa": 21972,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "175",
+        "ten": "PGD Vĩnh Hoàng",
+        "trang_thai": 1,
+        "mo_ta": "Lô 02 - 9A, Khu công nghiệp Hoàng Mai, phường Hoàng Mai, thành phố Hà Nội",
+        "ma_phuong_xa": 21987,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "176",
+        "ten": "PGD Kim Đồng",
+        "trang_thai": 1,
+        "mo_ta": "Số 809 Giải phóng, phường Hoàng Mai, thành phố Hà Nội",
+        "ma_phuong_xa": 21987,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "177",
+        "ten": "Chi nhánh Hoàng Mai",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1-2-3, Tòa nhà số 1277 đường Giải Phóng, phường Hoàng Mai, thành phố Hà Nội",
+        "ma_phuong_xa": 21987,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "178",
+        "ten": "PGD Đống Đa",
+        "trang_thai": 1,
+        "mo_ta": "Số 07 phố Chùa Bộc, phường Kim Liên, thành phố Hà Nội",
+        "ma_phuong_xa": 21981,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "179",
+        "ten": "PGD Xã Đàn",
+        "trang_thai": 1,
+        "mo_ta": "Số 07 Xã Đàn, phường Kim Liên, TP. Hà Nội",
+        "ma_phuong_xa": 21981,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "180",
+        "ten": "PGD Trường Chinh",
+        "trang_thai": 1,
+        "mo_ta": "Số 188 Trường Chinh, Phường Kim Liên , Thành phố Hà Nội",
+        "ma_phuong_xa": 21981,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "181",
+        "ten": "PGD Phương Mai",
+        "trang_thai": 1,
+        "mo_ta": "Toà nhà Bảo Long, số 75 phố Phương Mai, Phường Kim Liên, Thành phố Hà Nội",
+        "ma_phuong_xa": 21981,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "182",
+        "ten": "PGD Nguyễn Chí Thanh",
+        "trang_thai": 1,
+        "mo_ta": "Số 52 Nguyễn Chí Thanh, Phường Láng, Thành phố Hà Nội",
+        "ma_phuong_xa": 21983,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "183",
+        "ten": "PGD Láng Hạ",
+        "trang_thai": 1,
+        "mo_ta": "Số 30-32 đường Láng Hạ, phường Láng, thành phố Hà Nội",
+        "ma_phuong_xa": 21983,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "184",
+        "ten": "PGD Starlake",
+        "trang_thai": 1,
+        "mo_ta": "NV01 – Ô đất số 016 – HH1, Khu đô thị mới Tây Hồ Tây, phường Nghĩa Đô, thành phố Hà Nội",
+        "ma_phuong_xa": 21997,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "185",
+        "ten": "Chi nhánh Nghĩa Đô",
+        "trang_thai": 1,
+        "mo_ta": "Tòa nhà PVOIL TOWER, số 148 Hoàng Quốc Việt, Phường Nghĩa Đô, Thành phố Hà Nội",
+        "ma_phuong_xa": 21997,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "186",
+        "ten": "PGD Đội Cấn",
+        "trang_thai": 1,
+        "mo_ta": "285 Đội Cấn, phường Ngọc Hà, Thành phố Hà Nội",
+        "ma_phuong_xa": 21975,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "187",
+        "ten": "PGD Hoàng Cầu",
+        "trang_thai": 1,
+        "mo_ta": "36 Hoàng Cầu, phường Ô Chợ Dừa, thành phố Hà Nội",
+        "ma_phuong_xa": 21984,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "188",
+        "ten": "Chi nhánh Ô Chợ Dừa",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 đến tầng 5, số 11B Cát Linh, phường Ô Chợ Dừa, thành phố Hà Nội",
+        "ma_phuong_xa": 21984,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "189",
+        "ten": "PGD Hào Nam",
+        "trang_thai": 1,
+        "mo_ta": "Số 83 Hào Nam, Phường Ô Chợ Dừa,Thành phố Hà Nội",
+        "ma_phuong_xa": 21984,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "190",
+        "ten": "Chi nhánh Ô Chợ Dừa",
+        "trang_thai": 1,
+        "mo_ta": "Số 11 Láng Hạ, Phường Ô Chợ Dừa, Thành phố Hà Nội",
+        "ma_phuong_xa": 21984,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "191",
+        "ten": "PGD Việt Hưng",
+        "trang_thai": 1,
+        "mo_ta": "Lô 6 – Dãy NO1A, Khu đô thị mới Sài Đồng, phường Phúc Lợi, thành phố Hà Nội",
+        "ma_phuong_xa": 22013,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "192",
+        "ten": "PGD Định Công",
+        "trang_thai": 1,
+        "mo_ta": "Lô CN 2 Khu đô thị Định Công, phường Phương Liệt, Thành phố Hà Nội",
+        "ma_phuong_xa": 21995,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "193",
+        "ten": "Chi nhánh Phương Liệt",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1-2 Trung tâm thương mại, văn phòng và căn hộ Artemis số 3 Lê Trọng Tấn, Phường Phương Liệt, Thành phố Hà Nội",
+        "ma_phuong_xa": 21995,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "194",
+        "ten": "PGD Hồ Tây",
+        "trang_thai": 1,
+        "mo_ta": "Số 82 Yên Phụ, phường Tây Hồ, thành phố Hà Nội",
+        "ma_phuong_xa": 21999,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "195",
+        "ten": "PGD Xuân Diệu",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 và tầng 2 nhà số 76 đường Xuân Diệu, tổ 29, cụm 4, phường Tây Hồ, thành phố Hà Nội",
+        "ma_phuong_xa": 21999,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "196",
+        "ten": "PGD Lạc Long Quân",
+        "trang_thai": 1,
+        "mo_ta": "tầng 1 và tầng 2 nhà số 131+135 Lạc Long Quân, phường Tây Hồ, thành phố Hà Nội",
+        "ma_phuong_xa": 21999,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "197",
+        "ten": "Chi nhánh Tây Hồ",
+        "trang_thai": 1,
+        "mo_ta": "Số 565 Lạc Long Quân, phường Tây Hồ, thành phố Hà Nội",
+        "ma_phuong_xa": 21999,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "198",
+        "ten": "PGD Thụy Khuê",
+        "trang_thai": 1,
+        "mo_ta": "152 Thụy Khuê, Phường Tây Hồ, Thành phố Hà Nội",
+        "ma_phuong_xa": 21999,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "199",
+        "ten": "Chi nhánh Tây Tựu",
+        "trang_thai": 1,
+        "mo_ta": "Cụm công nghiệp Lai Xá, đường Vạn Xuân, phường Tây Tựu, thành phố Hà Nội",
+        "ma_phuong_xa": 22001,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "200",
+        "ten": "PGD Nguyễn Xiển",
+        "trang_thai": 1,
+        "mo_ta": "Shophouse 3, tầng 1 (TƠ-1) tòa nhà thuộc Dự án Tổ hợp văn phòng và nhà ở Housinco Tân Triều tại Ô đất CT5, Khu đô thị Tây Nam Kim Giang I, phường Thanh Liệt, thành phố Hà Nội",
+        "ma_phuong_xa": 22023,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "201",
+        "ten": "PGD Lê Văn Thiêm",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 thuộc Tòa 24T3 Dự án Thanh Xuân Complex, số 6 Phố Lê Văn Thiêm, phường Thanh Xuân, thành phố Hà Nội",
+        "ma_phuong_xa": 21993,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "202",
+        "ten": "PGD Ngụy Như Kon Tum",
+        "trang_thai": 1,
+        "mo_ta": "Số 61 Ngụy Như Kon Tum, Phường Thanh Xuân, Thành phố Hà Nội",
+        "ma_phuong_xa": 21993,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "203",
+        "ten": "PGD Khuất Duy Tiến",
+        "trang_thai": 1,
+        "mo_ta": "Số 89 đường Khuất Duy Tiến, Phường  Thanh Xuân, Thành phố Hà Nội",
+        "ma_phuong_xa": 21993,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "204",
+        "ten": "PGD Trung Hòa Nhân Chính",
+        "trang_thai": 1,
+        "mo_ta": "Lô 3 ô 4.1 CC đường Hoàng Đạo Thúy, Phường Thanh Xuân, Thành phố Hà Nội,",
+        "ma_phuong_xa": 21993,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "205",
+        "ten": "PGD Vũ Trọng Phụng",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 toà nhà Sakura, 47 Vũ Trọng Phụng, Phường Thanh Xuân, Thành phố Hà Nội",
+        "ma_phuong_xa": 21993,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "206",
+        "ten": "PGD Lê Quang Đạo",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1-2, Căn hộ Chung cư số SAP.B08, Chung cư cao tầng HH2-1 (The Matrix One), Phường Từ Liêm, thành phố Hà Nội",
+        "ma_phuong_xa": 22006,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "207",
+        "ten": "PGD Nguyễn Cơ Thạch",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1, Chung cư A2 Khu đô thị Mỹ Đình I, Phường Từ Liêm, Thành phố Hà Nội",
+        "ma_phuong_xa": 22006,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "208",
+        "ten": "PGD Hàm Nghi",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1+2 CC CT02(A2) Dự án khu chức năng Đô thị thành phố Xanh, Vinhomes Gardenia, Phố Hàm Nghi, Phường Từ Liêm, Hà Nội",
+        "ma_phuong_xa": 22006,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "209",
+        "ten": "PGD MỸ ĐÌNH",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1 nhà A, tòa nhà HH4 Sông Đà, đường Phạm Hùng, phường Từ Liêm, Thành phố Hà Nội",
+        "ma_phuong_xa": 22006,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "210",
+        "ten": "PGD Khâm Thiên",
+        "trang_thai": 1,
+        "mo_ta": "Số 195 Khâm Thiên, Phường Văn Miếu - Quốc Tử Giám, Thành phố Hà Nội",
+        "ma_phuong_xa": 21982,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "211",
+        "ten": "Chi nhánh Vĩnh Tuy",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1- 2, Tower 1, Times City, số 458 Phố Minh Khai, Phường Vĩnh Tuy, Thành phố Hà Nội",
+        "ma_phuong_xa": 21978,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "212",
+        "ten": "PGD Kosmo Xuân La",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1+2 tòa nhà Metro thuộc dự án tổng hợp chung cư, văn phòng kết hợp dịch vụ thương mại Newtatco, Phường Xuân Đỉnh, Hà Nội",
+        "ma_phuong_xa": 22003,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "213",
+        "ten": "PGD Tây Hồ Tây",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1, Tòa nhà N01-T5, Khu Ngoại giao đoàn, phường Xuân Đỉnh, thành phố Hà Nội",
+        "ma_phuong_xa": 22003,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "214",
+        "ten": "PGD Mandarin",
+        "trang_thai": 1,
+        "mo_ta": "Ô số D7.1 và D7.2, khu D, khu phức hợp Mandarin Garden, khu đô thị Đông Nam Trần Duy Hưng, đường Hoàng Minh Giám, phường Yên Hòa, thành phố Hà Nội",
+        "ma_phuong_xa": 21998,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "215",
+        "ten": "PGD Nguyễn Chánh",
+        "trang_thai": 1,
+        "mo_ta": "Số 16C Khu biệt thự A10 khu đô thị Nam Trung Yên, đường Nguyễn Chánh, phường Yên Hòa, thành phố Hà Nội",
+        "ma_phuong_xa": 21998,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "216",
+        "ten": "PGD Trung Kính",
+        "trang_thai": 1,
+        "mo_ta": "Số 187 Trung Kính, phường Yên Hòa, thành phố Hà Nội",
+        "ma_phuong_xa": 21998,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "217",
+        "ten": "PGD Trung Hòa",
+        "trang_thai": 1,
+        "mo_ta": "Số nhà 29 phố Trung Hòa, Phường Yên Hoà, Thành phố Hà Nội",
+        "ma_phuong_xa": 21998,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "218",
+        "ten": "PGD An Khánh",
+        "trang_thai": 1,
+        "mo_ta": "Lô số A10-NV4, Ô số 1, Khu A, Khu đô thị mới Lê Trọng Tấn-Geleximco, Xã An Khánh, Thành Phố Hà Nội",
+        "ma_phuong_xa": 22076,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "219",
+        "ten": "PGD Đông Anh",
+        "trang_thai": 1,
+        "mo_ta": "Khu đấu giá quyền sử dụng đất X3, xã Đông Anh, thành phố Hà Nội",
+        "ma_phuong_xa": 22085,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "220",
+        "ten": "PGD Lộc Hà",
+        "trang_thai": 1,
+        "mo_ta": "Km 4 Quốc lộ 3, xã Đông Anh, thành phố Hà Nội",
+        "ma_phuong_xa": 22085,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "221",
+        "ten": "PGD Vĩnh Ngọc",
+        "trang_thai": 1,
+        "mo_ta": "Số 207 - 209 đường gom Võ Nguyên Giáp, xã Vĩnh Thanh, thành phố Hà Nội",
+        "ma_phuong_xa": 22085,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "222",
+        "ten": "Chi nhánh Đông Anh",
+        "trang_thai": 1,
+        "mo_ta": "Km 10, quốc lộ 3, xã Đông Anh, Thành phố Hà Nội",
+        "ma_phuong_xa": 22085,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "223",
+        "ten": "PGD Gia Lâm",
+        "trang_thai": 1,
+        "mo_ta": "Số 141 Ngô Xuân Quảng, xã Gia Lâm, thành phố Hà Nội",
+        "ma_phuong_xa": 22080,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "224",
+        "ten": "Chi nhánh Gia Lâm",
+        "trang_thai": 1,
+        "mo_ta": "Số HD03-SP.BH 74-76-80-82, đường Biển Hồ, khu đô thị Vinhomes Ocean Park, xã Gia Lâm, Thành phố Hà Nội",
+        "ma_phuong_xa": 22080,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "225",
+        "ten": "PGD Yên Viên",
+        "trang_thai": 1,
+        "mo_ta": "Số 71, Đường Đặng Phúc Thông, Xã Phù Đổng, Thành phố Hà Nội",
+        "ma_phuong_xa": 22083,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "226",
+        "ten": "PGD Ninh Hiệp",
+        "trang_thai": 1,
+        "mo_ta": "Số 363 đường Ninh Hiệp, xã Phù Đổng, thành phố Hà Nội",
+        "ma_phuong_xa": 22083,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "227",
+        "ten": "PGD Bắc Thăng Long",
+        "trang_thai": 1,
+        "mo_ta": "Lô số 4, khu Công nghiệp Quang Minh, xã Quang Minh, TP Hà Nội",
+        "ma_phuong_xa": 22092,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "228",
+        "ten": "PGD Sóc Sơn",
+        "trang_thai": 1,
+        "mo_ta": "Số nhà 60 Khu đô thị mới, xã Sóc Sơn, Thành phố Hà Nội",
+        "ma_phuong_xa": 22093,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "229",
+        "ten": "PGD Thạch Thất",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1,2 thuộc Toà nhà trên thửa đất số 699 và 700, tờ bản đồ số 20, khu Ó Trong, xã Tây Phương, thành phố Hà Nội",
+        "ma_phuong_xa": 22066,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "230",
+        "ten": "PGD Ngọc Hồi",
+        "trang_thai": 1,
+        "mo_ta": "Tầng 1+2, số 283-285 đường Ngọc Hồi, xã Thanh Trì, thành phố Hà Nội",
+        "ma_phuong_xa": 22019,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "231",
+        "ten": "Chi nhánh Thường Tín",
+        "trang_thai": 1,
+        "mo_ta": "Khu đất kinh doanh dịch vụ, thôn Bình Vọng, Xã Thường Tín, TP Hà Nội",
+        "ma_phuong_xa": 22025,
+        "ma_tinh": "1"
+    },
+    {
+        "ma": "232",
+        "ten": "PGD Vĩnh Ngọc",
+        "trang_thai": 1,
+        "mo_ta": "Số 207-209 đường gom Võ Nguyên Giáp, xã Vĩnh Thanh, thành phố Hà Nội",
+        "ma_phuong_xa": 22088,
+        "ma_tinh": "1"
+    }
+]

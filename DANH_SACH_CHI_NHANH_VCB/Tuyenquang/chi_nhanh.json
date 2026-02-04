@@ -1,0 +1,55 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Minh Xuân",
+            "sortTitle": "phường minh xuân",
+            "branches": [
+                {
+                    "id": "{DEF9220E-E2DB-47CE-8666-B3AEDA21290B}",
+                    "title": "PGD Phan Thiết",
+                    "branch_name": "Tuyên Quang - PGD Phan Thiết",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02073.81.55.88",
+                    "leader": "TP. Nguyễn Đình Long",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 , chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 427 đường 17/8, phường Minh Xuân, tỉnh Tuyên Quang",
+                    "longitude": "105.2023655",
+                    "latitude": "21.82426878",
+                    "distance": null
+                },
+                {
+                    "id": "{0CBEC457-CA3F-47F0-BDFD-C1B4425D9B34}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tuyên Quang - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0207.3999666",
+                    "leader": "GĐ. Nguyễn Minh Tuấn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7, chủ nhật: Nghỉ giao dịch.",
+                    "address": "Tổ Dân phố Tân Quang 8, phường Minh Xuân, tỉnh Tuyên Quang",
+                    "longitude": "105.2137629",
+                    "latitude": "21.81468121",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Sơn Dương",
+            "sortTitle": "xã sơn dương",
+            "branches": [
+                {
+                    "id": "{CF2FDC46-2090-4CF6-BF2C-174E103452B4}",
+                    "title": "PGD Sơn Dương",
+                    "branch_name": "Tuyên Quang - PGD Sơn Dương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02073.999333",
+                    "leader": "TP. Nguyễn Hải Cương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7, chủ nhật: Nghỉ giao dịch.",
+                    "address": "Cạnh nhà hàng Sơn Thuỷ 168, thôn Xây dựng, xã Sơn Dương, tỉnh Tuyên Quang",
+                    "longitude": "105.3949675",
+                    "latitude": "21.69950114",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,87 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Phan Đình Phùng",
+            "sortTitle": "phường phan đình phùng",
+            "branches": [
+                {
+                    "id": "{D88E4851-65D6-419B-BE01-B29939079B43}",
+                    "title": "PGD Lương Ngọc Quyến",
+                    "branch_name": "Thái Nguyên - PGD Lương Ngọc Quyến",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0208.3653111",
+                    "leader": "TP. Thái Thị Hồng Vân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 126, Đường Lương Ngọc Quyến, Phường Phan Đình Phùng, Tỉnh Thái Nguyên",
+                    "longitude": "105.8217902",
+                    "latitude": "21.5952332",
+                    "distance": null
+                },
+                {
+                    "id": "{0F20C953-206F-4EC2-B96A-4C0A93079D31}",
+                    "title": "PGD Quang Trung",
+                    "branch_name": "Thái Nguyên - PGD Quang Trung",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0208.3651567",
+                    "leader": "TP. Phùng Văn Đức",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 259, Đường Quang Trung, Phường Phan Đình Phùng, Tỉnh Thái Nguyên",
+                    "longitude": "105.8169865",
+                    "latitude": "21.5793553",
+                    "distance": null
+                },
+                {
+                    "id": "{8B573557-56A2-4545-9744-6F900FFBD551}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Thái Nguyên - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0208.3658200",
+                    "leader": "GĐ Nguyễn Thế Anh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 66, Đường Hoàng Văn Thụ, Phường Phan Đình Phùng, tỉnh Thái Nguyên",
+                    "longitude": "105.8402266",
+                    "latitude": "21.5939148",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phổ Yên",
+            "sortTitle": "phường phổ yên",
+            "branches": [
+                {
+                    "id": "{8FA9B86A-2120-4660-A580-356739A60216}",
+                    "title": "PGD Phổ Yên",
+                    "branch_name": "Thái Nguyên - PGD Phổ Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0208.3863668",
+                    "leader": "TP. Đoàn Trung Thành",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "TTTM và VP Phổ Yên - Số 213, Đường Lý Nam Đế, Phường Phổ Yên, Tỉnh Thái Nguyên",
+                    "longitude": "105.8723098",
+                    "latitude": "21.4141602",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Sông Công",
+            "sortTitle": "phường sông công",
+            "branches": [
+                {
+                    "id": "{194C55E5-65B5-4693-A353-5D6F408AE7FC}",
+                    "title": "PGD Sông Công",
+                    "branch_name": "Thái Nguyên - PGD Sông Công",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0208.3992333",
+                    "leader": "TP. Đào Thị Thanh Ngân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 381, đường Cách Mạng Tháng Tám, phường Sông Công tỉnh Thái Nguyên",
+                    "longitude": "105.8490243",
+                    "latitude": "21.4622571",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,341 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Bãi Cháy",
+            "sortTitle": "phường bãi cháy",
+            "branches": [
+                {
+                    "id": "{83E3558C-CB58-4AB8-BB53-DFA9B9E6882D}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hạ Long - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3811808 - 0203.3811911",
+                    "leader": "GĐ. Vũ Văn Vĩnh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 166 Đường Hạ Long, Phường Bãi Cháy, Tỉnh Quảng Ninh",
+                    "longitude": "107.0409198",
+                    "latitude": "20.9511115",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cẩm Phả",
+            "sortTitle": "phường cẩm phả",
+            "branches": [
+                {
+                    "id": "{9F2E63EC-36A4-4F14-996F-6FEF15B69A3E}",
+                    "title": "PGD Cẩm Phả",
+                    "branch_name": "Đông Quảng Ninh - PGD Cẩm Phả",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02033.939826",
+                    "leader": "TP. Đặng Mạnh Huy",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 08:00 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc.",
+                    "address": "Số 168 đường Trần Phú, phường Cẩm Phả, tỉnh Quảng Ninh",
+                    "longitude": "107.2834104",
+                    "latitude": "21.0128036",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cửa Ông",
+            "sortTitle": "phường cửa ông",
+            "branches": [
+                {
+                    "id": "{ABD37B4F-C765-49D4-BFB9-2D612F47374D}",
+                    "title": "PGD Cửa Ông",
+                    "branch_name": "Đông Quảng Ninh - PGD Cửa Ông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02033.950955",
+                    "leader": "TP. Tạ Huy Hùng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 08:00 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 441 đường Lý Thường Kiệt, phường Cửa Ông, tỉnh Quảng Ninh",
+                    "longitude": "106.614321",
+                    "latitude": "21.0301895",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hà Lầm",
+            "sortTitle": "phường hà lầm",
+            "branches": [
+                {
+                    "id": "{53C71C08-8D91-4BE5-8817-589BC53D5550}",
+                    "title": "PGD Cao Thắng",
+                    "branch_name": "Quảng Ninh - PGD Cao Thắng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3566892-3566891",
+                    "leader": "TP. Nguyễn Văn Cẩn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 570, đường Cao Thắng, phường Hà Lầm, tỉnh Quảng Ninh",
+                    "longitude": "107.09968",
+                    "latitude": "20.96321",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hạ Long",
+            "sortTitle": "phường hạ long",
+            "branches": [
+                {
+                    "id": "{DB7313DE-E34D-4D36-9D7A-C419408109A4}",
+                    "title": "PGD Hồng Hải",
+                    "branch_name": "Quảng Ninh - PGD Hồng Hải",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3819938-3816256",
+                    "leader": "TP. Nguyễn Nguyệt Ánh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 536, đường Nguyễn Văn Cừ, phường Hạ Long, tỉnh Quảng Ninh",
+                    "longitude": "107.10825",
+                    "latitude": "20.94582",
+                    "distance": null
+                },
+                {
+                    "id": "{52E100E2-4A9E-456B-844A-AAD5E85849D7}",
+                    "title": "PGD MonBay Hạ Long",
+                    "branch_name": "Quảng Ninh - PGD MonBay Hạ Long",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3933858-3933899",
+                    "leader": "TP. Lương Thị Linh Nhâm",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 8, số 9, Lô A4, khu đô thị mới hiện đại phía Đông Hòn Cặp Bè, phường Hạ Long, tỉnh Quảng Ninh",
+                    "longitude": "107.09895",
+                    "latitude": "20.95048",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hoành Bồ",
+            "sortTitle": "phường hoành bồ",
+            "branches": [
+                {
+                    "id": "{7626B893-4810-4242-A098-C9B67D622F76}",
+                    "title": "PGD Hoành Bồ",
+                    "branch_name": "Hạ Long - PGD Hoành Bồ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3692588 - 0203.3692586  - 0203.3692587",
+                    "leader": "TP. Nguyễn Thị Hồng Hạnh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số nhà 08, Tổ 6 Khu Trới 3, Phường Hoành Bồ, Tỉnh Quảng Ninh",
+                    "longitude": "106.9926001",
+                    "latitude": "21.0270553",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hồng Gai",
+            "sortTitle": "phường hồng gai",
+            "branches": [
+                {
+                    "id": "{D8B29670-6C48-41C9-8181-DB7B8281A741}",
+                    "title": "PGD Bạch Đằng",
+                    "branch_name": "Quảng Ninh - PGD Bạch Đằng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3611936-3611938",
+                    "leader": "TP. Nguyễn Diệu Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Nhà phố (Shophouse) số SH6-9, mẫu nhà SH03 tại lô đất số SH6, thửa số 09, đường Lê Thánh Tông, phường Hồng Gai, tỉnh Quảng Ninh",
+                    "longitude": "107.0827",
+                    "latitude": "20.95167",
+                    "distance": null
+                },
+                {
+                    "id": "{84E4B60D-6037-4A7D-9321-2AEC545CFBE4}",
+                    "title": "PGD Lê Thánh Tông",
+                    "branch_name": "Quảng Ninh - PGD Lê Thánh Tông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3819158-3819319",
+                    "leader": "TP. Vũ Đình Hưng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 703, đường Lê Thánh Tông, phường Hồng Gai, tỉnh Quảng Ninh",
+                    "longitude": "107.0908",
+                    "latitude": "20.95378",
+                    "distance": null
+                },
+                {
+                    "id": "{4FEE26A7-858F-4225-88EC-B36B171E8180}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Quảng Ninh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3629213-3627972",
+                    "leader": "GĐ. Nguyễn Thị Thu Trang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Đường 25/4, phường Hồng Gai, tỉnh Quảng Ninh",
+                    "longitude": "107.080663",
+                    "latitude": "20.951823",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Mạo Khê",
+            "sortTitle": "phường mạo khê",
+            "branches": [
+                {
+                    "id": "{4E5B971B-B2B6-41B3-97A7-1B1ECCC0CF41}",
+                    "title": "PGD Mạo Khê",
+                    "branch_name": "Hạ Long - PGD Mạo Khê",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3586846 - 0203.3586845",
+                    "leader": "TP. Đinh Thị Cẩm Bình",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số nhà 289A, Khu Vĩnh Tuy 1, Phường Mạo Khê, Tỉnh Quảng Ninh",
+                    "longitude": "106.605476",
+                    "latitude": "21.054614",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Móng Cái 1",
+            "sortTitle": "phường móng cái 1",
+            "branches": [
+                {
+                    "id": "{DECB1397-8CD4-490A-B941-8A9F7F7EDB3B}",
+                    "title": "PGD Hùng Vương",
+                    "branch_name": "Móng Cái - PGD Hùng Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3789888 - 0203.3789686",
+                    "leader": "TP. Nguyễn Mạnh Phú",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 02, đường Vân Đồn, phường Móng Cái 1, tỉnh Quảng Ninh",
+                    "longitude": "107.96814",
+                    "latitude": "21.532347",
+                    "distance": null
+                },
+                {
+                    "id": "{5C1C3EE0-47B1-470A-88AB-4A9C651E8CCB}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Móng Cái - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3757575",
+                    "leader": "GĐ. Hoàng Quốc Chiến",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 05, đường Hùng Vương, phường Móng Cái 1, tỉnh Quảng Ninh",
+                    "longitude": "107.97045",
+                    "latitude": "21.52847",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quang Hanh",
+            "sortTitle": "phường quang hanh",
+            "branches": [
+                {
+                    "id": "{783D065E-D5D2-47F8-BEEE-643285FD176C}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đông Quảng Ninh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3551551",
+                    "leader": "GD. Nguyễn Văn Việt",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 17:00. Thứ 7 - Chủ nhật: Không làm việc.",
+                    "address": "Số 584 đường Trần Phú, phường Quang Hanh, tỉnh Quảng Ninh",
+                    "longitude": "107.2577604",
+                    "latitude": "21.010037",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Quảng Yên",
+            "sortTitle": "phường quảng yên",
+            "branches": [
+                {
+                    "id": "{DA40A39E-FFFD-48F3-A558-37719EB12063}",
+                    "title": "PGD Quảng Yên",
+                    "branch_name": "Hạ Long - PGD Quảng Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "020.33525556 - 020.33525559 - 020.33525568",
+                    "leader": "TP. Nguyễn Đức Phong",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 05 - Khu A, Khu Quy hoạch bắc Đường 10, Phường Quảng Yên, Tỉnh Quảng Ninh",
+                    "longitude": "106.7922294",
+                    "latitude": "20.9387606",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Uông Bí",
+            "sortTitle": "phường uông bí",
+            "branches": [
+                {
+                    "id": "{AAF592B8-4CAD-49A8-8ACD-CEA144C72AE6}",
+                    "title": "PGD Uông Bí",
+                    "branch_name": "Hạ Long - PGD Uông Bí",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3562566-3562565",
+                    "leader": "TP. Lê Văn Long",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 05-06, Tổ 32, Khu 8, Phường Uông Bí, Tỉnh Quảng Ninh",
+                    "longitude": "106.7723193",
+                    "latitude": "21.0343387",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đầm Hà",
+            "sortTitle": "xã đầm hà",
+            "branches": [
+                {
+                    "id": "{1D39DDC6-DDBB-44E9-872C-0CC870940277}",
+                    "title": "PGD Đầm Hà",
+                    "branch_name": "Móng Cái - PGD Đầm Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3789666",
+                    "leader": "PTP PT. Ngô Trường Lập",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 138, phố Lê Lương, xã Đầm Hà, tỉnh Quảng Ninh",
+                    "longitude": "107.593781",
+                    "latitude": "21.352177",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Quảng Hà",
+            "sortTitle": "xã quảng hà",
+            "branches": [
+                {
+                    "id": "{3B107434-A204-44A0-9C8B-EB5334B11B13}",
+                    "title": "PGD Hải Hà",
+                    "branch_name": "Móng Cái - PGD Hải Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02033763888 - 02033763999 - 02033763898",
+                    "leader": "TP. Phạm Thị Loan",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 76, phố Trần Bình Trọng, xã Quảng Hà, tỉnh Quảng Ninh",
+                    "longitude": "107.753082",
+                    "latitude": "21.452602",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tiên Yên",
+            "sortTitle": "xã tiên yên",
+            "branches": [
+                {
+                    "id": "{B6E9CD8D-4E6A-4426-ADA6-96D09A3806A2}",
+                    "title": "PGD Tiên Yên",
+                    "branch_name": "Móng Cái - PGD Tiên Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0203.3746868 -0203.3746666",
+                    "leader": "TP. Trần Đại Nghĩa",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 4, phố Thống Nhất, xã Tiên Yên, tỉnh Quảng Ninh",
+                    "longitude": "107.401237",
+                    "latitude": "21.330492",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,416 @@
+[
+    {
+        "id": 26154,
+        "ten": "Phường Thành Sen",
+        "tenNganGon": "Thành Sen",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26155,
+        "ten": "Phường Trần Phú",
+        "tenNganGon": "Trần Phú",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26004,
+        "ten": "Phường Bắc Hồng Lĩnh",
+        "tenNganGon": "Bắc Hồng Lĩnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26005,
+        "ten": "Phường Nam Hồng Lĩnh",
+        "tenNganGon": "Nam Hồng Lĩnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26015,
+        "ten": "Xã Hương Sơn",
+        "tenNganGon": "Hương Sơn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26020,
+        "ten": "Xã Sơn Hồng",
+        "tenNganGon": "Sơn Hồng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26019,
+        "ten": "Xã Sơn Tiến",
+        "tenNganGon": "Sơn Tiến",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26016,
+        "ten": "Xã Sơn Tây",
+        "tenNganGon": "Sơn Tây",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26018,
+        "ten": "Xã Sơn Giang",
+        "tenNganGon": "Sơn Giang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26033,
+        "ten": "Xã Sơn Kim 1",
+        "tenNganGon": "Sơn Kim 1",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26034,
+        "ten": "Xã Sơn Kim 2",
+        "tenNganGon": "Sơn Kim 2",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26017,
+        "ten": "Xã Tứ Mỹ",
+        "tenNganGon": "Tứ Mỹ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26021,
+        "ten": "Xã Kim Hoa",
+        "tenNganGon": "Kim Hoa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26010,
+        "ten": "Xã Đức Thọ",
+        "tenNganGon": "Đức Thọ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26014,
+        "ten": "Xã Đức Minh",
+        "tenNganGon": "Đức Minh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26011,
+        "ten": "Xã Đức Quang",
+        "tenNganGon": "Đức Quang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26013,
+        "ten": "Xã Đức Thịnh",
+        "tenNganGon": "Đức Thịnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26012,
+        "ten": "Xã Đức Đồng",
+        "tenNganGon": "Đức Đồng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26022,
+        "ten": "Xã Vũ Quang",
+        "tenNganGon": "Vũ Quang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26023,
+        "ten": "Xã Mai Hoa",
+        "tenNganGon": "Mai Hoa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26025,
+        "ten": "Xã Thượng Đức",
+        "tenNganGon": "Thượng Đức",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26007,
+        "ten": "Xã Nghi Xuân",
+        "tenNganGon": "Nghi Xuân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26009,
+        "ten": "Xã Đan Hải",
+        "tenNganGon": "Đan Hải",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26006,
+        "ten": "Xã Tiên Điền",
+        "tenNganGon": "Tiên Điền",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26008,
+        "ten": "Xã Cổ Đạm",
+        "tenNganGon": "Cổ Đạm",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26168,
+        "ten": "Xã Can Lộc",
+        "tenNganGon": "Can Lộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26166,
+        "ten": "Xã Hồng Lộc",
+        "tenNganGon": "Hồng Lộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26169,
+        "ten": "Xã Tùng Lộc",
+        "tenNganGon": "Tùng Lộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26001,
+        "ten": "Xã Trường Lưu",
+        "tenNganGon": "Trường Lưu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26170,
+        "ten": "Xã Gia Hanh",
+        "tenNganGon": "Gia Hanh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26002,
+        "ten": "Xã Xuân Lộc",
+        "tenNganGon": "Xuân Lộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26003,
+        "ten": "Xã Đồng Lộc",
+        "tenNganGon": "Đồng Lộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26026,
+        "ten": "Xã Hương Khê",
+        "tenNganGon": "Hương Khê",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26029,
+        "ten": "Xã Hà Linh",
+        "tenNganGon": "Hà Linh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26030,
+        "ten": "Xã Hương Bình",
+        "tenNganGon": "Hương Bình",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26027,
+        "ten": "Xã Hương Phố",
+        "tenNganGon": "Hương Phố",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26032,
+        "ten": "Xã Hương Xuân",
+        "tenNganGon": "Hương Xuân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26031,
+        "ten": "Xã Phúc Trạch",
+        "tenNganGon": "Phúc Trạch",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26028,
+        "ten": "Xã Hương Đô",
+        "tenNganGon": "Hương Đô",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26161,
+        "ten": "Xã Thạch Hà",
+        "tenNganGon": "Thạch Hà",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26165,
+        "ten": "Xã Lộc Hà",
+        "tenNganGon": "Lộc Hà",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26167,
+        "ten": "Xã Mai Phụ",
+        "tenNganGon": "Mai Phụ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26163,
+        "ten": "Xã Đông Kinh",
+        "tenNganGon": "Đông Kinh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26162,
+        "ten": "Xã Việt Xuyên",
+        "tenNganGon": "Việt Xuyên",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26159,
+        "ten": "Xã Thạch Khê",
+        "tenNganGon": "Thạch Khê",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26158,
+        "ten": "Xã Đồng Tiến",
+        "tenNganGon": "Đồng Tiến",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26157,
+        "ten": "Xã Thạch Lạc",
+        "tenNganGon": "Thạch Lạc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23662,
+        "ten": "Xã Toàn Lưu",
+        "tenNganGon": "Toàn Lưu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26156,
+        "ten": "Phường Hà Huy Tập",
+        "tenNganGon": "Hà Huy Tập",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26164,
+        "ten": "Xã Thạch Xuân",
+        "tenNganGon": "Thạch Xuân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26147,
+        "ten": "Xã Cẩm Xuyên",
+        "tenNganGon": "Cẩm Xuyên",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26148,
+        "ten": "Xã Thiên Cầm",
+        "tenNganGon": "Thiên Cầm",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26153,
+        "ten": "Xã Yên Hòa",
+        "tenNganGon": "Yên Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26160,
+        "ten": "Xã Cẩm Bình",
+        "tenNganGon": "Cẩm Bình",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26150,
+        "ten": "Xã Cẩm Hưng",
+        "tenNganGon": "Cẩm Hưng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26149,
+        "ten": "Xã Cẩm Duệ",
+        "tenNganGon": "Cẩm Duệ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26152,
+        "ten": "Xã Cẩm Trung",
+        "tenNganGon": "Cẩm Trung",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26151,
+        "ten": "Xã Cẩm Lạc",
+        "tenNganGon": "Cẩm Lạc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23636,
+        "ten": "Phường Sông Trí",
+        "tenNganGon": "Sông Trí",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23640,
+        "ten": "Xã Kỳ Xuân",
+        "tenNganGon": "Kỳ Xuân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26141,
+        "ten": "Xã Kỳ Anh",
+        "tenNganGon": "Kỳ Anh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23637,
+        "ten": "Phường Hải Ninh",
+        "tenNganGon": "Hải Ninh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26143,
+        "ten": "Xã Kỳ Văn",
+        "tenNganGon": "Kỳ Văn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26144,
+        "ten": "Xã Kỳ Khang",
+        "tenNganGon": "Kỳ Khang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26142,
+        "ten": "Xã Kỳ Hoa",
+        "tenNganGon": "Kỳ Hoa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23639,
+        "ten": "Phường Vũng Áng",
+        "tenNganGon": "Vũng Áng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23638,
+        "ten": "Phường Hoành Sơn",
+        "tenNganGon": "Hoành Sơn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26145,
+        "ten": "Xã Kỳ Lạc",
+        "tenNganGon": "Kỳ Lạc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 26146,
+        "ten": "Xã Kỳ Thượng",
+        "tenNganGon": "Kỳ Thượng",
+        "capDiaChinh": "P"
+    }
+]

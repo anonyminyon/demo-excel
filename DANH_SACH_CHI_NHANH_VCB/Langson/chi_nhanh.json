@@ -1,0 +1,74 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Đông Kinh",
+            "sortTitle": "phường đông kinh",
+            "branches": [
+                {
+                    "id": "{B2CD0823-96C2-45E5-81CD-82D1D93C2A35}",
+                    "title": "PGD Phú Lộc",
+                    "branch_name": "Lạng Sơn - PGD Phú Lộc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0205.3706999",
+                    "leader": "TP. Phạm Thu Hương",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 61 đường Lý Thường Kiệt",
+                    "longitude": "106.7645356",
+                    "latitude": "21.858785",
+                    "distance": null
+                },
+                {
+                    "id": "{835899AF-1F15-4871-9B6E-38838F7F263E}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Lạng Sơn - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0205.3859859",
+                    "leader": "GĐ. Lê Xuân Trường",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 39, đường Lê Lợi",
+                    "longitude": "106.7506349",
+                    "latitude": "21.8529145",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đồng Đăng",
+            "sortTitle": "xã đồng đăng",
+            "branches": [
+                {
+                    "id": "{B28A95ED-BC62-41A4-A19D-DD97A187B1A0}",
+                    "title": "PGD Đồng Đăng",
+                    "branch_name": "Lạng Sơn - PGD Đồng Đăng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0205 3 856 568",
+                    "leader": "TP. Hoàng Hồng Diệp",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 25A đường Hoàng Văn Thụ, Khu Nam Quan",
+                    "longitude": "106.6979343",
+                    "latitude": "21.9520309",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hữu Lũng",
+            "sortTitle": "xã hữu lũng",
+            "branches": [
+                {
+                    "id": "{172244E7-39EC-498D-90BF-EFB5C3CFD4D6}",
+                    "title": "PGD Hữu Lũng",
+                    "branch_name": "Lạng Sơn - PGD Hữu Lũng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0205.3828228",
+                    "leader": "TP. Chu Minh Việt",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Thửa đất số 359, tờ bản đồ số 10, thôn Ao Đẫu",
+                    "longitude": "106.3516138",
+                    "latitude": "21.4985296",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

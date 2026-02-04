@@ -1,0 +1,264 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Gia Lộc",
+            "sortTitle": "phường gia lộc",
+            "branches": [
+                {
+                    "id": "{B35BF9A9-21B1-4C03-B47C-27CB40263674}",
+                    "title": "PGD Phước Đông",
+                    "branch_name": "Tây Ninh - PGD Phước Đông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0276.3521168",
+                    "leader": "TP. Trần Quế Anh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Tầng 1, Tòa nhà Trung tâm Dịch vụ Phước Đông, đường 782, khu phố Phước Đức B, phường Gia Lộc, tỉnh Tây Ninh",
+                    "longitude": "106.3143804",
+                    "latitude": "11.1353233",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Gò Dầu",
+            "sortTitle": "phường gò dầu",
+            "branches": [
+                {
+                    "id": "{F6F98128-D5F9-4F28-A94A-5406E00A0176}",
+                    "title": "PGD Gò Dầu",
+                    "branch_name": "Tây Ninh - PGD Gò Dầu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0276.3522239",
+                    "leader": "Quyền TP. Trần Ngọc Thủy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "số 9-9A đường Hùng Vương, khu phố Thanh Hà, phường Gò Dầu, tỉnh Tây Ninh.",
+                    "longitude": "106.2664195",
+                    "latitude": "11.083597",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Kiến Tường",
+            "sortTitle": "phường kiến tường",
+            "branches": [
+                {
+                    "id": "{369ECF7C-4D03-499D-94D7-87D438C829C4}",
+                    "title": "PGD Kiến Tường",
+                    "branch_name": "Tân Long An - PGD Kiến Tường",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3968638",
+                    "leader": "TP. Lê Nhựt Tân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 6 Hùng Vương, phường Kiến Tường, tỉnh Tây Ninh",
+                    "longitude": "105.9364",
+                    "latitude": "10.77869",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Long An",
+            "sortTitle": "phường long an",
+            "branches": [
+                {
+                    "id": "{BEC3F991-7655-44D8-B757-FC2311B67BFA}",
+                    "title": "PGD Tân An",
+                    "branch_name": "Tân Long An - PGD Tân An",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3820307",
+                    "leader": "TP. Huỳnh Công Thịnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 13 - 15 Đỗ Tường Phong, Phường Long An, tỉnh Tây Ninh",
+                    "longitude": "106.4067",
+                    "latitude": "10.53743",
+                    "distance": null
+                },
+                {
+                    "id": "{FC18C3B5-40C2-421B-B389-28761B677501}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tân Long An - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3939986",
+                    "leader": "GĐ. Nguyễn Chí Cường",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7, chủ nhật: Không làm việc",
+                    "address": "Số 85 - 91 Đường Hùng Vương, Phường Long An, tỉnh Tây Ninh",
+                    "longitude": "106.4012",
+                    "latitude": "10.54477",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân Ninh",
+            "sortTitle": "phường tân ninh",
+            "branches": [
+                {
+                    "id": "{53DBB744-2D92-40AE-898D-6AE31C0071DF}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tây Ninh - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0276.3818996-0276.3818997-0276.3818992",
+                    "leader": "GĐ. Trần Thu Trang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "số 313 đường 30/4, khu phố 22, phường Tân Ninh, tỉnh Tây Ninh",
+                    "longitude": "106.0981421",
+                    "latitude": "11.3169666",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Trảng Bàng",
+            "sortTitle": "phường trảng bàng",
+            "branches": [
+                {
+                    "id": "{F902CCB6-072F-4469-8C89-B9ED67B95799}",
+                    "title": "PGD Trảng Bàng",
+                    "branch_name": "Tây Ninh - PGD Trảng Bàng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0276.3538668",
+                    "leader": "PTP PT. Lê Phan Thông",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "số 24-25 đường 787, khu phố Lộc An, phường Trảng Bàng, tỉnh Tây Ninh.",
+                    "longitude": "106.3532644",
+                    "latitude": "11.0328491",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bến Lức",
+            "sortTitle": "xã bến lức",
+            "branches": [
+                {
+                    "id": "{56924079-4AA5-4EAD-A26A-23CC8185FDDD}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Long An - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3633683",
+                    "leader": "GĐ - Đoàn Thái Sơn",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 2A, đường Phạm Văn Ngũ, ấp Bến Lức 5, xã Bến Lức, tỉnh Tây Ninh",
+                    "longitude": "106.4734203",
+                    "latitude": "10.6378068",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Cần Đước",
+            "sortTitle": "xã cần đước",
+            "branches": [
+                {
+                    "id": "{8329682F-6795-4FCF-87F5-77A98841BBE5}",
+                    "title": "PGD Cần Đước",
+                    "branch_name": "Long An - PGD Cần Đước",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3711666",
+                    "leader": "TP. Trần Việt Hưng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "418 Quốc lộ 50, ấp 3, xã Cần Đước, tỉnh Tây Ninh",
+                    "longitude": "106.6029469",
+                    "latitude": "10.5035159",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Cần Giuộc",
+            "sortTitle": "xã cần giuộc",
+            "branches": [
+                {
+                    "id": "{5D657DA9-E280-48D6-BACF-1E1A81F71B49}",
+                    "title": "PGD Cần Giuộc",
+                    "branch_name": "Long An - PGD Cần Giuộc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3894999",
+                    "leader": "TP. Huỳnh Ngọc Mai",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 2, đường Nguyễn Đình Chiểu, xã Cần Giuộc, tỉnh Tây Ninh",
+                    "longitude": "106.6688843",
+                    "latitude": "10.6076699",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đức Hòa",
+            "sortTitle": "xã đức hòa",
+            "branches": [
+                {
+                    "id": "{2A1A0AAC-DCDD-4BE7-9B22-E005E8D4A802}",
+                    "title": "PGD Đức Hòa",
+                    "branch_name": "Long An - PGD Đức Hòa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3762268",
+                    "leader": "PTP PT. Nguyễn Thị Thanh Tuyền",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 198C, khu phố 3, xã Đức Hòa, tỉnh Tây Ninh",
+                    "longitude": "106.4591325",
+                    "latitude": "10.8267275",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Mỹ Hạnh",
+            "sortTitle": "xã mỹ hạnh",
+            "branches": [
+                {
+                    "id": "{93856B7E-5EC5-4A15-87B5-9BD7C95FF840}",
+                    "title": "PGD Đông Đức Hoà",
+                    "branch_name": "Tân Long An - PGD Đông Đức Hoà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0272.3680336",
+                    "leader": "TP. Nguyễn Thanh Hà",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 708 Đường tỉnh 825, xã Mỹ Hạnh, tỉnh Tây Ninh",
+                    "longitude": "106.4846",
+                    "latitude": "10.80559",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tân Biên",
+            "sortTitle": "xã tân biên",
+            "branches": [
+                {
+                    "id": "{A55B6D6F-FE8A-48BB-B3C8-7517FF859BD3}",
+                    "title": "PGD Tân Biên",
+                    "branch_name": "Tây Ninh - PGD Tân Biên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0276.3731636",
+                    "leader": "PTP PT. Trần Nguyễn Phương Chi",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "số 93, đường Nguyễn Chí Thanh, khu phố 2, xã Tân Biên, tỉnh Tây Ninh",
+                    "longitude": "106.0083611",
+                    "latitude": "11.5436111",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tân Châu",
+            "sortTitle": "xã tân châu",
+            "branches": [
+                {
+                    "id": "{0EBDAD59-2B00-466D-954F-936EA896D048}",
+                    "title": "PGD Tân Châu",
+                    "branch_name": "Tây Ninh - PGD Tân Châu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0276.3731471 -0276.3731470",
+                    "leader": "PTP PT. Nguyễn Cẩm Tú",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "số 424 đường Nguyễn Thị Định, khu phố 2, xã Tân Châu, tỉnh Tây Ninh",
+                    "longitude": "106.1605",
+                    "latitude": "11.5538333",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

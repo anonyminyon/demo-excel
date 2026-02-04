@@ -1,0 +1,546 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Bình Long",
+            "sortTitle": "phường bình long",
+            "branches": [
+                {
+                    "id": "{996C8036-C1BD-41B0-9465-522E895D54EB}",
+                    "title": "PGD Bình Long",
+                    "branch_name": "Bình Phước - PGD Bình Long",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0271.3666693",
+                    "leader": "TP. Nguyễn Minh Trí",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Đường Lê Quý Đôn, đại lộ Nguyễn Huệ, phường Bình Long, tỉnh Đồng Nai",
+                    "longitude": "106.6079744",
+                    "latitude": "11.6520207",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bình Phước",
+            "sortTitle": "phường bình phước",
+            "branches": [
+                {
+                    "id": "{4B338FAD-F0A6-4B3E-8A09-3F214A40099B}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bình Phước - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0271.3558888",
+                    "leader": "GĐ. Lê Đình Hoàng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 744 đường Phú Riềng Đỏ, phường Bình Phước, tỉnh Đồng Nai",
+                    "longitude": "106.8941728",
+                    "latitude": "11.5275931",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Chơn Thành",
+            "sortTitle": "phường chơn thành",
+            "branches": [
+                {
+                    "id": "{79057B35-420A-4EE9-BD11-2B694E9597CA}",
+                    "title": "PGD Chơn Thành",
+                    "branch_name": "Bình Phước - PGD Chơn Thành",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0271.3660779",
+                    "leader": "TP. Diệp Quang Phước",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Khu phố 2, phường Chơn Thành, tỉnh Đồng Nai",
+                    "longitude": "106.6152421",
+                    "latitude": "11.4202356",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hố Nai",
+            "sortTitle": "phường hố nai",
+            "branches": [
+                {
+                    "id": "{C5711F67-0A69-48FB-A102-DCC88DE0D556}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đông Đồng Nai - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.646151",
+                    "leader": "PGĐPT. Nguyễn Chung Nam",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 53A/4, quốc lộ 1A, phường Hố Nai, tỉnh Đồng Nai",
+                    "longitude": "106.93937",
+                    "latitude": "10.96295",
+                    "distance": null
+                },
+                {
+                    "id": "{14E5DFEA-F479-49EF-A560-36873EE62647}",
+                    "title": "PGD Tân Hòa",
+                    "branch_name": "Đồng Nai - PGD Tân Hòa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3884878",
+                    "leader": "TP. Đặng Thị Hợi",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 12/2, Quốc lộ 1, phường Hố Nai, tỉnh Đồng Nai",
+                    "longitude": "106.9069890",
+                    "latitude": "10.9681966",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Long Bình",
+            "sortTitle": "phường long bình",
+            "branches": [
+                {
+                    "id": "{A37F3C15-0163-4616-99A3-469A2EA5E422}",
+                    "title": "PGD KCN Amata",
+                    "branch_name": "Biên Hòa - PGD KCN Amata",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.8878302 - 0251.8877217",
+                    "leader": "TP. Lê Đức Hạnh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "R002, Tầng trệt, Trung tâm dịch vụ KCN AMATA, đường AMATA, phường Long Bình, tỉnh Đồng Nai",
+                    "longitude": "106.872892",
+                    "latitude": "10.95074667",
+                    "distance": null
+                },
+                {
+                    "id": "{5CF8EBB4-42CE-4460-8242-0D43BAA960AF}",
+                    "title": "PGD Chợ Sặt",
+                    "branch_name": "Đồng Nai - PGD Chợ Sặt",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3883488",
+                    "leader": "TP. Phan Trung Hiếu",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 208-210, Xa Lộ Hà Nội, phường Long Bình, tỉnh Đồng Nai",
+                    "longitude": "106.8863927",
+                    "latitude": "10.9665581",
+                    "distance": null
+                },
+                {
+                    "id": "{15723A93-3CB6-4E48-9A78-F00F843473B5}",
+                    "title": "PGD Long Bình",
+                    "branch_name": "Đồng Nai - PGD Long Bình",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.2200016",
+                    "leader": "TP. Chu Hải Sơn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 1369, đường Bùi Văn Hòa, phường Long Bình, tỉnh Đồng Nai",
+                    "longitude": "106.8513486",
+                    "latitude": "10.9024396",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Long Hưng",
+            "sortTitle": "phường long hưng",
+            "branches": [
+                {
+                    "id": "{7D684A82-AF77-4D48-A00A-95F9DCB4D6A9}",
+                    "title": "PGD Long Bình Tân",
+                    "branch_name": "Biên Hòa - PGD Long Bình Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3835770 - 0251.3835949",
+                    "leader": "TP.  Lê Văn Lam",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 5F, Quốc lộ 51, khu phố  1, phường Long Hưng, tỉnh Đồng Nai",
+                    "longitude": "106.8512074",
+                    "latitude": "10.9032451",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Long Khánh",
+            "sortTitle": "phường long khánh",
+            "branches": [
+                {
+                    "id": "{796056B9-9D0D-4D7A-A1B3-643B54CD3023}",
+                    "title": "PGD Long Khánh",
+                    "branch_name": "Đông Đồng Nai - PGD Long Khánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.678992",
+                    "leader": "TP. Ngô Hạnh Thục",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 5, Đường Nguyễn Trãi, Phường Long Khánh, tỉnh Đồng Nai",
+                    "longitude": "107.240117",
+                    "latitude": "10.922579",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phước Bình",
+            "sortTitle": "phường phước bình",
+            "branches": [
+                {
+                    "id": "{2D8B5409-FE7E-4DBE-991F-0902FEA9F5AF}",
+                    "title": "PGD Phước Bình",
+                    "branch_name": "Bình Phước - PGD Phước Bình",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0271.3775278",
+                    "leader": "TP. Hà Ngọc Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Khu phố 5, phường Phước Bình, tỉnh Đồng Nai",
+                    "longitude": "106.9609256",
+                    "latitude": "11.8206286",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tam Hiệp",
+            "sortTitle": "phường tam hiệp",
+            "branches": [
+                {
+                    "id": "{80E984F8-8847-4483-BAB9-2C25ACF4F3B2}",
+                    "title": "PGD Đồng Khởi",
+                    "branch_name": "Đồng Nai - PGD Đồng Khởi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.8871116",
+                    "leader": "TP. Lâm Thị Hoàng Vân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 333, đường Đồng Khởi, phường Tam Hiệp, tỉnh Đồng Nai",
+                    "longitude": "106.8557957",
+                    "latitude": "10.9597801",
+                    "distance": null
+                },
+                {
+                    "id": "{343108A2-A1DB-40B8-AE89-0722D6B6E167}",
+                    "title": "PGD Tam Hiệp",
+                    "branch_name": "Đồng Nai - PGD Tam Hiệp",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3915475",
+                    "leader": "TP. Nguyễn Thị Hồng Hoa",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 616, đường Phạm Văn Thuận, phường Tam Hiệp, tỉnh Đồng Nai",
+                    "longitude": "106.8549277",
+                    "latitude": "10.9508831",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tam Phước",
+            "sortTitle": "phường tam phước",
+            "branches": [
+                {
+                    "id": "{638D9BB2-D497-4640-9973-51C675D9CA25}",
+                    "title": "PGD Tam Phước",
+                    "branch_name": "Biên Hòa - PGD Tam Phước",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3510307 - 0251.3510308",
+                    "leader": "TP. Bạch Trần Quý Nhi",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 401, Khu phố Long Đức 3, Phường Tam Phước, Tỉnh Đồng Nai",
+                    "longitude": "106.9243737",
+                    "latitude": "10.8637881",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân Triều",
+            "sortTitle": "phường tân triều",
+            "branches": [
+                {
+                    "id": "{F77FF5AF-020A-4A19-9C58-100B43B44077}",
+                    "title": "PGD Thạnh Phú",
+                    "branch_name": "Đồng Nai - PGD Thạnh Phú",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.2200169",
+                    "leader": "TP. Vũ Huỳnh Nga",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 1188, đường 768, phường Tân Triều, tỉnh Đồng Nai",
+                    "longitude": "106.8498556",
+                    "latitude": "11.0127318",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Trấn Biên",
+            "sortTitle": "phường trấn biên",
+            "branches": [
+                {
+                    "id": "{A7E1062A-F50A-45E6-8C72-A931F6F0DAF9}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Biên Hòa - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3991944",
+                    "leader": "GĐ. Nguyễn Thị Mỹ Dung",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 22, đường 3A, Khu công nghiệp Biên Hòa 2, phường Trấn Biên, tỉnh Đồng Nai",
+                    "longitude": "106.8739095",
+                    "latitude": "10.92575144",
+                    "distance": null
+                },
+                {
+                    "id": "{853F0445-C329-4E36-B269-95B0AEB0D908}",
+                    "title": "PGD Hưng Đạo Vương",
+                    "branch_name": "Đồng Nai - PGD Hưng Đạo Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3822766",
+                    "leader": "TP. Nguyễn Thị Thanh Hiền",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 79, đường Hưng Đạo Vương, phường Trấn Biên, tỉnh Đồng Nai",
+                    "longitude": "106.8210343",
+                    "latitude": "10.9509104",
+                    "distance": null
+                },
+                {
+                    "id": "{46097AF6-6A1A-4282-80CB-D75EB51C6C42}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đồng Nai - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3823666",
+                    "leader": "GĐ. Trần Thành Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 53-55, đường Võ Thị Sáu, phường Trấn Biên, tỉnh Đồng Nai",
+                    "longitude": "106.8254499",
+                    "latitude": "10.9468461",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bình Minh",
+            "sortTitle": "xã bình minh",
+            "branches": [
+                {
+                    "id": "{5412C699-D087-48A1-B7D4-49AAABE8494A}",
+                    "title": "PGD Sông Mây",
+                    "branch_name": "Đông Đồng Nai - PGD Sông Mây",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.8971071/0251.8971672/0251.8971674",
+                    "leader": "TP. Phạm Quốc Dũng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 587-589, đường Tỉnh lộ 767, xã Bình Minh, tỉnh Đồng Nai",
+                    "longitude": "106.95004",
+                    "latitude": "10.96603",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Cẩm Mỹ",
+            "sortTitle": "xã cẩm mỹ",
+            "branches": [
+                {
+                    "id": "{EC0E58F7-067B-4ECE-ADD0-D77C767AD265}",
+                    "title": "PGD Cẩm Mỹ",
+                    "branch_name": "Long Thành - PGD Cẩm Mỹ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251. 3683490",
+                    "leader": "PTP PT. Lê Thụy Quyên",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Khu nhà liền kề phố chợ Cẩm Mỹ, Ấp Suối Cả, xã Cẩm Mỹ, tỉnh Đồng Nai",
+                    "longitude": "107.229486",
+                    "latitude": "10.815949",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Dầu Giây",
+            "sortTitle": "xã dầu giây",
+            "branches": [
+                {
+                    "id": "{A22B507F-622F-4D4C-B76E-ABB0FE51B147}",
+                    "title": "PGD Thống Nhất",
+                    "branch_name": "Đông Đồng Nai - PGD Thống Nhất",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.779755",
+                    "leader": "TP. Tưởng Quang Nhật",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 685, Quốc lộ 20, xã Dầu Giây, tỉnh Đồng Nai",
+                    "longitude": "107.139966",
+                    "latitude": "10.946254",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Định Quán",
+            "sortTitle": "xã định quán",
+            "branches": [
+                {
+                    "id": "{E443BB1B-8B9A-4890-8E4D-4E2D23D42439}",
+                    "title": "PGD Định Quán",
+                    "branch_name": "Đông Đồng Nai - PGD Định Quán",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3612015",
+                    "leader": "TP. Nguyễn Ngọc Tuấn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 39, đường Nguyễn Ái Quốc, xã Định Quán, tỉnh Đồng Nai",
+                    "longitude": "107.3551092",
+                    "latitude": "11.1996572",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Long Thành",
+            "sortTitle": "xã long thành",
+            "branches": [
+                {
+                    "id": "{FAB86087-741B-4FC6-9F71-E0DD1CD5241F}",
+                    "title": "PGD Bình Sơn",
+                    "branch_name": "Biên Hòa - PGD Bình Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3526495 - 0251.3526496",
+                    "leader": "TP. Nguyễn Thị Nhung",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Lô 29, Block NV16, đường N54, khu tái định cư Lộc An Bình Sơn, ấp Thanh Bình, xã Long Thành, tỉnh Đồng Nai",
+                    "longitude": "106.9950396",
+                    "latitude": "10.79747931",
+                    "distance": null
+                },
+                {
+                    "id": "{382291B7-1A20-4E9A-A6C2-3B4E4D556C21}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Long Thành - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3545068",
+                    "leader": "GĐ. Lâm Xuân Minh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "272A - 272E đường Lê Duẩn, khu Văn Hải, xã Long Thành, tỉnh Đồng Nai",
+                    "longitude": "106.9471651",
+                    "latitude": "10.7892716",
+                    "distance": null
+                },
+                {
+                    "id": "{140F762E-A1D6-4C44-80FA-48808352DF8C}",
+                    "title": "PGD Lộc An",
+                    "branch_name": "Nhơn Trạch - PGD Lộc An",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.525759",
+                    "leader": "TP. Nguyễn Thanh Đức Thái",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 1429 Đường Trường Chinh, tổ 3, ấp Hàng Gòn, xã Long Thành, tỉnh Đồng Nai",
+                    "longitude": "106.9572",
+                    "latitude": "10.78246",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Nhơn Trạch",
+            "sortTitle": "xã nhơn trạch",
+            "branches": [
+                {
+                    "id": "{CB85A365-563F-4D89-966F-FA8AE76DE2B8}",
+                    "title": "PGD Hiệp Phước",
+                    "branch_name": "Nhơn Trạch - PGD Hiệp Phước",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.560881",
+                    "leader": "TP. Nguyễn Thanh Phong",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Đường Tôn Đức Thắng, KCN Nhơn Trạch 3, xã Nhơn Trạch, tỉnh Đồng Nai",
+                    "longitude": "106.9295",
+                    "latitude": "10.73399",
+                    "distance": null
+                },
+                {
+                    "id": "{8494687F-4FB2-4D7C-8972-11782CB7FE88}",
+                    "title": "PGD Lý Thái Tổ",
+                    "branch_name": "Nhơn Trạch - PGD Lý Thái Tổ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.848868",
+                    "leader": "TP. Nguyễn Thúy Hằng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Đường Lý Thái Tổ, Ấp Trầu, Xã Nhơn Trạch, Tỉnh Đồng Nai",
+                    "longitude": "106.9388",
+                    "latitude": "10.75754",
+                    "distance": null
+                },
+                {
+                    "id": "{FD145E22-7310-44B7-B33B-D3992530996F}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Nhơn Trạch - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.521888",
+                    "leader": "GĐ. Trần Minh Phú",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Không làm việc.",
+                    "address": "Đường Nguyễn Hữu Cảnh, ấp Xóm Hố, xã Nhơn Trạch, tỉnh Đồng Nai",
+                    "longitude": "106.88376",
+                    "latitude": "10.72512",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phước Thái",
+            "sortTitle": "xã phước thái",
+            "branches": [
+                {
+                    "id": "{BB689BFA-90BA-4975-9363-98D06E1D0B10}",
+                    "title": "PGD Phước Thái",
+                    "branch_name": "Nhơn Trạch - PGD Phước Thái",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02513.543188",
+                    "leader": "TP. Vũ Trọng Lam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Quốc lộ 51, Tổ 4, Ấp 2, Xã Phước Thái, Tỉnh Đồng Nai",
+                    "longitude": "107.03594",
+                    "latitude": "10.66214",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Trảng Bom",
+            "sortTitle": "xã trảng bom",
+            "branches": [
+                {
+                    "id": "{CA2145AB-905A-41B2-9279-DC5D5ED96576}",
+                    "title": "PGD Giang Điền",
+                    "branch_name": "Biên Hòa - PGD Giang Điền",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3682781 - 0251.3686351",
+                    "leader": "TP. Lê Xuân Hiền",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Văn phòng Công ty Sonadezi Giang Điền, Đường số 6, Khu công nghiệp Giang Điền, Xã Trảng Bom, Tỉnh Đồng Nai",
+                    "longitude": "106.9841283",
+                    "latitude": "10.90187239",
+                    "distance": null
+                },
+                {
+                    "id": "{CD606481-4B8B-4A9C-ABE1-61245D214C6D}",
+                    "title": "PGD Trảng Bom",
+                    "branch_name": "Đông Đồng Nai - PGD Trảng Bom",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3676630",
+                    "leader": "TP. Phạm Minh Khôi",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số B15-16, đường Nguyễn Hữu Cảnh, xã Trảng Bom, tỉnh Đồng Nai",
+                    "longitude": "106.99899",
+                    "latitude": "10.95293",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Xuân Lộc",
+            "sortTitle": "xã xuân lộc",
+            "branches": [
+                {
+                    "id": "{C6AC6642-E5DB-4164-B6D2-619D4345B11F}",
+                    "title": "PGD Xuân Lộc",
+                    "branch_name": "Đông Đồng Nai - PGD Xuân Lộc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0251.3686740",
+                    "leader": "TP. Phạm Thị Thu Hạnh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 140, đường Trần Phú, xã Xuân Lộc, tỉnh Đồng Nai",
+                    "longitude": "107.41331",
+                    "latitude": "10.9228",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

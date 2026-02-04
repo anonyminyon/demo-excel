@@ -1,0 +1,125 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Mỹ Thượng",
+            "sortTitle": "phường mỹ thượng",
+            "branches": [
+                {
+                    "id": "{D6CA446B-8C93-40D7-97BF-845CA2FD283F}",
+                    "title": "PGD Phú Vang",
+                    "branch_name": "Huế - PGD Phú Vang",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0234.3842222",
+                    "leader": "TP.  Mã Ngọc Tuấn Đức",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 387, đường Phạm Văn Đồng, phường Mỹ Thượng, thành phố Huế",
+                    "longitude": "107.6022",
+                    "latitude": "16.4915",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phong Điền",
+            "sortTitle": "phường phong điền",
+            "branches": [
+                {
+                    "id": "{ADBC5340-F4BD-4B6B-85F2-929BBB4BA6C2}",
+                    "title": "PGD Phong Điền",
+                    "branch_name": " - PGD Phong Điền",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0234.3512050",
+                    "leader": "TP. Trần Bùi Hoài Ái",
+                    "services_hour": "Thứ Hai đến Thứ Sáu: Sáng từ 8h00 đến 12h00 Chiều từ 13h00 đến 16h00. Thứ bảy: Không làm việc",
+                    "address": "Đường Phò Trạch, phường Phong Điền, thành phố Huế",
+                    "longitude": "107.586176",
+                    "latitude": "16.47000702",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phú Bài",
+            "sortTitle": "phường phú bài",
+            "branches": [
+                {
+                    "id": "{40218255-2925-489E-A639-DC5EAEB73F3D}",
+                    "title": "PGD Hương Thủy",
+                    "branch_name": "Huế - PGD Hương Thủy",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0234.3936565",
+                    "leader": "TP. Ngô Hoàng Anh Vũ",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 12:00 Chiều từ 13:00 đến 16:00. Thứ 7: Không làm việc",
+                    "address": "Số 1151, đường Nguyễn Tất Thành, phường Phú Bài, thành phố Huế",
+                    "longitude": "107.65034",
+                    "latitude": "16.4260",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phú Xuân",
+            "sortTitle": "phường phú xuân",
+            "branches": [
+                {
+                    "id": "{A3358971-CF9C-492D-BDE6-E1B235B70A1A}",
+                    "title": "PGD Mai Thúc Loan",
+                    "branch_name": "Huế - PGD Mai Thúc Loan",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0234.3513444",
+                    "leader": "TP. Trần Thanh Hải",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 39-41, đường Mai Thúc Loan, phường Phú Xuân, thành phố Huế",
+                    "longitude": "107.5811",
+                    "latitude": "16.4770",
+                    "distance": null
+                },
+                {
+                    "id": "{0D20A817-70C9-4EA6-81A9-6F556BEDD35C}",
+                    "title": "PGD Tây Lộc",
+                    "branch_name": "Huế - PGD Tây Lộc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0234.3563399",
+                    "leader": "TP. Nguyễn Minh Đức",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 160, đường Nguyễn Trãi, phường Phú Xuân, thành phố Huế",
+                    "longitude": "107.5685",
+                    "latitude": "16.4736",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Thuận Hóa",
+            "sortTitle": "phường thuận hóa",
+            "branches": [
+                {
+                    "id": "{33B620F3-E876-457E-BC40-B4696EA99A03}",
+                    "title": "PGD Bến Ngự",
+                    "branch_name": "Huế - PGD Bến Ngự",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0234.3969999",
+                    "leader": "TP. Ngô Hải",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 48D, đường Nguyễn Huệ, phường Thuận Hóa, thành phố Huế",
+                    "longitude": "107.5845",
+                    "latitude": "16.4571",
+                    "distance": null
+                },
+                {
+                    "id": "{1A8E485E-849A-417A-8079-97A4796123CA}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Huế - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0234.3811900",
+                    "leader": "GĐ. Vũ Văn Hòa",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 78 Hùng Vương, phường Thuận Hóa, thành phố Huế",
+                    "longitude": "107.5974",
+                    "latitude": "16.4608",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

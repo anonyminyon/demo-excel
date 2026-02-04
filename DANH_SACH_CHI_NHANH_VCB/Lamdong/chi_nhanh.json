@@ -1,0 +1,385 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường 2 Bảo Lộc",
+            "sortTitle": "phường 2 bảo lộc",
+            "branches": [
+                {
+                    "id": "{72ED738E-EBCF-4CCB-A4EA-0D97A44E50FF}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bảo Lộc - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02633.726.886 -02633. 756 869",
+                    "leader": "GĐ. Lâm Hồng Giáp",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 452, đường Trần Phú, Phường 2 Bảo Lộc, tỉnh Lâm Đồng",
+                    "longitude": "107.8039342",
+                    "latitude": "11.543862",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Bắc Gia Nghĩa",
+            "sortTitle": "phường bắc gia nghĩa",
+            "branches": [
+                {
+                    "id": "{C96AFCA0-3ACC-4F63-8658-D9833D7BEED6}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đắk Nông - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02613 555 678",
+                    "leader": "GĐ. Lê Kỳ",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 74, đường Huỳnh Thúc Kháng, phường Bắc Gia Nghĩa, tỉnh Lâm Đồng",
+                    "longitude": "107.684851",
+                    "latitude": "12.004321",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường La Gi",
+            "sortTitle": "phường la gi",
+            "branches": [
+                {
+                    "id": "{7FFE1112-2169-4CFF-99A4-C45E0D2118BC}",
+                    "title": "PGD La Gi",
+                    "branch_name": "Bình Thuận - PGD La Gi",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0252.3560777 - 0252.3872357",
+                    "leader": "TP. Lê Huy Hoàng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 243-245 đường Thống Nhất, Phường La Gi, Tỉnh Lâm Đồng",
+                    "longitude": "107.765338",
+                    "latitude": "10.666333",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Lang Biang - Đà Lạt",
+            "sortTitle": "phường lang biang - đà lạt",
+            "branches": [
+                {
+                    "id": "{1666D461-D4ED-4D0A-8027-A92884A816DD}",
+                    "title": "PGD Lạc Dương",
+                    "branch_name": "Lâm Đồng - PGD Lạc Dương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0263.3879.666 – 0263.3823.888",
+                    "leader": "TP. Đặng Thị Thu Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00.Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 150 đường Langbiang, Phường Langbiang – Đà Lạt, tỉnh Lâm Đồng",
+                    "longitude": "108.4206144",
+                    "latitude": "12.0113132",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phan Thiết",
+            "sortTitle": "phường phan thiết",
+            "branches": [
+                {
+                    "id": "{38585441-BA9F-459C-90E1-02CAFD3D9B27}",
+                    "title": "PGD Phan Thiết",
+                    "branch_name": "Bình Thuận - PGD Phan Thiết",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0252.3722029 - 0252.3722030",
+                    "leader": "TP. Nguyễn Quang Tuân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 316-318 đường Trần Hưng Đạo, Phường Phan Thiết, Tỉnh Lâm Đồng",
+                    "longitude": "108.099254",
+                    "latitude": "10.925015",
+                    "distance": null
+                },
+                {
+                    "id": "{C894E75D-CC6F-48B8-9C6D-7943228FA552}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bình Thuận - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0252.3739064 - 0252.3739065",
+                    "leader": "GĐ. Trương Quốc Trung",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 50 Đại lộ Nguyễn Tất Thành, Phường Phan Thiết, Tỉnh Lâm Đồng",
+                    "longitude": "108.112164",
+                    "latitude": "10.927029",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phú Thuỷ",
+            "sortTitle": "phường phú thuỷ",
+            "branches": [
+                {
+                    "id": "{EF9C3632-E4C0-42CA-AEDE-BDBC76B7A93F}",
+                    "title": "PGD Bắc Phan Thiết",
+                    "branch_name": "Bình Thuận - PGD Bắc Phan Thiết",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0252.3751469 - 0252.3751670",
+                    "leader": "TP. Nguyễn Đức Minh Quang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Q30-31 đường Tôn Đức Thắng, Phường Phú Thuỷ, Tỉnh Lâm Đồng",
+                    "longitude": "108.111188",
+                    "latitude": "10.941207",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Xuân Hương - Đà Lạt",
+            "sortTitle": "phường xuân hương - đà lạt",
+            "branches": [
+                {
+                    "id": "{68984544-5B94-4B4C-9026-4FD9DA9F4EF0}",
+                    "title": "PGD Hòa Bình",
+                    "branch_name": "Lâm Đồng - PGD Hòa Bình",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0263.3511.989 -0263.3511.988",
+                    "leader": "TP.Nguyễn Thị Phương Thanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00.Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 27 khu Hòa Bình, Phường Xuân Hương - Đà Lạt, tỉnh Lâm Đồng.",
+                    "longitude": "108.4365531",
+                    "latitude": "11.9439628",
+                    "distance": null
+                },
+                {
+                    "id": "{ABC65A90-C4DE-4C77-99A2-9140781E4060}",
+                    "title": "PGD Hùng Vương",
+                    "branch_name": "Lâm Đồng - PGD Hùng Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0263.375.8686 - 0263.395.8686",
+                    "leader": "TP. Trần Thị Ân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00.Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 28 đường Hùng Vương, Phường Xuân Hương - Đà Lạt, tỉnh Lâm Đồng.",
+                    "longitude": "108.4646866",
+                    "latitude": "11.9459909",
+                    "distance": null
+                },
+                {
+                    "id": "{D6209DD0-CA51-49A8-A2BD-F629CB5DB7D3}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Lâm Đồng - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0263.3511.811",
+                    "leader": "GĐ. Trần Nguyễn Hoài Lâm",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 33 đường Nguyễn Văn Cừ, Phường Xuân Hương - Đà Lạt, tỉnh Lâm Đồng.",
+                    "longitude": "108.4327707",
+                    "latitude": "11.9400188",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bảo Lâm 1",
+            "sortTitle": "xã bảo lâm 1",
+            "branches": [
+                {
+                    "id": "{DA09F4E1-044F-40AB-A6CE-37EF0567C226}",
+                    "title": "PGD Bảo Lâm",
+                    "branch_name": "Bảo Lộc - PGD Bảo Lâm",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02633.711991 - 02633.711992",
+                    "leader": "PTP PT. Từ Tường Vy",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Đối diện số nhà 73 Hùng Vương, Xã Bảo Lâm 1, tỉnh Lâm Đồng",
+                    "longitude": "107.8393611",
+                    "latitude": "11.6243333",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đạ Huoai",
+            "sortTitle": "xã đạ huoai",
+            "branches": [
+                {
+                    "id": "{BB1F23EF-549E-4A72-B00F-819A08235A06}",
+                    "title": "PGD Đạ Huoai",
+                    "branch_name": "Bảo Lộc - PGD Đạ Huoai",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02633.711993 - 02633.711994",
+                    "leader": "TP. Lê Việt Thanh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 380, đường Hùng Vương, xã Đạ Huoai, tỉnh Lâm Đồng",
+                    "longitude": "107.5370777",
+                    "latitude": "11.3870346",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Di Linh",
+            "sortTitle": "xã di linh",
+            "branches": [
+                {
+                    "id": "{F8D07DE6-E0D7-423C-9346-3CCBF09917ED}",
+                    "title": "PGD Di Linh",
+                    "branch_name": "Bảo Lộc - PGD Di Linh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02633.711811 - 0263 3711813",
+                    "leader": "TP. Võ Phú Cường",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 773, đường Hùng Vương, xã Di Linh, tỉnh Lâm Đồng",
+                    "longitude": "108.0783657",
+                    "latitude": "11.591767",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đinh Văn Lâm Hà",
+            "sortTitle": "xã đinh văn lâm hà",
+            "branches": [
+                {
+                    "id": "{502CE9C1-323B-45E6-A667-9D527793A18B}",
+                    "title": "PGD Lâm Hà",
+                    "branch_name": "Lâm Đồng - PGD Lâm Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0263.3628.789 -0263.3688.789",
+                    "leader": "TP.Văn Thị Minh Thương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00.Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 380 đường Hùng Vương, xã Đinh Văn Lâm Hà, tỉnh Lâm Đồng.",
+                    "longitude": "108.2455255",
+                    "latitude": "11.7874418",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đơn Dương",
+            "sortTitle": "xã đơn dương",
+            "branches": [
+                {
+                    "id": "{E33D900C-11E9-4297-A60F-B9F5F89D863F}",
+                    "title": "PGD Đơn Dương",
+                    "branch_name": "Lâm Đồng - PGD Đơn Dương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0263.3620.939-0263.3621.939",
+                    "leader": "PTP.PT Nguyễn Ngọc Tú",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00.Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 350 đường Hai Tháng Tư, xã Đơn Dương, tỉnh Lâm Đồng",
+                    "longitude": "108.4826091",
+                    "latitude": "11.7603773",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đức An",
+            "sortTitle": "xã đức an",
+            "branches": [
+                {
+                    "id": "{202FD5B6-EE5B-4D76-830D-940AA241F249}",
+                    "title": "PGD Đắk Song",
+                    "branch_name": "Đắk Nông - PGD Đắk Song",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02613. 558868",
+                    "leader": "TP. Nguyễn Trường Nguyên",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 08:00 đến 11:30. Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tổ Dân Phố 2, xã Đức An, tỉnh Lâm Đồng",
+                    "longitude": "107.610763",
+                    "latitude": "12.264489",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đức Lập",
+            "sortTitle": "xã đức lập",
+            "branches": [
+                {
+                    "id": "{B3D8B3B9-B7A4-4F38-BAC8-EC1F10D4DB05}",
+                    "title": "PGD Đắk Mil",
+                    "branch_name": "Đắk Nông - PGD Đắk Mil",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02613 55 8888",
+                    "leader": "TP. Ngô Việt Đức",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08h00 đến 11h30 Chiều từ 13h30 đến 16h30 Thứ bảy, chủ nhật: Không làm việc",
+                    "address": "Số 130, đường Nguyễn Tất Thành, xã Đức Lâp, tỉnh Lâm Đồng",
+                    "longitude": "107.6254478",
+                    "latitude": "12.4517243",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Đức Trọng",
+            "sortTitle": "xã đức trọng",
+            "branches": [
+                {
+                    "id": "{B2097440-4F24-4D2D-8FC0-1CF485C8D036}",
+                    "title": "PGD Đức Trọng",
+                    "branch_name": "Lâm Đồng - PGD Đức Trọng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0263.3676.868 - 0263.3678.899",
+                    "leader": "TP. Tạ Quốc Hoàn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:00 đến 16:00.Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 101-103 đường Trần Hưng Đạo, xã Đức Trọng, tỉnh Lâm Đồng",
+                    "longitude": "108.3728397",
+                    "latitude": "11.7279248",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Hoài Đức",
+            "sortTitle": "xã hoài đức",
+            "branches": [
+                {
+                    "id": "{58F920E8-1980-4EDF-9A7B-0276D561A922}",
+                    "title": "PGD Đức Linh",
+                    "branch_name": "Bình Thuận - PGD Đức Linh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0252.3510654 - 0252.3510653",
+                    "leader": "TP. Nguyễn Quốc Vương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 385 đường 3/2, Xã  Hoài Đức, Tỉnh Lâm Đồng",
+                    "longitude": "107.505202",
+                    "latitude": "11.146825",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Kiến Đức",
+            "sortTitle": "xã kiến đức",
+            "branches": [
+                {
+                    "id": "{8F93E2CE-DA3F-4053-B673-02AE10A18BDB}",
+                    "title": "PGD Đắk R'Lấp",
+                    "branch_name": "Đắk Nông - PGD Đắk R'Lấp",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02613 579 688",
+                    "leader": "TP. Đỗ Quang Học",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08h00 đến 11h30 Chiều từ 13h30 đến 16h30 Thứ bảy, chủ nhật: Không làm việc",
+                    "address": "Số 06, đường Chu Văn An, xã kiến Đức, tỉnh Lâm Đồng",
+                    "longitude": "107.5129926",
+                    "latitude": "11.9972402",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Liên Hương",
+            "sortTitle": "xã liên hương",
+            "branches": [
+                {
+                    "id": "{95ED9B96-E0D1-4D11-BC52-DCBE444320FA}",
+                    "title": "PGD Liên Hương",
+                    "branch_name": "Bình Thuận - PGD Liên Hương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0252.3850853 - 0252.3850856",
+                    "leader": "TP. Phạm Phương Đông",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 1A, đường 17/4, Xã Liên Hương, Tỉnh Lâm Đồng",
+                    "longitude": "108.725813",
+                    "latitude": "11.228306",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

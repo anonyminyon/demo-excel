@@ -1,0 +1,328 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Buôn Hồ",
+            "sortTitle": "phường buôn hồ",
+            "branches": [
+                {
+                    "id": "{3145ED09-DAB9-4616-B7FA-721AF52A25CC}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Bắc Đắk Lắk - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.7306789",
+                    "leader": "GĐ. Nguyễn Lê Minh Thành",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 149 đường Trần Hưng Đạo, Phường Buôn Hồ, tỉnh Đắk Lắk",
+                    "longitude": "108.27010",
+                    "latitude": "12.92026",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Buôn Ma Thuột",
+            "sortTitle": "phường buôn ma thuột",
+            "branches": [
+                {
+                    "id": "{4C0AF15C-6C29-4F33-8018-648663F86766}",
+                    "title": "PGD Lý Thái Tổ",
+                    "branch_name": "Bắc Đắk Lắk - PGD Lý Thái Tổ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3977679",
+                    "leader": "PTP PT. Đỗ Ngọc Thành",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 89 đường Lý Thái Tổ, phường Buôn Ma Thuột, tỉnh Đắk Lắk",
+                    "longitude": "108.05910",
+                    "latitude": "12.69852",
+                    "distance": null
+                },
+                {
+                    "id": "{15AE5E05-EC0E-4A8B-B812-202A08DAFDD9}",
+                    "title": "PGD Quang Trung",
+                    "branch_name": "Đắk Lắk - PGD Quang Trung",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3968586 - 0262.3818937",
+                    "leader": "TP. Cao Ngọc Ninh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 30 Đường Quang Trung, phường Buôn Ma Thuột, tỉnh Đắk Lắk",
+                    "longitude": "108.0434741",
+                    "latitude": "12.6811783",
+                    "distance": null
+                },
+                {
+                    "id": "{2F1B7AA0-5036-47F5-AA97-DBE2B62EF45D}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đắk Lắk - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3606668 - 0262.3867788 - 0262.2249513",
+                    "leader": "GĐ. Võ Công Trung",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 06 Đường Trần Hưng Đạo, phường Buôn Ma Thuột, tỉnh Đắk Lắk",
+                    "longitude": "108.0491384",
+                    "latitude": "12.6855253",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Đông Hòa",
+            "sortTitle": "phường đông hòa",
+            "branches": [
+                {
+                    "id": "{4097B51E-5CD6-4289-ACBC-F4A621A3A9AE}",
+                    "title": "PGD Đông Hòa",
+                    "branch_name": "Phú Yên - PGD Đông Hòa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0257.3531868",
+                    "leader": "TP. Nguyễn Vĩnh Yên",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Tòa nhà Bưu điện khu vực Đông Hòa – Tây Hòa, Quốc lộ 1A, phường Đông Hòa, tỉnh Đắk Lắk",
+                    "longitude": "109.3311964",
+                    "latitude": "12.9926896",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Ea Kao",
+            "sortTitle": "phường ea kao",
+            "branches": [
+                {
+                    "id": "{049BE7A0-0A75-4239-84DB-5150410C0BBD}",
+                    "title": "PGD Lê Duẩn",
+                    "branch_name": "Đắk Lắk - PGD Lê Duẩn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3825638 - 0262.3825639",
+                    "leader": "TP. Nguyễn Hữu Mạnh Cường",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 471 Đường Lê Duẩn, phường Ea Kao, tỉnh Đắk Lắk",
+                    "longitude": "108.0270085",
+                    "latitude": "12.6558807",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Sông Cầu",
+            "sortTitle": "phường sông cầu",
+            "branches": [
+                {
+                    "id": "{07A6F77A-DF4F-474D-83F7-445EB4E43EDF}",
+                    "title": "PGD Sông Cầu",
+                    "branch_name": "Phú Yên - PGD Sông Cầu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0257 3669888",
+                    "leader": "TP. Lê Nguyễn Hòa Đồng",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "283 Phạm Văn Đồng, phường Sông Cầu, tỉnh Đắk Lắk",
+                    "longitude": "109.218216",
+                    "latitude": "13.4508247",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân An",
+            "sortTitle": "phường tân an",
+            "branches": [
+                {
+                    "id": "{D0B7A9B7-E3C6-490D-8D02-EE31B0BDE71F}",
+                    "title": "PGD Tôn Đức Thắng",
+                    "branch_name": "Bắc Đắk Lắk - PGD Tôn Đức Thắng",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3830992",
+                    "leader": "PTP PT. Lê Anh Tuân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số L68 và L69 đường Tôn Đức Thắng, phường Tân An, tỉnh Đắk Lắk",
+                    "longitude": "108.06824",
+                    "latitude": "12.70125",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tân Lập",
+            "sortTitle": "phường tân lập",
+            "branches": [
+                {
+                    "id": "{32508BD3-AE0C-461C-8721-902D9EA7FF2A}",
+                    "title": "PGD Tất Thành",
+                    "branch_name": "Đắk Lắk - PGD Tất Thành",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3975456 - 0262.3866339",
+                    "leader": "TP. Nguyễn Đoàn Thanh Thảo",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 328 Đường Nguyễn Tất Thành, phường Tân Lập, tỉnh Đắk Lắk",
+                    "longitude": "108.0640075",
+                    "latitude": "12.6924252",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Tuy Hòa",
+            "sortTitle": "phường tuy hòa",
+            "branches": [
+                {
+                    "id": "{C8929970-AC29-44E7-BE3A-48D937557BC5}",
+                    "title": "PGD Duy Tân",
+                    "branch_name": "Phú Yên - PGD Duy Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0257.3811696",
+                    "leader": "TP. Trương Văn Toàn",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 50 Duy Tân, phường Tuy Hòa, tỉnh Đắk Lắk",
+                    "longitude": "109.300946",
+                    "latitude": "13.0985983",
+                    "distance": null
+                },
+                {
+                    "id": "{1B8C6D52-DDB0-442C-8D48-236C338A73CE}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Phú Yên - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0257.3818184",
+                    "leader": "PGĐ PTĐH. Lê Hải Bắc",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:00. Thứ 7: Không làm việc",
+                    "address": "Số 145 Hùng Vương, phường Tuy Hòa, tỉnh Đắk Lắk",
+                    "longitude": "109.3137469",
+                    "latitude": "13.0902218",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Dray Bhăng",
+            "sortTitle": "xã dray bhăng",
+            "branches": [
+                {
+                    "id": "{3CF98D58-B7AB-4033-93B4-ABDE758A069D}",
+                    "title": "PGD Cư Kuin",
+                    "branch_name": "Đắk Lắk - PGD Cư Kuin",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3965555 - 0262.3896666",
+                    "leader": "TP. Nguyễn Bá Nam",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Thôn 4, xã Dray Bhăng, tỉnh Đắk Lắk",
+                    "longitude": "108.169174",
+                    "latitude": "12.563157",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ea Drăng",
+            "sortTitle": "xã ea drăng",
+            "branches": [
+                {
+                    "id": "{5B70D4B2-5CC6-4B83-9B3A-ABE89D1EC99A}",
+                    "title": "PGD Thuần Mẫn",
+                    "branch_name": "Bắc Đắk Lắk - PGD Thuần Mẫn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3900039",
+                    "leader": "TP. Phạm Văn Phúc",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 421-423 đường Giải Phóng, xã Ea Drăng, tỉnh Đắk Lắk",
+                    "longitude": "108.20490",
+                    "latitude": "13.19979",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Ea Kar",
+            "sortTitle": "xã ea kar",
+            "branches": [
+                {
+                    "id": "{F836F713-3380-4FE5-9EFC-D4AEFCE82684}",
+                    "title": "PGD Ea Kar",
+                    "branch_name": "Đắk Lắk - PGD Ea Kar",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.3622789 - 0262.3622668",
+                    "leader": "TP. Nguyễn Trung Chinh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 88 Đường Nguyễn Tất Thành, xã Ea Kar, tỉnh Đắk Lắk",
+                    "longitude": "108.4489186",
+                    "latitude": "12.8095178",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Krông Pắc",
+            "sortTitle": "xã krông pắc",
+            "branches": [
+                {
+                    "id": "{CB607D62-E037-47BB-A6C8-E4E5C2880F23}",
+                    "title": "PGD Phước An",
+                    "branch_name": "Đắk Lắk - PGD Phước An",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0262.2842916 - 0262.2842919",
+                    "leader": "TP. Võ Đình Bé",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7: Không làm việc",
+                    "address": "Số 390 Đường Giải Phóng, xã Krông Pắk, tỉnh Đắk Lắk",
+                    "longitude": "108.2986361",
+                    "latitude": "12.7111447",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Quảng Phú",
+            "sortTitle": "xã quảng phú",
+            "branches": [
+                {
+                    "id": "{64630A0C-5E30-4E34-9FA9-D9691FA9BCA8}",
+                    "title": "PGD Quảng Phú",
+                    "branch_name": "Đắk Lắk - PGD Quảng Phú",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02623.534568",
+                    "leader": "TP. Nguyễn Hoài Nhi",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 08:00 đến 11:30. Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 80 Hùng Vương, xã Quảng Phú, tỉnh Đắk Lắk",
+                    "longitude": "108.0756785",
+                    "latitude": "12.8158614",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Sông Hinh",
+            "sortTitle": "xã sông hinh",
+            "branches": [
+                {
+                    "id": "{EB89A725-143C-4262-97C4-7E622CF20C87}",
+                    "title": "PGD Sông Hinh",
+                    "branch_name": "Phú Yên - PGD Sông Hinh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0257.3858939",
+                    "leader": "TP. Bùi Hữu Nghĩa",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Tòa nhà Bưu điện Sông Hinh, xã Sông Hinh, tỉnh Đắk Lắk",
+                    "longitude": "108.898688",
+                    "latitude": "12.980582",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tuy An Bắc",
+            "sortTitle": "xã tuy an bắc",
+            "branches": [
+                {
+                    "id": "{543B48ED-880E-4200-8364-4733F0A6B6E6}",
+                    "title": "PGD Tuy An",
+                    "branch_name": "Phú Yên - PGD Tuy An",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02573.669777",
+                    "leader": "TP. Phạm Thị Trúc Hoài",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "174-176 Quốc lộ 1A, xã Tuy An Bắc, tỉnh Đắk Lắk",
+                    "longitude": "109.21371",
+                    "latitude": "13.316956",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

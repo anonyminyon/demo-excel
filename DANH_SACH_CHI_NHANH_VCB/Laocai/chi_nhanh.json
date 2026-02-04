@@ -1,0 +1,163 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Cam Đường",
+            "sortTitle": "phường cam đường",
+            "branches": [
+                {
+                    "id": "{D05C71C3-C33B-43CA-932F-2A4785F65328}",
+                    "title": "PGD Cam Đường",
+                    "branch_name": "Lào Cai - PGD Cam Đường",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0214.3886679 - 0214.3886639",
+                    "leader": "TP. Cao Phương Thảo",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7, CN:  Không làm việc.",
+                    "address": "Số 502 Đường Hoàng Quốc Việt, Phường Cam Đường, tỉnh Lào Cai",
+                    "longitude": "104.0148936",
+                    "latitude": "22.4230673",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Lào Cai",
+            "sortTitle": "phường lào cai",
+            "branches": [
+                {
+                    "id": "{B6524163-4471-46B4-A914-4A29FF3A5D34}",
+                    "title": "PGD Kim Tân",
+                    "branch_name": "Lào Cai - PGD Kim Tân",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0214.3789696 - 0214.3789898",
+                    "leader": "PTP PT. Trần Nguyên Đại",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7, CN:  Không làm việc.",
+                    "address": "Số nhà 511, đường Hoàng Liên, phường Lào Cai, tỉnh Lào Cai",
+                    "longitude": "103.9711122",
+                    "latitude": "22.4814078",
+                    "distance": null
+                },
+                {
+                    "id": "{90FBBF8F-C251-4013-A70F-375506748DD3}",
+                    "title": "PGD Phố Mới",
+                    "branch_name": "Lào Cai - PGD Phố Mới",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0214.3865999",
+                    "leader": "TP. Nguyễn Tuấn Anh",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7, CN:  Không làm việc.",
+                    "address": "Số 009, Đường Khánh Yên, Phường Lào Cai, Tỉnh Lào Cai",
+                    "longitude": "103.9783360",
+                    "latitude": "22.4921792",
+                    "distance": null
+                },
+                {
+                    "id": "{73926C5B-C954-4CEA-ADB9-946265C3E139}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Lào Cai - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0214.3828396 - 0214.3828265",
+                    "leader": "GĐ. Vũ Tiến Dũng",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7, CN:  Không làm việc.",
+                    "address": "Số 52 Đường Hoàng Liên, Phường Lào Cai, Tỉnh Lào Cai",
+                    "longitude": "103.9666387",
+                    "latitude": "22.4993798",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nghĩa Lộ",
+            "sortTitle": "phường nghĩa lộ",
+            "branches": [
+                {
+                    "id": "{40B21676-DB57-408C-8277-2929A938D0AC}",
+                    "title": "PGD Nghĩa Lộ",
+                    "branch_name": "Yên Bái - PGD Nghĩa Lộ",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0216.389.7888",
+                    "leader": "TP. Hoàng Việt",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30 Chiều từ 13:30 đến 17:30. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Khu đô thị Golden Field Nghĩa Lộ, Tổ dân phố Tông Pọng, phường Nghĩa Lộ, tỉnh Yên Bái",
+                    "longitude": "104.515007",
+                    "latitude": "21.594845",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Sa Pa",
+            "sortTitle": "phường sa pa",
+            "branches": [
+                {
+                    "id": "{9DAAD145-904B-4CC9-9B3F-A8F01142928B}",
+                    "title": "PGD Sa Pa",
+                    "branch_name": "Lào Cai - PGD Sa Pa",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02413.888 836",
+                    "leader": "TP. Nguyễn Trung Thành",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7, CN:  Không làm việc.",
+                    "address": "Số 575 Đường Điện Biên Phủ, phường Sa Pa, Tỉnh Lào Cai",
+                    "longitude": "103.8510692",
+                    "latitude": "22.3385443",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Yên Bái",
+            "sortTitle": "phường yên bái",
+            "branches": [
+                {
+                    "id": "{BBF0D049-501B-458B-B33D-E47D5FB964B8}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Yên Bái - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0216.385.8999",
+                    "leader": "GĐ. Đặng Việt Hùng",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Đường Điện Biên, Tổ dân phố Minh Tân 8, Phường Yên Bái, tỉnh Lào Cai",
+                    "longitude": "104.9038968",
+                    "latitude": "21.71485492",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bảo Thắng",
+            "sortTitle": "xã bảo thắng",
+            "branches": [
+                {
+                    "id": "{EC08E9AB-0C3C-49CA-8C3D-2CF45A212D67}",
+                    "title": "PGD Phố Lu",
+                    "branch_name": "Lào Cai - PGD Phố Lu",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02143.792888  02143.792999",
+                    "leader": "PTP PT. Trần Thị Thuỷ",
+                    "services_hour": "Thứ 2 đến Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7, CN:  Không làm việc.",
+                    "address": "Số 030, đường 15/10, xã Bảo Thắng, tỉnh Lào Cai ",
+                    "longitude": "104.1853864",
+                    "latitude": "22.3223222",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Mậu A",
+            "sortTitle": "xã mậu a",
+            "branches": [
+                {
+                    "id": "{D3BFD2E8-2BD3-4FE3-BF1B-58A05EA43074}",
+                    "title": "PGD Văn Yên",
+                    "branch_name": "Yên Bái - PGD Văn Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0216.3811199",
+                    "leader": "PTP PT. Hoàng Quang Trung",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 07:30 đến 11:30. Chiều từ 13:30 đến 17:30. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Số 57 đường Tuệ Tĩnh, thông Văn Yên, xã Mậu A, tỉnh Lào Cai",
+                    "longitude": "104.6876736",
+                    "latitude": "21.8802384",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

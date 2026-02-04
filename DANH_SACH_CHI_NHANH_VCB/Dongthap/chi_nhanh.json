@@ -1,0 +1,239 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Cai Lậy",
+            "sortTitle": "phường cai lậy",
+            "branches": [
+                {
+                    "id": "{C67760FA-DF0C-407F-A3D0-DCD1730466F8}",
+                    "title": "PGD Cai Lậy",
+                    "branch_name": "Tiền Giang - PGD Cai Lậy",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02733.710627",
+                    "leader": "PTP PT. Nguyễn Nữ Thủy Vân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "612 Quốc lộ 1A, phường Cai Lậy, tỉnh Đồng Tháp",
+                    "longitude": "106.1270205",
+                    "latitude": "10.4043104",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Cao Lãnh",
+            "sortTitle": "phường cao lãnh",
+            "branches": [
+                {
+                    "id": "{86725A98-E7A9-45A5-8F5B-AB29E5F1CC3E}",
+                    "title": "PGD Cao Lãnh",
+                    "branch_name": "Đồng Tháp - PGD Cao Lãnh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02773.850966; 02773.855966",
+                    "leader": "TP. Trần Bá Hậu",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 08:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 41-43, Nguyễn Huệ, Phường Cao Lãnh, tỉnh Đồng Tháp",
+                    "longitude": "105.63498",
+                    "latitude": "10.45559",
+                    "distance": null
+                },
+                {
+                    "id": "{33A70A03-3ED5-4F13-BD17-FF8A741E77B3}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Đồng Tháp - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02773.872116- 02773.872118",
+                    "leader": "GĐ. Phan Võ Phước Khánh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 66, đường 30/4, Phường Cao Lãnh, tỉnh Đồng Tháp",
+                    "longitude": "105.62917",
+                    "latitude": "10.46319",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Gò Công",
+            "sortTitle": "phường gò công",
+            "branches": [
+                {
+                    "id": "{2FF93B17-0BA0-4016-AC95-CD66D34D4EE1}",
+                    "title": "PGD Gò Công",
+                    "branch_name": "Tiền Giang - PGD Gò Công",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02736.274209",
+                    "leader": "TP. Phan Chí Phương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "327- 328 đường Võ Duy Linh, Phường Gò Công, tỉnh Đồng Tháp",
+                    "longitude": "106.6718146",
+                    "latitude": "10.3599166",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Hồng Ngự",
+            "sortTitle": "phường hồng ngự",
+            "branches": [
+                {
+                    "id": "{247BB200-F0C3-4C28-AD85-F6D76C71122C}",
+                    "title": "PGD Hồng Ngự",
+                    "branch_name": "Đồng Tháp - PGD Hồng Ngự",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0277.3563555 - 0277.3563556",
+                    "leader": "TP. Võ Minh Trí",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Nghỉ giao dịch",
+                    "address": "Số 44-46, Võ Văn Kiệt, Phường Hồng Ngự, tỉnh Đồng Tháp",
+                    "longitude": "105.34659",
+                    "latitude": "10.80990",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Mỹ Tho",
+            "sortTitle": "phường mỹ tho",
+            "branches": [
+                {
+                    "id": "{892E0005-7EEE-4EA9-A96E-CF5037F094AC}",
+                    "title": "PGD Mỹ Tho",
+                    "branch_name": "Tiền Giang - PGD Mỹ Tho",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02733.976991 - 02733.976055",
+                    "leader": "PTP PT. Lê Đức Vinh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "204-204B đường Nam Kỳ Khởi Nghĩa, phường Mỹ Tho, tỉnh Đồng Tháp",
+                    "longitude": "106.3620933",
+                    "latitude": "10.3595567",
+                    "distance": null
+                },
+                {
+                    "id": "{A4C6AB6C-144B-4355-840E-2EF1332B7736}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Tiền Giang - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0273.3976999",
+                    "leader": "GĐ. Nguyễn Thị Tuyết",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "150 đường Đinh Bộ Lĩnh, Phường  Mỹ Tho, tỉnh Đồng Tháp",
+                    "longitude": "106.3727098",
+                    "latitude": "10.3544677",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Sa Đéc",
+            "sortTitle": "phường sa đéc",
+            "branches": [
+                {
+                    "id": "{5C33426E-5875-49A7-9B1F-A2B524D26EFE}",
+                    "title": "PGD Sa Đéc",
+                    "branch_name": "Đồng Tháp - PGD Sa Đéc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0277.3773900 - 0277.3773901",
+                    "leader": "TP. Đoàn Nhựt Tân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Nghỉ giao dịch",
+                    "address": "Số 289, đường Hùng Vương, Phường Sa Đéc,  tỉnh Đồng Tháp ",
+                    "longitude": "105.64165",
+                    "latitude": "10.45882",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bình Phú",
+            "sortTitle": "xã bình phú",
+            "branches": [
+                {
+                    "id": "{4EB5F469-9A65-46B7-85F3-4E6AE521CF0B}",
+                    "title": "PGD Cái Bè",
+                    "branch_name": "Tiền Giang - PGD Cái Bè",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02733.767788",
+                    "leader": "PTP PT. Nguyễn Trọng Nhân",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "262 ấp 5, xã Bình Phú, tỉnh Đồng Tháp",
+                    "longitude": "106.0509396",
+                    "latitude": "10.3773151",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Châu Thành",
+            "sortTitle": "xã châu thành",
+            "branches": [
+                {
+                    "id": "{E7DC8522-472A-441C-AAB8-0AB7F4EBF5AA}",
+                    "title": "PGD Châu Thành",
+                    "branch_name": "Tiền Giang - PGD Châu Thành",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02733.976808",
+                    "leader": "TP. Trương Công Thành",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "150/3 Quốc lộ 1A, khu phố Tân Thạnh, xã Châu Thành, Tỉnh Đồng Tháp",
+                    "longitude": "106.3137839",
+                    "latitude": "10.400392",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Lấp Vò",
+            "sortTitle": "xã lấp vò",
+            "branches": [
+                {
+                    "id": "{DCA50EA2-7EF5-4743-8784-A4EA1C20A3DE}",
+                    "title": "PGD Lấp Vò",
+                    "branch_name": "Đồng Tháp - PGD Lấp Vò",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0277.3680505 - 0277.3680506",
+                    "leader": "TP. Dư Thanh Phong",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Nghỉ giao dịch",
+                    "address": "Số 303, đường 3/2, Xã Lấp Vò, tỉnh Đồng Tháp",
+                    "longitude": "105.52404",
+                    "latitude": "10.36255",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tháp Mười",
+            "sortTitle": "xã tháp mười",
+            "branches": [
+                {
+                    "id": "{6C5AEE2E-D26A-48D1-901C-253275009CF6}",
+                    "title": "PGD Tháp Mười",
+                    "branch_name": "Đồng Tháp - PGD Tháp Mười",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0227.3870668 - 02773.870556",
+                    "leader": "TP. Trần Văn Thuận",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Nghỉ giao dịch",
+                    "address": "Số 116, Hùng Vương, xã Tháp Mười, tỉnh Đồng Tháp ",
+                    "longitude": "105.83891",
+                    "latitude": "10.51998",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Tràm Chim",
+            "sortTitle": "xã tràm chim",
+            "branches": [
+                {
+                    "id": "{70187148-1131-4C98-BDC9-4033A3FD7D43}",
+                    "title": "PGD Tam Nông",
+                    "branch_name": "Đồng Tháp - PGD Tam Nông",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02773.866566-02773.866568",
+                    "leader": "TP. Nguyễn Văn Huynh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 123, Trần Hưng Đạo, xã Tràm Chim, tỉnh Đồng Tháp",
+                    "longitude": "105.55316",
+                    "latitude": "10.67248",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}

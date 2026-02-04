@@ -1,0 +1,614 @@
+[
+    {
+        "id": 24115,
+        "ten": "Phường Tuy Hòa",
+        "tenNganGon": "Tuy Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24117,
+        "ten": "Phường Bình Kiến",
+        "tenNganGon": "Bình Kiến",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24122,
+        "ten": "Phường Sông Cầu",
+        "tenNganGon": "Sông Cầu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24120,
+        "ten": "Xã Xuân Lộc",
+        "tenNganGon": "Xuân Lộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24119,
+        "ten": "Xã Xuân Cảnh",
+        "tenNganGon": "Xuân Cảnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24118,
+        "ten": "Xã Xuân Thọ",
+        "tenNganGon": "Xuân Thọ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24121,
+        "ten": "Phường Xuân Đài",
+        "tenNganGon": "Xuân Đài",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24148,
+        "ten": "Xã Đồng Xuân",
+        "tenNganGon": "Đồng Xuân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24145,
+        "ten": "Xã Xuân Lãnh",
+        "tenNganGon": "Xuân Lãnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24146,
+        "ten": "Xã Phú Mỡ",
+        "tenNganGon": "Phú Mỡ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24147,
+        "ten": "Xã Xuân Phước",
+        "tenNganGon": "Xuân Phước",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24126,
+        "ten": "Xã Tuy An Bắc",
+        "tenNganGon": "Tuy An Bắc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24127,
+        "ten": "Xã Tuy An Đông",
+        "tenNganGon": "Tuy An Đông",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24130,
+        "ten": "Xã Tuy An Tây",
+        "tenNganGon": "Tuy An Tây",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24128,
+        "ten": "Xã Ô Loan",
+        "tenNganGon": "Ô Loan",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24129,
+        "ten": "Xã Tuy An Nam",
+        "tenNganGon": "Tuy An Nam",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24137,
+        "ten": "Xã Sơn Hòa",
+        "tenNganGon": "Sơn Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24139,
+        "ten": "Xã Tây Sơn",
+        "tenNganGon": "Tây Sơn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24138,
+        "ten": "Xã Vân Hòa",
+        "tenNganGon": "Vân Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24140,
+        "ten": "Xã Suối Trai",
+        "tenNganGon": "Suối Trai",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24144,
+        "ten": "Xã Sông Hinh",
+        "tenNganGon": "Sông Hinh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24143,
+        "ten": "Xã Đức Bình",
+        "tenNganGon": "Đức Bình",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24142,
+        "ten": "Xã Ea Bá",
+        "tenNganGon": "Ea Bá",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24141,
+        "ten": "Xã Ea Ly",
+        "tenNganGon": "Ea Ly",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24116,
+        "ten": "Phường Phú Yên",
+        "tenNganGon": "Phú Yên",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24136,
+        "ten": "Xã Sơn Thành",
+        "tenNganGon": "Sơn Thành",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24133,
+        "ten": "Xã Tây Hòa",
+        "tenNganGon": "Tây Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24124,
+        "ten": "Phường Đông Hòa",
+        "tenNganGon": "Đông Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24125,
+        "ten": "Phường Hòa Hiệp",
+        "tenNganGon": "Hòa Hiệp",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24134,
+        "ten": "Xã Hòa Thịnh",
+        "tenNganGon": "Hòa Thịnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24135,
+        "ten": "Xã Hòa Mỹ",
+        "tenNganGon": "Hòa Mỹ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24123,
+        "ten": "Xã Hòa Xuân",
+        "tenNganGon": "Hòa Xuân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24132,
+        "ten": "Xã Phú Hòa 2",
+        "tenNganGon": "Phú Hòa 2",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24131,
+        "ten": "Xã Phú Hòa 1",
+        "tenNganGon": "Phú Hòa 1",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24050,
+        "ten": "Phường Tân Lập",
+        "tenNganGon": "Tân Lập",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24048,
+        "ten": "Phường Buôn Ma Thuột",
+        "tenNganGon": "Buôn Ma Thuột",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24051,
+        "ten": "Phường Thành Nhất",
+        "tenNganGon": "Thành Nhất",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24049,
+        "ten": "Phường Tân An",
+        "tenNganGon": "Tân An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24052,
+        "ten": "Phường Ea Kao",
+        "tenNganGon": "Ea Kao",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24047,
+        "ten": "Xã Hòa Phú",
+        "tenNganGon": "Hòa Phú",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24074,
+        "ten": "Xã Ea Drăng",
+        "tenNganGon": "Ea Drăng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24076,
+        "ten": "Xã Ea H’leo",
+        "tenNganGon": "Ea H’leo",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24077,
+        "ten": "Xã Ea Hiao",
+        "tenNganGon": "Ea Hiao",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24075,
+        "ten": "Xã Ea Wy",
+        "tenNganGon": "Ea Wy",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24073,
+        "ten": "Xã Ea Khăl",
+        "tenNganGon": "Ea Khăl",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24056,
+        "ten": "Xã Ea Súp",
+        "tenNganGon": "Ea Súp",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24060,
+        "ten": "Xã Ia Lốp",
+        "tenNganGon": "Ia Lốp",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24057,
+        "ten": "Xã Ea Rốk",
+        "tenNganGon": "Ea Rốk",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24059,
+        "ten": "Xã Ia Rvê",
+        "tenNganGon": "Ia Rvê",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24058,
+        "ten": "Xã Ea Bung",
+        "tenNganGon": "Ea Bung",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24063,
+        "ten": "Xã Buôn Đôn",
+        "tenNganGon": "Buôn Đôn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24061,
+        "ten": "Xã Ea Wer",
+        "tenNganGon": "Ea Wer",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24062,
+        "ten": "Xã Ea Nuôl",
+        "tenNganGon": "Ea Nuôl",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24066,
+        "ten": "Xã Quảng Phú",
+        "tenNganGon": "Quảng Phú",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24064,
+        "ten": "Xã Ea Kiết",
+        "tenNganGon": "Ea Kiết",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24069,
+        "ten": "Xã Ea Tul",
+        "tenNganGon": "Ea Tul",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24068,
+        "ten": "Xã Cư M’gar",
+        "tenNganGon": "Cư M’gar",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24065,
+        "ten": "Xã Ea M’Droh",
+        "tenNganGon": "Ea M’Droh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24067,
+        "ten": "Xã Cuôr Đăng",
+        "tenNganGon": "Cuôr Đăng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24054,
+        "ten": "Phường Buôn Hồ",
+        "tenNganGon": "Buôn Hồ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24071,
+        "ten": "Xã Krông Búk",
+        "tenNganGon": "Krông Búk",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24072,
+        "ten": "Xã Cư Pơng",
+        "tenNganGon": "Cư Pơng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24070,
+        "ten": "Xã Pơng Drang",
+        "tenNganGon": "Pơng Drang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24053,
+        "ten": "Xã Ea Drông",
+        "tenNganGon": "Ea Drông",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24055,
+        "ten": "Phường Cư Bao",
+        "tenNganGon": "Cư Bao",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24078,
+        "ten": "Xã Krông Năng",
+        "tenNganGon": "Krông Năng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24079,
+        "ten": "Xã Dliê Ya",
+        "tenNganGon": "Dliê Ya",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24080,
+        "ten": "Xã Tam Giang",
+        "tenNganGon": "Tam Giang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24081,
+        "ten": "Xã Phú Xuân",
+        "tenNganGon": "Phú Xuân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24088,
+        "ten": "Xã Ea Kar",
+        "tenNganGon": "Ea Kar",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24090,
+        "ten": "Xã Ea Knốp",
+        "tenNganGon": "Ea Knốp",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24092,
+        "ten": "Xã Ea Păl",
+        "tenNganGon": "Ea Păl",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24089,
+        "ten": "Xã Ea Ô",
+        "tenNganGon": "Ea Ô",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24091,
+        "ten": "Xã Cư Yang",
+        "tenNganGon": "Cư Yang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24093,
+        "ten": "Xã M’Drắk",
+        "tenNganGon": "M’Drắk",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24097,
+        "ten": "Xã Cư Prao",
+        "tenNganGon": "Cư Prao",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24094,
+        "ten": "Xã Ea Riêng",
+        "tenNganGon": "Ea Riêng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24095,
+        "ten": "Xã Cư M’ta",
+        "tenNganGon": "Cư M’ta",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24096,
+        "ten": "Xã Krông Á",
+        "tenNganGon": "Krông Á",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24098,
+        "ten": "Xã Ea Trang",
+        "tenNganGon": "Ea Trang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24101,
+        "ten": "Xã Krông Bông",
+        "tenNganGon": "Krông Bông",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24100,
+        "ten": "Xã Dang Kang",
+        "tenNganGon": "Dang Kang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24099,
+        "ten": "Xã Hòa Sơn",
+        "tenNganGon": "Hòa Sơn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24103,
+        "ten": "Xã Cư Pui",
+        "tenNganGon": "Cư Pui",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24102,
+        "ten": "Xã Yang Mao",
+        "tenNganGon": "Yang Mao",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24082,
+        "ten": "Xã Krông Pắc",
+        "tenNganGon": "Krông Pắc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24086,
+        "ten": "Xã Ea Kly",
+        "tenNganGon": "Ea Kly",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24085,
+        "ten": "Xã Ea Phê",
+        "tenNganGon": "Ea Phê",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24083,
+        "ten": "Xã Ea Knuếc",
+        "tenNganGon": "Ea Knuếc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24084,
+        "ten": "Xã Tân Tiến",
+        "tenNganGon": "Tân Tiến",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24087,
+        "ten": "Xã Vụ Bổn",
+        "tenNganGon": "Vụ Bổn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24112,
+        "ten": "Xã Krông Ana",
+        "tenNganGon": "Krông Ana",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24109,
+        "ten": "Xã Ea Ning",
+        "tenNganGon": "Ea Ning",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24111,
+        "ten": "Xã Ea Ktur",
+        "tenNganGon": "Ea Ktur",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24114,
+        "ten": "Xã Ea Na",
+        "tenNganGon": "Ea Na",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24110,
+        "ten": "Xã Dray Bhăng",
+        "tenNganGon": "Dray Bhăng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24113,
+        "ten": "Xã Dur Kmăl",
+        "tenNganGon": "Dur Kmăl",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24104,
+        "ten": "Xã Liên Sơn Lắk",
+        "tenNganGon": "Liên Sơn Lắk",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24105,
+        "ten": "Xã Đắk Liêng",
+        "tenNganGon": "Đắk Liêng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24107,
+        "ten": "Xã Đắk Phơi",
+        "tenNganGon": "Đắk Phơi",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24108,
+        "ten": "Xã Krông Nô",
+        "tenNganGon": "Krông Nô",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 24106,
+        "ten": "Xã Nam Ka",
+        "tenNganGon": "Nam Ka",
+        "capDiaChinh": "P"
+    }
+]

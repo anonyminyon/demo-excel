@@ -1,0 +1,686 @@
+[
+    {
+        "id": 23046,
+        "ten": "Phường Thành Đông",
+        "tenNganGon": "Thành Đông",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23043,
+        "ten": "Phường Hải Dương",
+        "tenNganGon": "Hải Dương",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23044,
+        "ten": "Phường Lê Thanh Nghị",
+        "tenNganGon": "Lê Thanh Nghị",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23048,
+        "ten": "Phường Tân Hưng",
+        "tenNganGon": "Tân Hưng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23045,
+        "ten": "Phường Việt Hòa",
+        "tenNganGon": "Việt Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23053,
+        "ten": "Phường Chí Linh",
+        "tenNganGon": "Chí Linh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23052,
+        "ten": "Phường Chu Văn An",
+        "tenNganGon": "Chu Văn An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23055,
+        "ten": "Phường Nguyễn Trãi",
+        "tenNganGon": "Nguyễn Trãi",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23054,
+        "ten": "Phường Trần Hưng Đạo",
+        "tenNganGon": "Trần Hưng Đạo",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23056,
+        "ten": "Phường Trần Nhân Tông",
+        "tenNganGon": "Trần Nhân Tông",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23057,
+        "ten": "Phường Lê Đại Hành",
+        "tenNganGon": "Lê Đại Hành",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23065,
+        "ten": "Xã Nam Sách",
+        "tenNganGon": "Nam Sách",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23067,
+        "ten": "Xã Hợp Tiến",
+        "tenNganGon": "Hợp Tiến",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23068,
+        "ten": "Xã Trần Phú",
+        "tenNganGon": "Trần Phú",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23066,
+        "ten": "Xã Thái Tân",
+        "tenNganGon": "Thái Tân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23069,
+        "ten": "Xã An Phú",
+        "tenNganGon": "An Phú",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23051,
+        "ten": "Phường Ái Quốc",
+        "tenNganGon": "Ái Quốc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23058,
+        "ten": "Phường Kinh Môn",
+        "tenNganGon": "Kinh Môn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23061,
+        "ten": "Phường Bắc An Phụ",
+        "tenNganGon": "Bắc An Phụ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23064,
+        "ten": "Xã Nam An Phụ",
+        "tenNganGon": "Nam An Phụ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23063,
+        "ten": "Phường Nhị Chiểu",
+        "tenNganGon": "Nhị Chiểu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23062,
+        "ten": "Phường Phạm Sư Mạnh",
+        "tenNganGon": "Phạm Sư Mạnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23060,
+        "ten": "Phường Trần Liễu",
+        "tenNganGon": "Trần Liễu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23059,
+        "ten": "Phường Nguyễn Đại Năng",
+        "tenNganGon": "Nguyễn Đại Năng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23103,
+        "ten": "Xã Phú Thái",
+        "tenNganGon": "Phú Thái",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23104,
+        "ten": "Xã Lai Khê",
+        "tenNganGon": "Lai Khê",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23105,
+        "ten": "Xã An Thành",
+        "tenNganGon": "An Thành",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23106,
+        "ten": "Xã Kim Thành",
+        "tenNganGon": "Kim Thành",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23070,
+        "ten": "Xã Thanh Hà",
+        "tenNganGon": "Thanh Hà",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23072,
+        "ten": "Xã Hà Bắc",
+        "tenNganGon": "Hà Bắc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23047,
+        "ten": "Phường Nam Đồng",
+        "tenNganGon": "Nam Đồng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23073,
+        "ten": "Xã Hà Nam",
+        "tenNganGon": "Hà Nam",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23071,
+        "ten": "Xã Hà Tây",
+        "tenNganGon": "Hà Tây",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23074,
+        "ten": "Xã Hà Đông",
+        "tenNganGon": "Hà Đông",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23075,
+        "ten": "Xã Cẩm Giang",
+        "tenNganGon": "Cẩm Giang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23050,
+        "ten": "Phường Tứ Minh",
+        "tenNganGon": "Tứ Minh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23078,
+        "ten": "Xã Cẩm Giàng",
+        "tenNganGon": "Cẩm Giàng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23076,
+        "ten": "Xã Tuệ Tĩnh",
+        "tenNganGon": "Tuệ Tĩnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23077,
+        "ten": "Xã Mao Điền",
+        "tenNganGon": "Mao Điền",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23079,
+        "ten": "Xã Kẻ Sặt",
+        "tenNganGon": "Kẻ Sặt",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23080,
+        "ten": "Xã Bình Giang",
+        "tenNganGon": "Bình Giang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23081,
+        "ten": "Xã Đường An",
+        "tenNganGon": "Đường An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23082,
+        "ten": "Xã Thượng Hồng",
+        "tenNganGon": "Thượng Hồng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23083,
+        "ten": "Xã Gia Lộc",
+        "tenNganGon": "Gia Lộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23049,
+        "ten": "Phường Thạch Khôi",
+        "tenNganGon": "Thạch Khôi",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23084,
+        "ten": "Xã Yết Kiêu",
+        "tenNganGon": "Yết Kiêu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23085,
+        "ten": "Xã Gia Phúc",
+        "tenNganGon": "Gia Phúc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23086,
+        "ten": "Xã Trường Tân",
+        "tenNganGon": "Trường Tân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23087,
+        "ten": "Xã Tứ Kỳ",
+        "tenNganGon": "Tứ Kỳ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23089,
+        "ten": "Xã Đại Sơn",
+        "tenNganGon": "Đại Sơn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23088,
+        "ten": "Xã Tân Kỳ",
+        "tenNganGon": "Tân Kỳ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23090,
+        "ten": "Xã Chí Minh",
+        "tenNganGon": "Chí Minh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23091,
+        "ten": "Xã Lạc Phượng",
+        "tenNganGon": "Lạc Phượng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23092,
+        "ten": "Xã Nguyên Giáp",
+        "tenNganGon": "Nguyên Giáp",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23094,
+        "ten": "Xã Vĩnh Lại",
+        "tenNganGon": "Vĩnh Lại",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23096,
+        "ten": "Xã Tân An",
+        "tenNganGon": "Tân An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23093,
+        "ten": "Xã Ninh Giang",
+        "tenNganGon": "Ninh Giang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23097,
+        "ten": "Xã Hồng Châu",
+        "tenNganGon": "Hồng Châu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23095,
+        "ten": "Xã Khúc Thừa Dụ",
+        "tenNganGon": "Khúc Thừa Dụ",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23098,
+        "ten": "Xã Thanh Miện",
+        "tenNganGon": "Thanh Miện",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23101,
+        "ten": "Xã Nguyễn Lương Bằng",
+        "tenNganGon": "Nguyễn Lương Bằng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23099,
+        "ten": "Xã Bắc Thanh Miện",
+        "tenNganGon": "Bắc Thanh Miện",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23100,
+        "ten": "Xã Hải Hưng",
+        "tenNganGon": "Hải Hưng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23102,
+        "ten": "Xã Nam Thanh Miện",
+        "tenNganGon": "Nam Thanh Miện",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23000,
+        "ten": "Phường Hồng Bàng",
+        "tenNganGon": "Hồng Bàng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23002,
+        "ten": "Phường Ngô Quyền",
+        "tenNganGon": "Ngô Quyền",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23003,
+        "ten": "Phường Gia Viên",
+        "tenNganGon": "Gia Viên",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23004,
+        "ten": "Phường Lê Chân",
+        "tenNganGon": "Lê Chân",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23005,
+        "ten": "Phường An Biên",
+        "tenNganGon": "An Biên",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23007,
+        "ten": "Phường Đông Hải",
+        "tenNganGon": "Đông Hải",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23006,
+        "ten": "Phường Hải An",
+        "tenNganGon": "Hải An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23008,
+        "ten": "Phường Kiến An",
+        "tenNganGon": "Kiến An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23009,
+        "ten": "Phường Phù Liễn",
+        "tenNganGon": "Phù Liễn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23011,
+        "ten": "Phường Đồ Sơn",
+        "tenNganGon": "Đồ Sơn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22997,
+        "ten": "Phường Bạch Đằng",
+        "tenNganGon": "Bạch Đằng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22998,
+        "ten": "Phường Lưu Kiếm",
+        "tenNganGon": "Lưu Kiếm",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23040,
+        "ten": "Xã Việt Khê",
+        "tenNganGon": "Việt Khê",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22999,
+        "ten": "Phường Lê Ích Mộc",
+        "tenNganGon": "Lê Ích Mộc",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22995,
+        "ten": "Phường Hòa Bình",
+        "tenNganGon": "Hòa Bình",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22996,
+        "ten": "Phường Nam Triệu",
+        "tenNganGon": "Nam Triệu",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22994,
+        "ten": "Phường Thiên Hương",
+        "tenNganGon": "Thiên Hương",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 22993,
+        "ten": "Phường Thủy Nguyên",
+        "tenNganGon": "Thủy Nguyên",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23014,
+        "ten": "Phường An Dương",
+        "tenNganGon": "An Dương",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23016,
+        "ten": "Phường An Phong",
+        "tenNganGon": "An Phong",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23001,
+        "ten": "Phường Hồng An",
+        "tenNganGon": "Hồng An",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23015,
+        "ten": "Phường An Hải",
+        "tenNganGon": "An Hải",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23021,
+        "ten": "Xã An Lão",
+        "tenNganGon": "An Lão",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23020,
+        "ten": "Xã An Trường",
+        "tenNganGon": "An Trường",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23019,
+        "ten": "Xã An Quang",
+        "tenNganGon": "An Quang",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23018,
+        "ten": "Xã An Khánh",
+        "tenNganGon": "An Khánh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23017,
+        "ten": "Xã An Hưng",
+        "tenNganGon": "An Hưng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23022,
+        "ten": "Xã Kiến Thụy",
+        "tenNganGon": "Kiến Thụy",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23012,
+        "ten": "Phường Hưng Đạo",
+        "tenNganGon": "Hưng Đạo",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23013,
+        "ten": "Phường Dương Kinh",
+        "tenNganGon": "Dương Kinh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23026,
+        "ten": "Xã Nghi Dương",
+        "tenNganGon": "Nghi Dương",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23023,
+        "ten": "Xã Kiến Minh",
+        "tenNganGon": "Kiến Minh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23025,
+        "ten": "Xã Kiến Hưng",
+        "tenNganGon": "Kiến Hưng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23010,
+        "ten": "Phường Nam Đồ Sơn",
+        "tenNganGon": "Nam Đồ Sơn",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23024,
+        "ten": "Xã Kiến Hải",
+        "tenNganGon": "Kiến Hải",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23028,
+        "ten": "Xã Tiên Lãng",
+        "tenNganGon": "Tiên Lãng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23027,
+        "ten": "Xã Quyết Thắng",
+        "tenNganGon": "Quyết Thắng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23029,
+        "ten": "Xã Tân Minh",
+        "tenNganGon": "Tân Minh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23030,
+        "ten": "Xã Tiên Minh",
+        "tenNganGon": "Tiên Minh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23031,
+        "ten": "Xã Chấn Hưng",
+        "tenNganGon": "Chấn Hưng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23032,
+        "ten": "Xã Hùng Thắng",
+        "tenNganGon": "Hùng Thắng",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23033,
+        "ten": "Xã Vĩnh Bảo",
+        "tenNganGon": "Vĩnh Bảo",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23038,
+        "ten": "Xã Vĩnh Thịnh",
+        "tenNganGon": "Vĩnh Thịnh",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23039,
+        "ten": "Xã Vĩnh Thuận",
+        "tenNganGon": "Vĩnh Thuận",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23037,
+        "ten": "Xã Vĩnh Hòa",
+        "tenNganGon": "Vĩnh Hòa",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23036,
+        "ten": "Xã Vĩnh Hải",
+        "tenNganGon": "Vĩnh Hải",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23035,
+        "ten": "Xã Vĩnh Am",
+        "tenNganGon": "Vĩnh Am",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23034,
+        "ten": "Xã Nguyễn Bỉnh Khiêm",
+        "tenNganGon": "Nguyễn Bỉnh Khiêm",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23041,
+        "ten": "Đặc khu Cát Hải",
+        "tenNganGon": "Cát Hải",
+        "capDiaChinh": "P"
+    },
+    {
+        "id": 23042,
+        "ten": "Đặc khu Bạch Long Vĩ",
+        "tenNganGon": "Bạch Long Vĩ",
+        "capDiaChinh": "P"
+    }
+]

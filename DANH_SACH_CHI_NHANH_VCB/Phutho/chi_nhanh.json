@@ -1,0 +1,360 @@
+{
+    "filterResults": [
+        {
+            "districtGroup": "Phường Hòa Bình",
+            "sortTitle": "phường hòa bình",
+            "branches": [
+                {
+                    "id": "{247B6CE1-85E3-4B86-84B8-639AD19BFA49}",
+                    "title": "PGD Sông Đà",
+                    "branch_name": "Hòa Bình - PGD Sông Đà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02183 883868",
+                    "leader": "PTP PT. Lương Nguyễn Việt Trinh",
+                    "services_hour": "Thứ 2 đến thứ 6: sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ Nhật: Không làm việc",
+                    "address": "Đường Lê Đạm, Tổ 5, phường Hòa Bình, tỉnh Phú Thọ.",
+                    "longitude": "105.34138",
+                    "latitude": "20.82075",
+                    "distance": null
+                },
+                {
+                    "id": "{52FB69C4-E4E2-4C76-8BA2-8C3350C6D440}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Hòa Bình - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02183.858383",
+                    "leader": "GĐ. Nguyễn Văn Quang",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 8:00 đến 11:30, Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 309 đường Cù Chính Lan, phường Hòa Bình, tỉnh Phú Thọ",
+                    "longitude": "105.34786",
+                    "latitude": "20.82355",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Nông Trang",
+            "sortTitle": "phường nông trang",
+            "branches": [
+                {
+                    "id": "{A7BDD89D-2E37-4647-84CD-0DD8E98F6701}",
+                    "title": "PGD Hùng Vương",
+                    "branch_name": "Phú Thọ - PGD Hùng Vương",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0210.3913969",
+                    "leader": "TP. Nguyễn Quang Trung",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "1772 đường Hùng Vương, phường Nông Trang, tỉnh Phú Thọ",
+                    "longitude": "105.378295",
+                    "latitude": "21.327457",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phú Thọ",
+            "sortTitle": "phường phú thọ",
+            "branches": [
+                {
+                    "id": "{AD3D2E93-B2A0-4F97-9043-68426177A81C}",
+                    "title": "PGD Phú Hà",
+                    "branch_name": "Phú Thọ - PGD Phú Hà",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02103.901.666/ 02103.901.888",
+                    "leader": "TP. Nguyễn Thế Thức",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Khu công nghiệp Phú Hà, phường Phú Thọ, tỉnh Phú Thọ",
+                    "longitude": "105.244",
+                    "latitude": "21.4237",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Phúc Yên",
+            "sortTitle": "phường phúc yên",
+            "branches": [
+                {
+                    "id": "{513A03B1-55EA-4AFA-80B3-2DEA13A323A3}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Phúc Yên - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02113 636 666",
+                    "leader": "GĐ. Phạm Thị Hồng Nhung",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 6, Tổ dân phố số 8 - Hùng Vương đường Hai Bà Trưng, Phường Phúc Yên, Tỉnh Phú Thọ",
+                    "longitude": "105.7123761",
+                    "latitude": "21.2322238",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Việt Trì",
+            "sortTitle": "phường việt trì",
+            "branches": [
+                {
+                    "id": "{C6D0A38E-4CFB-409D-99F6-AD6D77B69176}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Phú Thọ - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0210.3766666",
+                    "leader": "GĐ. Hà Thành Hải",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 01 đường Trần Phú, phường Việt Trì, tỉnh Phú Thọ",
+                    "longitude": "105.400597",
+                    "latitude": "21.32554",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Vĩnh Phúc",
+            "sortTitle": "phường vĩnh phúc",
+            "branches": [
+                {
+                    "id": "{A7911445-1E5D-4AAC-A47A-5EE424051F04}",
+                    "title": "PGD Hà Tiên",
+                    "branch_name": "Vĩnh Phúc - PGD Hà Tiên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.3711686",
+                    "leader": "TP. Phạm Thị Diệu Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - CN: Không làm việc",
+                    "address": "Trung tâm thương mại Sài Gòn – Vĩnh Yên, số 01, đường Nguyễn Tất Thành, Phường Vĩnh Phúc, Tỉnh Phú Thọ",
+                    "longitude": "105.599449",
+                    "latitude": "21.320701",
+                    "distance": null
+                },
+                {
+                    "id": "{1B239F90-839D-4BF7-88AF-15D8F31F2153}",
+                    "title": "PGD Vĩnh Yên",
+                    "branch_name": "Vĩnh Phúc - PGD Vĩnh Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.369613",
+                    "leader": "TP. Hà Trung Du",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - CN: Không làm việc",
+                    "address": "Trung tâm thương mại Chí Cường, số 118, phố Ngô Quyền, Phường Vĩnh Phúc, Tỉnh Phú Thọ",
+                    "longitude": "105.59858",
+                    "latitude": "21.3084",
+                    "distance": null
+                },
+                {
+                    "id": "{E4554959-339D-4E8E-B51D-28928BCF4F35}",
+                    "title": "Trụ sở Chi nhánh",
+                    "branch_name": "Vĩnh Phúc - Trụ sở Chi nhánh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.3720920",
+                    "leader": "GĐ. Văn Tiến Thành",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 17:00. Thứ 7 - CN: Không làm việc",
+                    "address": "Số 392A, Đường Mê Linh, Phường Vĩnh Phúc, Tỉnh Phú Thọ",
+                    "longitude": "105.61432",
+                    "latitude": "21.31091",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Phường Vĩnh Yên",
+            "sortTitle": "phường vĩnh yên",
+            "branches": [
+                {
+                    "id": "{C434EA44-1637-4ACD-88CA-FE9B6223B440}",
+                    "title": "PGD Bắc Vĩnh Yên",
+                    "branch_name": "Phúc Yên - PGD Bắc Vĩnh Yên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02113.818866",
+                    "leader": "TP. Nguyễn Thị Mai",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Khu nhà ở đô thị Khu dân cư số 3, Phường Vĩnh Yên, Tỉnh Phú Thọ",
+                    "longitude": "105.5844417",
+                    "latitude": "21.3131389",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bình Nguyên",
+            "sortTitle": "xã bình nguyên",
+            "branches": [
+                {
+                    "id": "{CDAFE469-B6A7-4241-A9AF-A085BA2D1F33}",
+                    "title": "PGD Hương Canh",
+                    "branch_name": "Phúc Yên - PGD Hương Canh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.3555.556",
+                    "leader": "TP. Hoàng Văn Dương",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Thôn 2, Xã Bình Nguyên, Tỉnh Phú Thọ",
+                    "longitude": "105.6496389",
+                    "latitude": "21.2736667",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Bình Xuyên",
+            "sortTitle": "xã bình xuyên",
+            "branches": [
+                {
+                    "id": "{70DB91A5-238C-432D-8E3E-A3E417EACB49}",
+                    "title": "PGD Bình Xuyên",
+                    "branch_name": "Phúc Yên - PGD Bình Xuyên",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.3888.878",
+                    "leader": "TP. Khuất Vũ Linh Nga",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Khu công nghiệp Bá Thiện II, Xã Bình Xuyên, Tỉnh Phú Thọ",
+                    "longitude": "105.6750556",
+                    "latitude": "21.3385833",
+                    "distance": null
+                },
+                {
+                    "id": "{BCF92909-B25B-44BF-8A68-A02662D53E03}",
+                    "title": "PGD Khu công nghiệp Thăng Long",
+                    "branch_name": "Vĩnh Phúc - PGD Khu công nghiệp Thăng Long",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02113. 828386",
+                    "leader": "PTP PT. Lâm Thị Thái Hà",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - CN: Không làm việc",
+                    "address": "Tòa nhà Văn phòng KCN Thăng Long Vĩnh Phúc, Xã Bình Xuyên, Tỉnh Phú Thọ",
+                    "longitude": "105.667227",
+                    "latitude": "21.313231",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Cẩm Khê",
+            "sortTitle": "xã cẩm khê",
+            "branches": [
+                {
+                    "id": "{E31D6953-7F85-4442-A20B-442FCAC6BEBD}",
+                    "title": "PGD Cẩm Khê",
+                    "branch_name": "Phú Thọ - PGD Cẩm Khê",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0210.3889.666",
+                    "leader": "QTP. Trương Thị Phương Thảo",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số 160A đường Đông Phú, xã Cẩm Khê, tỉnh Phú Thọ",
+                    "longitude": "104.9505815",
+                    "latitude": "21.3846116",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Lâm Thao",
+            "sortTitle": "xã lâm thao",
+            "branches": [
+                {
+                    "id": "{97F470FB-1AF3-4E6F-8B43-ACC86BF3B225}",
+                    "title": "PGD Lâm Thao",
+                    "branch_name": "Phú Thọ - PGD Lâm Thao",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0210.3826555",
+                    "leader": "TP. Hoàng Tiến Dương",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Khu Tiến Mới, xã Lâm Thao, tỉnh Phú Thọ",
+                    "longitude": "105.2918992",
+                    "latitude": "21.3303542",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Lương Sơn",
+            "sortTitle": "xã lương sơn",
+            "branches": [
+                {
+                    "id": "{E5289DCA-0FDA-474D-AEB8-E48606492087}",
+                    "title": "PGD Lương Sơn",
+                    "branch_name": "Hòa Bình - PGD Lương Sơn",
+                    "chip_type": "Transaction Offices",
+                    "phone": "02183.898686",
+                    "leader": "PTP PT. Trần Tuấn Anh",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:00 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Số 1034, đường Trần Phú, xã Lương Sơn, tỉnh Phú Thọ",
+                    "longitude": "105.54008",
+                    "latitude": "20.87638",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Phù Ninh",
+            "sortTitle": "xã phù ninh",
+            "branches": [
+                {
+                    "id": "{282771B9-D624-4899-9AFA-8A96A6C760B0}",
+                    "title": "PGD Phù Ninh",
+                    "branch_name": "Phú Thọ - PGD Phù Ninh",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0210.3766555",
+                    "leader": "TP. Đặng Minh Trang",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:00 đến 16:00. Thứ 7 - Chủ nhật: Không làm việc",
+                    "address": "Số nhà 15, tổ 1, khu 4, xã Phù Ninh, tỉnh Phú Thọ",
+                    "longitude": "105.3611945",
+                    "latitude": "21.4063189",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Thổ Tang",
+            "sortTitle": "xã thổ tang",
+            "branches": [
+                {
+                    "id": "{93F2C7AF-4FE9-4925-B3DF-CE36ADC2E1DB}",
+                    "title": "PGD Thổ Tang",
+                    "branch_name": "Vĩnh Phúc - PGD Thổ Tang",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.3779968",
+                    "leader": "TP. Lê Thùy Linh",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - CN: Không làm việc",
+                    "address": "Đường Nguyễn Thái Học, Xã Thổ Tang, Tỉnh Phú Thọ",
+                    "longitude": "105.48944",
+                    "latitude": "21.26334",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Vĩnh Tường",
+            "sortTitle": "xã vĩnh tường",
+            "branches": [
+                {
+                    "id": "{9FDD1B34-01E0-4B1C-81C5-9F020A4608A4}",
+                    "title": "PGD Vĩnh Tường",
+                    "branch_name": "Phúc Yên - PGD Vĩnh Tường",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.3856.868",
+                    "leader": "PTP PT. Trần Kim Vân Hương",
+                    "services_hour": "Thứ 2 - Thứ 6: Sáng từ 7:30 đến 11:30, Chiều từ 13:30 đến 16:30. Thứ 7 - Chủ nhật: Nghỉ giao dịch.",
+                    "address": "Thôn Đội Cấn, Xã Vĩnh Tường, Tỉnh Phú Thọ",
+                    "longitude": "105.5105462",
+                    "latitude": "21.2186918",
+                    "distance": null
+                }
+            ]
+        },
+        {
+            "districtGroup": "Xã Yên Lạc",
+            "sortTitle": "xã yên lạc",
+            "branches": [
+                {
+                    "id": "{38C6035D-039D-4A50-978E-BEE323B50E7E}",
+                    "title": "PGD Yên Lạc",
+                    "branch_name": "Vĩnh Phúc - PGD Yên Lạc",
+                    "chip_type": "Transaction Offices",
+                    "phone": "0211.3551558",
+                    "leader": "TP. Lê Diệu Thuần",
+                    "services_hour": "Thứ 2 đến thứ 6: Sáng từ 8:00 đến 11:30 Chiều từ 13:30 đến 16:30. Thứ 7 - CN: Không làm việc",
+                    "address": "Đường Dương Tĩnh, Xã Yên Lạc, Tỉnh Phú Thọ",
+                    "longitude": "105.573786",
+                    "latitude": "21.233019",
+                    "distance": null
+                }
+            ]
+        }
+    ]
+}
